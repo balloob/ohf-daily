@@ -1,0 +1,2408 @@
+{
+  "date": "2026-11-30",
+  "generatedAt": "2026-11-30T05:09:35.351Z",
+  "windowStart": "2026-11-29T05:05:34.963Z",
+  "windowEnd": "2026-11-30T05:05:34.963Z",
+  "timezone": "Europe/Amsterdam",
+  "stats": {
+    "mergedPullRequests": 386,
+    "repositories": 39,
+    "contributors": 167,
+    "dependencyUpdates": 49,
+    "hacsNewIntegrations": 44
+  },
+  "lead": {
+    "id": "5532664422",
+    "title": "[core] Hash entity keys from the raw name again",
+    "summary": "What does this implement/fix? [!IMPORTANT] Update Home Assistant to 2026.9.0 or newer before updating your ESPHome devices.",
+    "url": "https://github.com/esphome/esphome/pull/23400",
+    "repository": "esphome/esphome",
+    "organization": "ESPHome",
+    "author": "bdraco",
+    "mergedAt": "2026-11-29T16:10:40Z",
+    "labels": [
+      "breaking-change",
+      "component: api",
+      "component: mqtt",
+      "component: template",
+      "has-tests",
+      "core",
+      "component: prometheus",
+      "by-code-owner",
+      "developer-breaking-change",
+      "component: ir_rf_base"
+    ],
+    "kind": "platform",
+    "score": 78.8,
+    "additions": 1166,
+    "deletions": 691,
+    "changedFiles": 40
+  },
+  "highlights": [
+    {
+      "id": "5548082573",
+      "title": "[sx126x][sx127x][packet_interface] Keep received packets in a fixed buffer",
+      "summary": "What does this implement/fix? The sx126x and sx127x radios received each packet into a std::vector and handed that vector to their listeners, to RadioLink and to the on packet trigger, which…",
+      "url": "https://github.com/esphome/esphome/pull/23493",
+      "repository": "esphome/esphome",
+      "organization": "ESPHome",
+      "author": "kbx81",
+      "mergedAt": "2026-11-29T22:16:17Z",
+      "labels": [
+        "breaking-change",
+        "has-tests",
+        "core",
+        "component: sx127x",
+        "component: sx126x",
+        "developer-breaking-change",
+        "component: packet_interface"
+      ],
+      "kind": "platform",
+      "score": 76.7,
+      "additions": 299,
+      "deletions": 65,
+      "changedFiles": 28
+    },
+    {
+      "id": "5555750614",
+      "title": "[esp32] Raise the ESP-IDF minimum to 5.3",
+      "summary": "What does this implement/fix? ESP IDF 5.2 passed validation but cannot be built, so a config pinned to 5.2 got a broken build instead of a clear error; the minimum is now 5.3.",
+      "url": "https://github.com/esphome/esphome/pull/23529",
+      "repository": "esphome/esphome",
+      "organization": "ESPHome",
+      "author": "bdraco",
+      "mergedAt": "2026-11-30T00:50:34Z",
+      "labels": [
+        "breaking-change",
+        "component: adc",
+        "component: esp32_ble_tracker",
+        "component: ethernet",
+        "component: ledc",
+        "component: logger",
+        "has-tests",
+        "core",
+        "by-code-owner",
+        "component: esp32_ble",
+        "component: esp32",
+        "component: esp32_rmt_led_strip",
+        "platform: esp32",
+        "stacked-pr"
+      ],
+      "kind": "platform",
+      "score": 72.3,
+      "additions": 47,
+      "deletions": 143,
+      "changedFiles": 15
+    },
+    {
+      "id": "5448848172",
+      "title": "[sx1231] Add SX1231 / RFM69 radio component",
+      "summary": "What does this implement/fix? Adds an sx1231 component for the Semtech SX1231H sub GHz transceiver and the RFM69W, RFM69CW, RFM69HW and RFM69HCW modules, which work the same way.",
+      "unlocks": "Unlocks: [sx1231] Add SX1231 / RFM69 radio component.",
+      "url": "https://github.com/esphome/esphome/pull/23170",
+      "repository": "esphome/esphome",
+      "organization": "ESPHome",
+      "author": "kbx81",
+      "mergedAt": "2026-11-30T04:48:51Z",
+      "labels": [
+        "new-component",
+        "new-feature",
+        "has-tests",
+        "core",
+        "new-platform",
+        "mega-pr",
+        "component: sx1231"
+      ],
+      "kind": "feature",
+      "score": 70,
+      "additions": 1704,
+      "deletions": 0,
+      "changedFiles": 19
+    },
+    {
+      "id": "5550597250",
+      "title": "Playback quality: Sendspin players use the setting instead of a preferred format",
+      "summary": "What does this implement/fix? Sendspin players were the only players without the Playback quality setting.",
+      "url": "https://github.com/music-assistant/server/pull/8302",
+      "repository": "music-assistant/server",
+      "organization": "Music Assistant",
+      "author": "marcelveldt",
+      "mergedAt": "2026-11-29T16:09:22Z",
+      "labels": [
+        "enhancement"
+      ],
+      "kind": "platform",
+      "score": 63.4,
+      "additions": 557,
+      "deletions": 218,
+      "changedFiles": 11
+    }
+  ],
+  "briefs": [
+    {
+      "id": "5550162302",
+      "title": "Playback quality: separate settings for radio and live sources",
+      "summary": "What does this implement/fix? Radio and live sources (Spotify Connect, AirPlay Receiver, ...) had no quality choice of their own: radio always played in the player's playback quality, and…",
+      "url": "https://github.com/music-assistant/server/pull/8299",
+      "repository": "music-assistant/server",
+      "organization": "Music Assistant",
+      "author": "marcelveldt",
+      "mergedAt": "2026-11-29T13:25:19Z",
+      "labels": [
+        "enhancement"
+      ],
+      "kind": "platform",
+      "score": 63.4,
+      "additions": 1128,
+      "deletions": 215,
+      "changedFiles": 28
+    },
+    {
+      "id": "5554041685",
+      "title": "[esp32] Drop ESP-IDF 5.1 support",
+      "summary": "What does this implement/fix? ESP IDF 5.2 becomes the oldest supported ESP IDF version, because 5.1 lacks APIs that new code needs, such as nvs entry find in handle() in https://github.com/esphome/esphome/pull/22127.",
+      "unlocks": "Unlocks: [esp32] Drop ESP-IDF 5.1 support.",
+      "url": "https://github.com/esphome/esphome/pull/23520",
+      "repository": "esphome/esphome",
+      "organization": "ESPHome",
+      "author": "bdraco",
+      "mergedAt": "2026-11-29T21:09:29Z",
+      "labels": [
+        "breaking-change",
+        "component: adc",
+        "component: ethernet",
+        "component: wifi",
+        "has-tests",
+        "component: esp32",
+        "platform: esp32",
+        "undocumented-api-change",
+        "medium-pr"
+      ],
+      "kind": "feature",
+      "score": 63.1,
+      "additions": 15,
+      "deletions": 92,
+      "changedFiles": 10
+    },
+    {
+      "id": "5552036945",
+      "title": "[canopen] Add SDO server block transfer (sdo_block_size)",
+      "summary": "What does this implement/fix? Seventh part of the canopen component (after the SDO client, #22410, raw frames / heartbeat / EMCY triggers, #23266, the node core, #23299, node monitoring /…",
+      "unlocks": "Unlocks: [canopen] Add SDO server block transfer (sdo_block_size).",
+      "url": "https://github.com/esphome/esphome/pull/23502",
+      "repository": "esphome/esphome",
+      "organization": "ESPHome",
+      "author": "mrk-its",
+      "mergedAt": "2026-11-29T19:15:55Z",
+      "labels": [
+        "new-feature",
+        "has-tests",
+        "core",
+        "by-code-owner",
+        "new-feature-developer",
+        "component: canopen"
+      ],
+      "kind": "feature",
+      "score": 62.5,
+      "additions": 663,
+      "deletions": 4,
+      "changedFiles": 10
+    },
+    {
+      "id": "5390887606",
+      "title": "Show disk usage in Settings and warn when space runs low",
+      "summary": "What does this implement/fix? Users have no idea how much disk the Device Builder uses, or how much is left, until a build fails on a full disk.",
+      "unlocks": "Unlocks: Show disk usage in Settings and warn when space runs low.",
+      "url": "https://github.com/esphome/device-builder-frontend/pull/2095",
+      "repository": "esphome/device-builder-frontend",
+      "organization": "ESPHome",
+      "author": "stvncode",
+      "mergedAt": "2026-11-29T21:28:08Z",
+      "labels": [
+        "new-feature"
+      ],
+      "kind": "feature",
+      "score": 61,
+      "additions": 959,
+      "deletions": 17,
+      "changedFiles": 21
+    },
+    {
+      "id": "5550578138",
+      "title": "Playback quality: a universal group follows the setting of each member",
+      "summary": "What does this implement/fix? A universal group had an output format setting of its own (MP3 or FLAC) and sent that one format to every speaker in the group, whatever playback quality was set for the speaker itself.",
+      "url": "https://github.com/music-assistant/server/pull/8301",
+      "repository": "music-assistant/server",
+      "organization": "Music Assistant",
+      "author": "marcelveldt",
+      "mergedAt": "2026-11-29T14:56:37Z",
+      "labels": [
+        "enhancement"
+      ],
+      "kind": "platform",
+      "score": 60.2,
+      "additions": 571,
+      "deletions": 221,
+      "changedFiles": 15
+    },
+    {
+      "id": "5553834561",
+      "title": "Playback quality: live sources lossless on Sonos",
+      "summary": "What does this implement/fix? Live sources such as Spotify Connect and AirPlay Receiver now play lossless on Sonos (S2) speakers by default, and with a much shorter delay: about one second…",
+      "url": "https://github.com/music-assistant/server/pull/8314",
+      "repository": "music-assistant/server",
+      "organization": "Music Assistant",
+      "author": "marcelveldt",
+      "mergedAt": "2026-11-29T22:47:35Z",
+      "labels": [
+        "enhancement"
+      ],
+      "kind": "platform",
+      "score": 59,
+      "additions": 950,
+      "deletions": 81,
+      "changedFiles": 15
+    },
+    {
+      "id": "5517132135",
+      "title": "[duco] Add DucoSetpoint for CO2 and RH",
+      "summary": "What does this implement/fix? Adds number entities for the CO2 and humidity setpoints of Duco nodes (UCCO2 and UCRH), so they can be read and changed from ESPHome.",
+      "unlocks": "Unlocks: [duco] Add DucoSetpoint for CO2 and RH.",
+      "url": "https://github.com/esphome/esphome/pull/23348",
+      "repository": "esphome/esphome",
+      "organization": "ESPHome",
+      "author": "w1ll14m",
+      "mergedAt": "2026-11-29T16:13:27Z",
+      "labels": [
+        "new-feature",
+        "has-tests",
+        "by-code-owner",
+        "component: duco"
+      ],
+      "kind": "feature",
+      "score": 58.7,
+      "additions": 173,
+      "deletions": 13,
+      "changedFiles": 7
+    },
+    {
+      "id": "5545525989",
+      "title": "Align the HLS camera player with the WebRTC one",
+      "summary": "AI Policy I have read the Open Home Foundation AI Policy.",
+      "url": "https://github.com/home-assistant/iOS/pull/6323",
+      "repository": "home-assistant/iOS",
+      "organization": "Home Assistant",
+      "author": "bgoncal",
+      "mergedAt": "2026-11-29T19:03:22Z",
+      "labels": [],
+      "kind": "platform",
+      "score": 58.4,
+      "additions": 1457,
+      "deletions": 262,
+      "changedFiles": 46,
+      "image": "https://raw.githubusercontent.com/home-assistant/iOS/552a26382b1049b07a3866866b72aa424f79c6cb/Tests/App/Cameras/__Snapshots__/CameraMuteButton.test/testMutedCameraMuteButton.dark.png"
+    },
+    {
+      "id": "5550915691",
+      "title": "Play DLNA speakers track by track when they support it",
+      "summary": "What does this implement/fix? Every DLNA speaker played a queue as one continuous stream (flow mode), because Music Assistant could not tell which speakers take the next track ahead of time.",
+      "unlocks": "Unlocks: Play DLNA speakers track by track when they support it.",
+      "url": "https://github.com/music-assistant/server/pull/8303",
+      "repository": "music-assistant/server",
+      "organization": "Music Assistant",
+      "author": "marcelveldt",
+      "mergedAt": "2026-11-29T16:43:52Z",
+      "labels": [
+        "enhancement"
+      ],
+      "kind": "feature",
+      "score": 58.4,
+      "additions": 815,
+      "deletions": 14,
+      "changedFiles": 13
+    },
+    {
+      "id": "5390739799",
+      "title": "Report disk usage in initial_state and a disk_usage_updated event",
+      "summary": "What does this implement/fix? Users have no way to see how much disk the Device Builder uses, or how much is left, until a build fails on a full disk.",
+      "unlocks": "Unlocks: Report disk usage in initial_state and a disk_usage_updated event.",
+      "url": "https://github.com/esphome/device-builder/pull/3078",
+      "repository": "esphome/device-builder",
+      "organization": "ESPHome",
+      "author": "stvncode",
+      "mergedAt": "2026-11-30T00:30:47Z",
+      "labels": [
+        "new-feature"
+      ],
+      "kind": "feature",
+      "score": 56.5,
+      "additions": 1098,
+      "deletions": 1,
+      "changedFiles": 12
+    },
+    {
+      "id": "5549995040",
+      "title": "Playback quality: show the setting on Snapcast players",
+      "summary": "What does this implement/fix? Snapcast players now show the \"Playback quality\" setting, like other players.",
+      "url": "https://github.com/music-assistant/server/pull/8298",
+      "repository": "music-assistant/server",
+      "organization": "Music Assistant",
+      "author": "marcelveldt",
+      "mergedAt": "2026-11-29T11:58:53Z",
+      "labels": [
+        "enhancement"
+      ],
+      "kind": "platform",
+      "score": 55.4,
+      "additions": 145,
+      "deletions": 2,
+      "changedFiles": 7
+    },
+    {
+      "id": "5543379112",
+      "title": "Require admin for Schlage PIN code actions",
+      "summary": "Breaking change The Schlage actions schlage.add code , schlage.delete code , and schlage.get codes now require an admin user, because PIN codes give lasting access to your door.",
+      "unlocks": "Unlocks: Require admin for Schlage PIN code actions.",
+      "url": "https://github.com/home-assistant/core/pull/195204",
+      "repository": "home-assistant/core",
+      "organization": "Home Assistant",
+      "author": "dknowles2",
+      "mergedAt": "2026-11-29T08:30:51Z",
+      "labels": [
+        "breaking-change",
+        "small-pr",
+        "has-tests",
+        "by-code-owner",
+        "quality scale: silver",
+        "integration: schlage"
+      ],
+      "kind": "feature",
+      "score": 54.4,
+      "additions": 80,
+      "deletions": 3,
+      "changedFiles": 2
+    },
+    {
+      "id": "5548170098",
+      "title": "[esp32] Add an option and a helper to offer TLS 1.3",
+      "summary": "What does this implement/fix? Adds a way to offer TLS 1.3 on ESP32, which ESP IDF leaves off by default, so devices can connect to servers that accept only TLS 1.3, such as Home Assistant…",
+      "unlocks": "Unlocks: [esp32] Add an option and a helper to offer TLS 1.3.",
+      "url": "https://github.com/esphome/esphome/pull/23494",
+      "repository": "esphome/esphome",
+      "organization": "ESPHome",
+      "author": "martijnbuts",
+      "mergedAt": "2026-11-29T17:12:24Z",
+      "labels": [
+        "new-feature",
+        "has-tests",
+        "small-pr",
+        "component: esp32",
+        "platform: esp32"
+      ],
+      "kind": "feature",
+      "score": 52,
+      "additions": 121,
+      "deletions": 0,
+      "changedFiles": 4
+    },
+    {
+      "id": "5552879882",
+      "title": "Stop showing the output channel mode on a Sendspin bridge",
+      "summary": "What does this implement/fix? A Sendspin bridge (for example \"Sendspin (over AirPlay)\") showed its own \"Output channel mode\" setting.",
+      "url": "https://github.com/music-assistant/server/pull/8310",
+      "repository": "music-assistant/server",
+      "organization": "Music Assistant",
+      "author": "marcelveldt",
+      "mergedAt": "2026-11-29T20:21:50Z",
+      "labels": [
+        "enhancement"
+      ],
+      "kind": "platform",
+      "score": 50.9,
+      "additions": 185,
+      "deletions": 17,
+      "changedFiles": 5
+    },
+    {
+      "id": "5194815623",
+      "title": "[core] Add ESPPreferenceObject::sync() to write one preference immediately",
+      "summary": "What does this implement/fix? Adds ESPPreferenceObject::sync() , which writes one preference to flash right away, so a component that needs one value stored at once (a security counter, a…",
+      "unlocks": "Unlocks: [core] Add ESPPreferenceObject::sync() to write one preference immediately.",
+      "url": "https://github.com/esphome/esphome/pull/22389",
+      "repository": "esphome/esphome",
+      "organization": "ESPHome",
+      "author": "rwrozelle",
+      "mergedAt": "2026-11-29T18:27:53Z",
+      "labels": [
+        "has-tests",
+        "core",
+        "component: host",
+        "component: esp32",
+        "component: esp8266",
+        "component: libretiny",
+        "component: zephyr",
+        "platform: esp32",
+        "platform: esp8266",
+        "platform: libretiny",
+        "platform: host",
+        "platform: rp2",
+        "component: rp2",
+        "new-feature-developer"
+      ],
+      "kind": "feature",
+      "score": 50.9,
+      "additions": 140,
+      "deletions": 27,
+      "changedFiles": 16
+    },
+    {
+      "id": "5539539228",
+      "title": "Add measurement state class to LCN variable sensors",
+      "summary": "Add state class: measurement to LCN variable sensors that have a device class: temperature (°C, K, °F), illuminance, speed, voltage, current, CO2 and humidity.",
+      "unlocks": "Unlocks: Add measurement state class to LCN variable sensors.",
+      "url": "https://github.com/home-assistant/core/pull/195160",
+      "repository": "home-assistant/core",
+      "organization": "Home Assistant",
+      "author": "mib1185",
+      "mergedAt": "2026-11-29T18:16:11Z",
+      "labels": [
+        "small-pr",
+        "new-feature",
+        "integration: lcn",
+        "has-tests",
+        "quality scale: silver"
+      ],
+      "kind": "feature",
+      "score": 49.9,
+      "additions": 70,
+      "deletions": 2,
+      "changedFiles": 3
+    },
+    {
+      "id": "5549904745",
+      "title": "[sy6970] Fix the system voltage register, add BQ25896",
+      "summary": "What does this implement/fix? The system voltage sensor reads REG0D, which holds the absolute input voltage limit (VINDPM).",
+      "unlocks": "Improves reliability around [sy6970] Fix the system voltage register, add BQ25896.",
+      "url": "https://github.com/esphome/esphome/pull/23499",
+      "repository": "esphome/esphome",
+      "organization": "ESPHome",
+      "author": "clydebarrow",
+      "mergedAt": "2026-11-29T20:53:45Z",
+      "labels": [
+        "new-feature",
+        "has-tests",
+        "bugfix",
+        "component: sy6970",
+        "medium-pr"
+      ],
+      "kind": "fix",
+      "score": 48.6,
+      "additions": 24,
+      "deletions": 16,
+      "changedFiles": 4
+    },
+    {
+      "id": "5555605033",
+      "title": "Take durations with a fraction of a second from the models",
+      "summary": "What does this implement/fix? Music Assistant kept the length of a track in whole seconds, so the milliseconds a music service reports were thrown away.",
+      "url": "https://github.com/music-assistant/server/pull/8316",
+      "repository": "music-assistant/server",
+      "organization": "Music Assistant",
+      "author": "marcelveldt",
+      "mergedAt": "2026-11-30T04:21:46Z",
+      "labels": [
+        "maintenance",
+        "dependencies-reviewed"
+      ],
+      "kind": "platform",
+      "score": 47.8,
+      "additions": 1132,
+      "deletions": 104,
+      "changedFiles": 77
+    }
+  ],
+  "dependencies": [
+    {
+      "title": "Bump openai to 3.60.0",
+      "url": "https://github.com/home-assistant/core/pull/195374",
+      "repository": "home-assistant/core",
+      "author": "Shulyaka"
+    },
+    {
+      "title": "Bump 2026.12.0",
+      "url": "https://github.com/home-assistant/iOS/pull/6326",
+      "repository": "home-assistant/iOS",
+      "author": "bgoncal"
+    },
+    {
+      "title": "GitHub Actions: Update actions/ai-inference action to v3",
+      "url": "https://github.com/home-assistant/iOS/pull/6250",
+      "repository": "home-assistant/iOS",
+      "author": "renovate[bot]"
+    },
+    {
+      "title": "Bump mitsubishi-comfort to 0.6.3",
+      "url": "https://github.com/home-assistant/core/pull/195224",
+      "repository": "home-assistant/core",
+      "author": "nikolairahimi"
+    },
+    {
+      "title": "Update dependency tar to v7.5.24",
+      "url": "https://github.com/home-assistant/frontend/pull/56253",
+      "repository": "home-assistant/frontend",
+      "author": "renovate[bot]"
+    },
+    {
+      "title": "Bump pypalazzetti to 0.2.0",
+      "url": "https://github.com/home-assistant/core/pull/195332",
+      "repository": "home-assistant/core",
+      "author": "dotvav"
+    },
+    {
+      "title": "Bump bluetti-modbus to 0.79.0",
+      "url": "https://github.com/home-assistant/core/pull/195253",
+      "repository": "home-assistant/core",
+      "author": "chpego"
+    },
+    {
+      "title": "Update dependency cally to v0.10.0",
+      "url": "https://github.com/home-assistant/frontend/pull/56251",
+      "repository": "home-assistant/frontend",
+      "author": "renovate[bot]"
+    },
+    {
+      "title": "Update dependency vite to v8.4.0",
+      "url": "https://github.com/home-assistant/frontend/pull/56250",
+      "repository": "home-assistant/frontend",
+      "author": "renovate[bot]"
+    },
+    {
+      "title": "Bump aiomealie 2.1.5",
+      "url": "https://github.com/home-assistant/core/pull/195327",
+      "repository": "home-assistant/core",
+      "author": "andrew-codechimp"
+    },
+    {
+      "title": "Bump twitchAPI to 4.5.0",
+      "url": "https://github.com/home-assistant/core/pull/195282",
+      "repository": "home-assistant/core",
+      "author": "jonnybergdahl"
+    },
+    {
+      "title": "Update dependency @rslib/core to v1.1.0",
+      "url": "https://github.com/home-assistant/frontend/pull/56248",
+      "repository": "home-assistant/frontend",
+      "author": "renovate[bot]"
+    },
+    {
+      "title": "Bump aioproxmox for ProxmoxVE to 0.2.0",
+      "url": "https://github.com/home-assistant/core/pull/195276",
+      "repository": "home-assistant/core",
+      "author": "CoMPaTech"
+    },
+    {
+      "title": "Update dependency @codemirror/view to v6.44.1",
+      "url": "https://github.com/home-assistant/frontend/pull/56247",
+      "repository": "home-assistant/frontend",
+      "author": "renovate[bot]"
+    },
+    {
+      "title": "Update ruby/setup-ruby action to v1.345.0",
+      "url": "https://github.com/home-assistant/home-assistant.io/pull/51310",
+      "repository": "home-assistant/home-assistant.io",
+      "author": "renovate[bot]"
+    },
+    {
+      "title": "Update dependency rubocop to v1.93.0",
+      "url": "https://github.com/home-assistant/home-assistant.io/pull/51298",
+      "repository": "home-assistant/home-assistant.io",
+      "author": "renovate[bot]"
+    },
+    {
+      "title": "Update dependency uv to v0.13.10",
+      "url": "https://github.com/home-assistant/supervisor/pull/7549",
+      "repository": "home-assistant/supervisor",
+      "author": "renovate[bot]"
+    },
+    {
+      "title": "Update certbot-dns-multi to v5.8.0",
+      "url": "https://github.com/home-assistant/app-letsencrypt/pull/21",
+      "repository": "home-assistant/app-letsencrypt",
+      "author": "renovate[bot]"
+    },
+    {
+      "title": "Update dependency @types/node to v26.6.11",
+      "url": "https://github.com/home-assistant/contributors.home-assistant.io/pull/268",
+      "repository": "home-assistant/contributors.home-assistant.io",
+      "author": "renovate[bot]"
+    },
+    {
+      "title": "Update zizmorcore/zizmor-action action to v0.9.2",
+      "url": "https://github.com/home-assistant/contributors.home-assistant.io/pull/265",
+      "repository": "home-assistant/contributors.home-assistant.io",
+      "author": "renovate[bot]"
+    },
+    {
+      "title": "Bump meteoalarmapi to 0.9.0",
+      "url": "https://github.com/home-assistant/core/pull/194721",
+      "repository": "home-assistant/core",
+      "author": "mastermc0"
+    },
+    {
+      "title": "Bump pyiqvia to 2023.12.0",
+      "url": "https://github.com/home-assistant/core/pull/195214",
+      "repository": "home-assistant/core",
+      "author": "eshattow"
+    },
+    {
+      "title": "Bump onvif_parsers to 3.3.1",
+      "url": "https://github.com/home-assistant/core/pull/195187",
+      "repository": "home-assistant/core",
+      "author": "jterrace"
+    },
+    {
+      "title": "Bump pyrisco to 0.9.0",
+      "url": "https://github.com/home-assistant/core/pull/195181",
+      "repository": "home-assistant/core",
+      "author": "idomp"
+    },
+    {
+      "title": "Update syrupy to 7.0.3",
+      "url": "https://github.com/home-assistant/core/pull/195239",
+      "repository": "home-assistant/core",
+      "author": "renovate[bot]"
+    },
+    {
+      "title": "Update CodSpeedHQ/action action to v5.8.0",
+      "url": "https://github.com/home-assistant/core/pull/195240",
+      "repository": "home-assistant/core",
+      "author": "renovate[bot]"
+    },
+    {
+      "title": "Bump irm-kmi-api to 1.2.0",
+      "url": "https://github.com/home-assistant/core/pull/195209",
+      "repository": "home-assistant/core",
+      "author": "YP30"
+    },
+    {
+      "title": "Update dependency @versatiles/style to v9.1.3",
+      "url": "https://github.com/home-assistant/frontend/pull/56241",
+      "repository": "home-assistant/frontend",
+      "author": "renovate[bot]"
+    },
+    {
+      "title": "Update dependency @vvo/tzdb to v6.207.0",
+      "url": "https://github.com/home-assistant/frontend/pull/56242",
+      "repository": "home-assistant/frontend",
+      "author": "renovate[bot]"
+    },
+    {
+      "title": "⬆️ Update dependency ty to v0.0.114",
+      "url": "https://github.com/home-assistant-libs/tuya-device-handlers/pull/831",
+      "repository": "home-assistant-libs/tuya-device-handlers",
+      "author": "renovate[bot]"
+    },
+    {
+      "title": "⬆️ Lock file maintenance",
+      "url": "https://github.com/home-assistant-libs/tuya-device-handlers/pull/830",
+      "repository": "home-assistant-libs/tuya-device-handlers",
+      "author": "renovate[bot]"
+    },
+    {
+      "title": "⬆️ Update dependency coverage to v7.18.0",
+      "url": "https://github.com/home-assistant-libs/tuya-device-handlers/pull/829",
+      "repository": "home-assistant-libs/tuya-device-handlers",
+      "author": "renovate[bot]"
+    },
+    {
+      "title": "⬆️ Update dependency pylint to v4.1.5",
+      "url": "https://github.com/home-assistant-libs/tuya-device-handlers/pull/827",
+      "repository": "home-assistant-libs/tuya-device-handlers",
+      "author": "renovate[bot]"
+    },
+    {
+      "title": "Bump the \"ty-checker\" group with 1 update across multiple ecosystems",
+      "url": "https://github.com/home-assistant-libs/aioshelly/pull/1408",
+      "repository": "home-assistant-libs/aioshelly",
+      "author": "dependabot[bot]"
+    },
+    {
+      "title": "Bump the \"ty-checker\" group with 2 updates across multiple ecosystems",
+      "url": "https://github.com/home-assistant-libs/aioshelly/pull/1406",
+      "repository": "home-assistant-libs/aioshelly",
+      "author": "dependabot[bot]"
+    },
+    {
+      "title": "Bump tox from 4.67.15 to 4.67.16",
+      "url": "https://github.com/home-assistant-libs/aioshelly/pull/1405",
+      "repository": "home-assistant-libs/aioshelly",
+      "author": "dependabot[bot]"
+    },
+    {
+      "title": "Bump the \"ruff\" group with 2 updates across multiple ecosystems",
+      "url": "https://github.com/home-assistant-libs/aioshelly/pull/1407",
+      "repository": "home-assistant-libs/aioshelly",
+      "author": "dependabot[bot]"
+    },
+    {
+      "title": "Bump @astrojs/starlight from 0.43.1 to 0.43.2",
+      "url": "https://github.com/esphome/devices.esphome.io/pull/2065",
+      "repository": "esphome/devices.esphome.io",
+      "author": "dependabot[bot]"
+    },
+    {
+      "title": "Bump @types/node from 26.6.6 to 26.6.11",
+      "url": "https://github.com/esphome/devices.esphome.io/pull/2064",
+      "repository": "esphome/devices.esphome.io",
+      "author": "dependabot[bot]"
+    },
+    {
+      "title": "Bump frontend to 0.1.398",
+      "url": "https://github.com/esphome/device-builder/pull/3118",
+      "repository": "esphome/device-builder",
+      "author": "esphome[bot]"
+    },
+    {
+      "title": "Bump intl-messageformat from 12.1.5 to 12.2.1",
+      "url": "https://github.com/esphome/device-builder-frontend/pull/2120",
+      "repository": "esphome/device-builder-frontend",
+      "author": "dependabot[bot]"
+    },
+    {
+      "title": "Bump frontend to 0.1.397",
+      "url": "https://github.com/esphome/device-builder/pull/3101",
+      "repository": "esphome/device-builder",
+      "author": "esphome[bot]"
+    },
+    {
+      "title": "Bump aioesphomeapi from 46.32.0 to 46.33.0",
+      "url": "https://github.com/esphome/esphome/pull/23507",
+      "repository": "esphome/esphome",
+      "author": "esphome[bot]"
+    },
+    {
+      "title": "Bump aioesphomeapi from 46.31.0 to 46.32.0",
+      "url": "https://github.com/esphome/esphome/pull/23491",
+      "repository": "esphome/esphome",
+      "author": "esphome[bot]"
+    },
+    {
+      "title": "Bump yoto-api from 4.5.1 to 4.6.0",
+      "url": "https://github.com/music-assistant/server/pull/8313",
+      "repository": "music-assistant/server",
+      "author": "dependabot[bot]"
+    },
+    {
+      "title": "Bump ruff from 0.17.5 to 0.17.6",
+      "url": "https://github.com/music-assistant/community-catalog/pull/83",
+      "repository": "music-assistant/community-catalog",
+      "author": "dependabot[bot]"
+    },
+    {
+      "title": "Bump pyyaml from 6.0.3 to 6.0.4",
+      "url": "https://github.com/music-assistant/community-catalog/pull/84",
+      "repository": "music-assistant/community-catalog",
+      "author": "dependabot[bot]"
+    },
+    {
+      "title": "Bump anthropic from 2.10.0 to 2.14.0",
+      "url": "https://github.com/music-assistant/community-catalog/pull/85",
+      "repository": "music-assistant/community-catalog",
+      "author": "dependabot[bot]"
+    },
+    {
+      "title": "chore(deps): update dependency eslint to ^10.15.0",
+      "url": "https://github.com/zwave-js/zwave-js-server/pull/1610",
+      "repository": "zwave-js/zwave-js-server",
+      "author": "renovate[bot]"
+    }
+  ],
+  "pulse": [
+    {
+      "product": "Home Assistant",
+      "today": 197,
+      "thisWeek": 1885,
+      "sinceRelease": 5361,
+      "lastReleaseDate": "2026-11-04"
+    },
+    {
+      "product": "Music Assistant",
+      "today": 39,
+      "thisWeek": 454,
+      "sinceRelease": 78,
+      "lastReleaseDate": "2026-11-27"
+    },
+    {
+      "product": "ESPHome",
+      "today": 55,
+      "thisWeek": 485,
+      "sinceRelease": 767,
+      "lastReleaseDate": "2026-11-18"
+    }
+  ],
+  "landedReleases": [],
+  "publishedPosts": [],
+  "releases": [
+    {
+      "product": "ESPHome",
+      "kind": "Beta",
+      "accent": "green",
+      "date": "2026-12-02",
+      "sourceId": "ical:6erh1r5tmkkcv34m6e3a2c5sbc@google.com/2026-12-02",
+      "version": "2026.12"
+    },
+    {
+      "product": "Home Assistant",
+      "kind": "Release",
+      "accent": "blue",
+      "date": "2026-12-02",
+      "sourceId": "ical:5b4ns7pc5lojtu3a643ts8a9pv@google.com/2026-12-02",
+      "version": "2026.12"
+    },
+    {
+      "product": "Home Assistant Cloud becomes Home Assistant Link",
+      "kind": "Event",
+      "date": "2026-12-02",
+      "accent": "blue",
+      "url": "https://www.nabucasa.com/news/2026-10-02-cloud-becomes-link/",
+      "sourceId": "nabu-casa-news:f36a2d74296ea793a5022d53"
+    },
+    {
+      "product": "ESPHome",
+      "kind": "Release",
+      "accent": "green",
+      "date": "2026-12-16",
+      "sourceId": "ical:7u7o4m2jef4edchfokh3h3rvv6@google.com/2026-12-16",
+      "version": "2026.12"
+    },
+    {
+      "product": "Music Assistant",
+      "kind": "Release",
+      "accent": "rust",
+      "date": "2026-12-16",
+      "version": "2.11",
+      "sourceId": "ical:2nvc60navbuake679tll25tpub@google.com/2026-12-16"
+    },
+    {
+      "product": "Home Assistant",
+      "kind": "Beta",
+      "accent": "blue",
+      "date": "2026-12-30",
+      "sourceId": "ical:4do8chta4eh6rs73jj2u1t6l9g@google.com/2026-12-30",
+      "version": "2027.1"
+    },
+    {
+      "product": "ESPHome",
+      "kind": "Beta",
+      "accent": "green",
+      "date": "2027-01-06",
+      "sourceId": "ical:6erh1r5tmkkcv34m6e3a2c5sbc@google.com/2027-01-06",
+      "version": "2027.1"
+    },
+    {
+      "product": "Home Assistant",
+      "kind": "Release",
+      "accent": "blue",
+      "date": "2027-01-06",
+      "sourceId": "ical:5b4ns7pc5lojtu3a643ts8a9pv@google.com/2027-01-06",
+      "version": "2027.1"
+    }
+  ],
+  "communityMeetups": [
+    {
+      "id": "evt-87JtJwYoojgDwdR@events.lu.ma",
+      "title": "Home Assistant Meetup Köln",
+      "url": "https://luma.com/83fycwc9",
+      "startAt": "2026-12-03T17:00:00.000Z",
+      "endAt": "2026-12-03T21:00:00.000Z",
+      "allDay": false,
+      "date": "2026-12-03",
+      "endDate": "2026-12-03",
+      "location": "REWE Digital GmbH, Schanzenstraße 6-20, 51063 Köln, Germany",
+      "calendarUrls": [
+        "https://luma.com/homeassistant"
+      ]
+    },
+    {
+      "id": "evt-JrQQIH3uBJV4C3A@events.lu.ma",
+      "title": "Home Assistant Meetup - Carpi",
+      "url": "https://luma.com/yjfnms6a",
+      "startAt": "2026-12-12T08:30:00.000Z",
+      "endAt": "2026-12-12T11:30:00.000Z",
+      "allDay": false,
+      "date": "2026-12-12",
+      "endDate": "2026-12-12",
+      "location": "TERMINAL - Terre d’Argine Innovation Lab, Piazzale Allende Salvador, 5, 41012 Carpi MO, Italy",
+      "calendarUrls": [
+        "https://luma.com/homeassistant"
+      ]
+    },
+    {
+      "id": "evt-3GIz2yYPGSZ8Gnw@events.lu.ma",
+      "title": "Orlando Home Assistant Meetup: Get-Together & Gear Swap",
+      "url": "https://luma.com/qpe49nll",
+      "startAt": "2027-01-09T14:00:00.000Z",
+      "endAt": "2027-01-09T17:00:00.000Z",
+      "allDay": false,
+      "date": "2027-01-09",
+      "endDate": "2027-01-09",
+      "location": "Stardust Video & Coffee, 1842 Winter Park Rd, Orlando, FL 32803, USA",
+      "calendarUrls": [
+        "https://luma.com/homeassistant"
+      ]
+    },
+    {
+      "id": "evt-9d75XRFz6VpfCfI@events.lu.ma",
+      "title": "Home Assistant Community Meetup - Tauranga",
+      "url": "https://luma.com/0nai7yth",
+      "startAt": "2027-01-26T04:30:00.000Z",
+      "endAt": "2027-01-26T05:30:00.000Z",
+      "allDay": false,
+      "date": "2027-01-26",
+      "endDate": "2027-01-26",
+      "location": "148 Durham Street, Tauranga 3110, New Zealand",
+      "calendarUrls": [
+        "https://luma.com/homeassistant"
+      ]
+    }
+  ],
+  "notes": [],
+  "articles": [
+    {
+      "id": "schlage-pin-admin-access",
+      "title": "Door PINs become an administrator-only control",
+      "dek": "Schlage code management requires an admin even through scripts; existing automations keep working.",
+      "body": [
+        "A door code keeps working outside Home Assistant. Giving someone permission to operate a Schlage lock therefore also let them obtain lasting access by reading its PINs or adding their own. David Knowles separates those privileges by restricting code management to administrators.",
+        "The restriction covers listing codes as well as adding and deleting them. A non-admin user cannot bypass it by running a script that calls those actions. Automations are unaffected."
+      ],
+      "kind": "daily",
+      "placement": "lead",
+      "score": 96,
+      "contributors": [
+        "dknowles2"
+      ],
+      "contributorProfiles": [
+        {
+          "login": "dknowles2",
+          "name": "David Knowles",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/150213?v=4",
+          "profileUrl": "https://github.com/dknowles2"
+        }
+      ],
+      "reviewers": [
+        "silamon"
+      ],
+      "approvers": [
+        "silamon"
+      ],
+      "reviewerProfiles": [
+        {
+          "login": "silamon",
+          "name": "Simon Lamon",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/32477463?v=4",
+          "profileUrl": "https://github.com/silamon"
+        }
+      ],
+      "topics": [
+        "Home Assistant"
+      ],
+      "pullRequests": [
+        {
+          "id": "5543379112",
+          "title": "Require admin for Schlage PIN code actions",
+          "url": "https://github.com/home-assistant/core/pull/195204",
+          "repository": "home-assistant/core"
+        }
+      ],
+      "externalSources": [],
+      "media": []
+    },
+    {
+      "id": "device-builder-storage-warnings",
+      "title": "See what fills your build storage before space runs out",
+      "dek": "Device Builder identifies the largest builds and warns when data or build volumes run low.",
+      "body": [
+        "Firmware builds can accumulate until the next attempt runs out of room. Device Builder adds a Storage section showing free disk space and the space used by device builds, development tools and caches, configurations, and work done for other paired dashboards.",
+        "The five largest device builds appear below their total, which also includes leftovers from deleted devices. The tools-and-caches figure shows how much the existing Reset build environment action frees.",
+        "A warning appears when free space falls below 5 GB or 10 percent of the volume, whichever is larger. Attention markers in Settings lead back to Storage. When data and builds live on different volumes, the check uses the fullest one."
+      ],
+      "kind": "daily",
+      "placement": "feature",
+      "score": 90,
+      "contributors": [
+        "stvncode"
+      ],
+      "contributorProfiles": [
+        {
+          "login": "stvncode",
+          "name": "Steven Travers",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/25082266?v=4",
+          "profileUrl": "https://github.com/stvncode"
+        }
+      ],
+      "reviewers": [
+        "jesserockz"
+      ],
+      "approvers": [
+        "jesserockz"
+      ],
+      "reviewerProfiles": [
+        {
+          "login": "jesserockz",
+          "name": "Jesse Hills",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/3060199?v=4",
+          "profileUrl": "https://github.com/jesserockz"
+        }
+      ],
+      "topics": [
+        "ESPHome"
+      ],
+      "pullRequests": [
+        {
+          "id": "5390739799",
+          "title": "Report disk usage in initial_state and a disk_usage_updated event",
+          "url": "https://github.com/esphome/device-builder/pull/3078",
+          "repository": "esphome/device-builder"
+        },
+        {
+          "id": "5390887606",
+          "title": "Show disk usage in Settings and warn when space runs low",
+          "url": "https://github.com/esphome/device-builder-frontend/pull/2095",
+          "repository": "esphome/device-builder-frontend"
+        }
+      ],
+      "externalSources": [],
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/2026-11-30/device-builder-storage-warnings-884d4ff7ab98-1600w.webp",
+          "alt": "Device Builder Settings showing storage categories and the largest device builds in a test setup.",
+          "caption": "The new Storage view in a supplied test setup.",
+          "width": 1600,
+          "height": 1193,
+          "variants": [
+            {
+              "url": "/media/2026-11-30/device-builder-storage-warnings-884d4ff7ab98-480w.webp",
+              "width": 480,
+              "height": 358,
+              "bytes": 8076,
+              "type": "image/webp"
+            },
+            {
+              "url": "/media/2026-11-30/device-builder-storage-warnings-884d4ff7ab98-960w.webp",
+              "width": 960,
+              "height": 716,
+              "bytes": 24302,
+              "type": "image/webp"
+            },
+            {
+              "url": "/media/2026-11-30/device-builder-storage-warnings-884d4ff7ab98-1600w.webp",
+              "width": 1600,
+              "height": 1193,
+              "bytes": 47102,
+              "type": "image/webp"
+            }
+          ],
+          "bytes": 79480
+        }
+      ]
+    },
+    {
+      "id": "entity-names-upgrade-order",
+      "title": "Check Home Assistant before updating your ESPHome devices",
+      "dek": "Versions older than 2026.9 can lose existing sensor entries and helpers with the new naming behavior.",
+      "body": [
+        "Two different sensor names can become identical after punctuation or non-Latin characters are stripped out. ESPHome uses each original name to identify entities over its connection to Home Assistant, allowing those names to coexist.",
+        "Home Assistant must be at version 2026.9 or newer before installing firmware with this change. Older versions treat the entities as new, recreate their registry entries and can delete helpers built on them, including statistics, trend and template helpers created in the interface.",
+        "Saved device preferences move to the new identifiers where needed. MQTT messaging and Prometheus monitoring still use the simplified names, so their naming restrictions remain."
+      ],
+      "kind": "daily",
+      "placement": "feature",
+      "score": 88,
+      "contributors": [
+        "bdraco"
+      ],
+      "contributorProfiles": [
+        {
+          "login": "bdraco",
+          "name": "J. Nick Koston",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/663432?v=4",
+          "profileUrl": "https://github.com/bdraco"
+        }
+      ],
+      "reviewers": [
+        "swoboda1337"
+      ],
+      "approvers": [
+        "swoboda1337"
+      ],
+      "reviewerProfiles": [
+        {
+          "login": "swoboda1337",
+          "name": "Jonathan Swoboda",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/154711427?v=4",
+          "profileUrl": "https://github.com/swoboda1337"
+        }
+      ],
+      "topics": [
+        "ESPHome"
+      ],
+      "pullRequests": [
+        {
+          "id": "5532664422",
+          "title": "[core] Hash entity keys from the raw name again",
+          "url": "https://github.com/esphome/esphome/pull/23400",
+          "repository": "esphome/esphome"
+        }
+      ],
+      "externalSources": [],
+      "media": []
+    },
+    {
+      "id": "enphase-generator-exercise-controls",
+      "title": "Set the backup generator’s exercise schedule",
+      "dek": "An Enphase IQ System Controller also gains a switch for allowing generator-powered battery charging.",
+      "body": [
+        "A generator that sits idle between outages still needs its regular exercise run. New controls set the weekday, start time, duration and number of weeks between runs for a standby generator connected through an Enphase IQ System Controller.",
+        "Arie Catsman adds the controls to the generator device introduced for monitoring earlier this month. A separate switch permits or prevents using the generator to charge the batteries. These additions configure the schedule and charging permission; they do not add a direct start or stop button."
+      ],
+      "kind": "daily",
+      "placement": "feature",
+      "score": 88,
+      "contributors": [
+        "catsmanac"
+      ],
+      "contributorProfiles": [
+        {
+          "login": "catsmanac",
+          "name": "Arie Catsman",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/120491684?v=4",
+          "profileUrl": "https://github.com/catsmanac"
+        }
+      ],
+      "reviewers": [
+        "frenck",
+        "joostlek",
+        "NoRi2909"
+      ],
+      "approvers": [
+        "frenck",
+        "joostlek"
+      ],
+      "reviewerProfiles": [
+        {
+          "login": "frenck",
+          "name": "Franck Nijhof",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/195327?v=4",
+          "profileUrl": "https://github.com/frenck"
+        },
+        {
+          "login": "joostlek",
+          "name": "Joost Lekkerkerker",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/7083755?v=4",
+          "profileUrl": "https://github.com/joostlek"
+        },
+        {
+          "login": "NoRi2909",
+          "name": "Norbert Rittel",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/179329902?v=4",
+          "profileUrl": "https://github.com/NoRi2909"
+        }
+      ],
+      "topics": [
+        "Home Assistant"
+      ],
+      "pullRequests": [
+        {
+          "id": "5538232528",
+          "title": "Document enphase_enphase standby generator controls",
+          "url": "https://github.com/home-assistant/home-assistant.io/pull/51289",
+          "repository": "home-assistant/home-assistant.io"
+        },
+        {
+          "id": "5538225011",
+          "title": "Add standby generator controls to enphase_envoy",
+          "url": "https://github.com/home-assistant/core/pull/195145",
+          "repository": "home-assistant/core"
+        }
+      ],
+      "externalSources": [],
+      "media": []
+    },
+    {
+      "id": "sonos-live-sources-less-delay",
+      "title": "Live sound reaches Sonos with less delay",
+      "dek": "Separate radio settings also avoid sending a compressed station as a much larger lossless stream.",
+      "body": [
+        "A live source sent to a Sonos S2 speaker uses uncompressed sound by default. In a test with an Era 100 and a generated live source, the delay fell from almost four seconds to about one second. Spotify Connect and AirPlay Receiver are examples of the sources this path serves, but the measurement did not use either service directly.",
+        "Music Assistant supplies a little silence when a live source pauses or runs short of audio, helping the speaker keep its connection. Compressed playback remains available. Compressed lossless stays unavailable for these sources because it would add several seconds of delay.",
+        "Radio gets a separate quality choice. Its default follows the station: an MP3 or AAC station travels to the player as compressed audio, while a lossless or unidentified station uses the player’s usual setting. Listeners can instead choose a fixed level. On Sonos, the compressed radio path also carries track titles to the speaker."
+      ],
+      "kind": "daily",
+      "placement": "feature",
+      "score": 83,
+      "contributors": [
+        "marcelveldt"
+      ],
+      "contributorProfiles": [
+        {
+          "login": "marcelveldt",
+          "name": "Marcel van der Veldt",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/6389780?v=4",
+          "profileUrl": "https://github.com/marcelveldt"
+        }
+      ],
+      "reviewers": [],
+      "approvers": [],
+      "reviewerProfiles": [],
+      "topics": [
+        "Music Assistant"
+      ],
+      "pullRequests": [
+        {
+          "id": "5553834561",
+          "title": "Playback quality: live sources lossless on Sonos",
+          "url": "https://github.com/music-assistant/server/pull/8314",
+          "repository": "music-assistant/server"
+        },
+        {
+          "id": "5550162302",
+          "title": "Playback quality: separate settings for radio and live sources",
+          "url": "https://github.com/music-assistant/server/pull/8299",
+          "repository": "music-assistant/server"
+        }
+      ],
+      "externalSources": [],
+      "media": []
+    },
+    {
+      "id": "matter-group-permissions-rollback",
+      "title": "Rejected group requests stop leaving access behind",
+      "dek": "The correction applies to applications built on the Matter.js communication library.",
+      "body": [
+        "A failed request to join a Matter group could still leave a device accepting that group’s commands. The client saw an error and the group was absent from the membership list, but its active keys and control permissions survived until a restart or another membership change.",
+        "Matter.js ties those permissions to the final recorded membership instead of applying them while the request is still being checked. A request that rolls back cannot leave its new access rules active."
+      ],
+      "kind": "daily",
+      "placement": "feature",
+      "score": 81,
+      "contributors": [
+        "Apollon77"
+      ],
+      "contributorProfiles": [
+        {
+          "login": "Apollon77",
+          "name": "Ingo Fischer",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/11976694?v=4",
+          "profileUrl": "https://github.com/Apollon77"
+        }
+      ],
+      "reviewers": [],
+      "approvers": [],
+      "reviewerProfiles": [],
+      "topics": [
+        "Matter.js"
+      ],
+      "pullRequests": [
+        {
+          "id": "5529093935",
+          "title": "fix(node): apply runtime group state only from committed state",
+          "url": "https://github.com/matter-js/matter.js/pull/5070",
+          "repository": "matter-js/matter.js"
+        }
+      ],
+      "externalSources": [],
+      "media": []
+    },
+    {
+      "id": "cast-dlna-queue-endings",
+      "title": "Queues play through without skipped endings or unwanted repeats",
+      "dek": "Cast fixes cover tracks fetched in pieces; compatible DLNA speakers get a fallback when the next song fails to start.",
+      "body": [
+        "A Nest Hub could drop the last ten to twelve seconds of a song, or wait half a minute before continuing, when the audio file was shorter than the length it had been promised. Music Assistant fills the small missing tail with silence so Cast speakers can finish the track. The reported checks covered a Nest Hub, Chromecast Audio and Samsung Music Frame.",
+        "A second Cast correction stops the same next song being queued twice when a speaker downloads a long track in parts. Those duplicates could otherwise keep playing after the queue had ended.",
+        "Compatible DLNA network speakers default to individual tracks when they support receiving the next song in advance. If that handover fails, Music Assistant starts the waiting song itself after a few seconds. Continuous flow mode remains available, and stays mandatory for speakers without that capability. A stop pressed in a song’s final seconds can still be mistaken for its end.",
+        "Before playing an announcement or other new audio, a DLNA speaker also releases any old next track it still holds. That prevents it trying to play a stale song afterwards and ending in an error."
+      ],
+      "kind": "daily",
+      "placement": "feature",
+      "score": 80,
+      "contributors": [
+        "marcelveldt"
+      ],
+      "contributorProfiles": [
+        {
+          "login": "marcelveldt",
+          "name": "Marcel van der Veldt",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/6389780?v=4",
+          "profileUrl": "https://github.com/marcelveldt"
+        }
+      ],
+      "reviewers": [],
+      "approvers": [],
+      "reviewerProfiles": [],
+      "topics": [
+        "Music Assistant"
+      ],
+      "pullRequests": [
+        {
+          "id": "5552797266",
+          "title": "Fix tracks that stop before their end on Google Cast speakers",
+          "url": "https://github.com/music-assistant/server/pull/8309",
+          "repository": "music-assistant/server"
+        },
+        {
+          "id": "5556328864",
+          "title": "Fix Cast speakers playing tracks again after the queue has ended",
+          "url": "https://github.com/music-assistant/server/pull/8322",
+          "repository": "music-assistant/server"
+        },
+        {
+          "id": "5550915691",
+          "title": "Play DLNA speakers track by track when they support it",
+          "url": "https://github.com/music-assistant/server/pull/8303",
+          "repository": "music-assistant/server"
+        },
+        {
+          "id": "5555500748",
+          "title": "Fix a DLNA speaker playing an old next track after an announcement",
+          "url": "https://github.com/music-assistant/server/pull/8315",
+          "repository": "music-assistant/server"
+        }
+      ],
+      "externalSources": [],
+      "media": []
+    },
+    {
+      "id": "rfm69-radio-component",
+      "title": "Bring RFM69 radios into homemade sensor links",
+      "dek": "Reception tests include a weather station and air-quality sensor; decoding still needs a configured project.",
+      "body": [
+        "Makers using RFM69 modules gain an ESPHome driver for sending and receiving radio packets without Wi-Fi. The component supports triggers for received packets and the existing tools for passing data between configured devices.",
+        "Keith Burzinski tested reception from a Fine Offset WS90 weather station and WH41 air-quality sensor, with decoded readings matching the vendor gateway. This is radio support for configured projects, rather than an automatic weather-station integration.",
+        "Older SX1231 chip revisions are rejected. Supported modules include SX1231H and RFM69W, CW, HW and HCW; this is not LoRa radio or a mesh-networking implementation."
+      ],
+      "kind": "daily",
+      "placement": "brief",
+      "score": 83,
+      "contributors": [
+        "kbx81"
+      ],
+      "contributorProfiles": [
+        {
+          "login": "kbx81",
+          "name": "Keith Burzinski",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/21233191?v=4",
+          "profileUrl": "https://github.com/kbx81"
+        }
+      ],
+      "reviewers": [
+        "bdraco"
+      ],
+      "approvers": [
+        "bdraco"
+      ],
+      "reviewerProfiles": [
+        {
+          "login": "bdraco",
+          "name": "J. Nick Koston",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/663432?v=4",
+          "profileUrl": "https://github.com/bdraco"
+        }
+      ],
+      "topics": [
+        "ESPHome"
+      ],
+      "pullRequests": [
+        {
+          "id": "5448848172",
+          "title": "[sx1231] Add SX1231 / RFM69 radio component",
+          "url": "https://github.com/esphome/esphome/pull/23170",
+          "repository": "esphome/esphome"
+        }
+      ],
+      "externalSources": [],
+      "media": []
+    },
+    {
+      "id": "dutch-all-lights-whole-house",
+      "title": "“Alle lichten uit” reaches the whole house",
+      "dek": "Add “hier” to keep the Dutch command within the voice satellite’s room.",
+      "body": [
+        "Saying “doe alle lichten uit”, “alle lichten uit” or “doe overal het licht uit” changes from switching off lights near the satellite to switching them off throughout the home. The revised Dutch sentences align that meaning with English and German.",
+        "Martijn van der Pol adds clearer ways to keep the request local, such as “doe alle lichten hier uit”, alongside more natural commands including “het licht mag aan”. Fans retain their narrower scope: “zet alle ventilatoren uit” still applies to the satellite’s area because whole-house fan commands need separate support."
+      ],
+      "kind": "daily",
+      "placement": "brief",
+      "score": 79,
+      "contributors": [
+        "TheFes"
+      ],
+      "contributorProfiles": [
+        {
+          "login": "TheFes",
+          "name": "Martijn van der Pol",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/28803438?v=4",
+          "profileUrl": "https://github.com/TheFes"
+        }
+      ],
+      "reviewers": [],
+      "approvers": [],
+      "reviewerProfiles": [],
+      "topics": [
+        "Voice"
+      ],
+      "pullRequests": [
+        {
+          "id": "5545217340",
+          "title": "[NL] Tighten and extend sentences for the TurnOn/TurnOff by domain intents",
+          "url": "https://github.com/OHF-Voice/intents/pull/4373",
+          "repository": "OHF-Voice/intents"
+        }
+      ],
+      "externalSources": [],
+      "media": []
+    },
+    {
+      "id": "zwave-mains-sensor-migration",
+      "title": "Power-loss automations need the replacement sensor’s opposite state",
+      "dek": "A repair lists affected scripts and automations before the old Z-Wave entity is removed in July 2027.",
+      "body": [
+        "An automation watching “AC mains disconnected” will need to use “AC mains re-connected” instead—and reverse its condition. The replacement is on when power is connected and off when it is disconnected.",
+        "Home Assistant deprecates the duplicate Z-Wave JS sensor while keeping existing entities enabled. A repair lists automations and scripts that use it when a replacement exists. The old sensor is scheduled for removal in Home Assistant 2027.7.",
+        "Devices that expose the disconnected state without a corresponding replacement retain their current behavior and do not receive this repair."
+      ],
+      "kind": "daily",
+      "placement": "brief",
+      "score": 78,
+      "contributors": [
+        "MartinHjelmare"
+      ],
+      "contributorProfiles": [
+        {
+          "login": "MartinHjelmare",
+          "name": "Martin Hjelmare",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/3181692?v=4",
+          "profileUrl": "https://github.com/MartinHjelmare"
+        }
+      ],
+      "reviewers": [
+        "silamon"
+      ],
+      "approvers": [
+        "silamon"
+      ],
+      "reviewerProfiles": [
+        {
+          "login": "silamon",
+          "name": "Simon Lamon",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/32477463?v=4",
+          "profileUrl": "https://github.com/silamon"
+        }
+      ],
+      "topics": [
+        "Z-Wave JS"
+      ],
+      "pullRequests": [
+        {
+          "id": "5516901373",
+          "title": "Deprecate Z-Wave AC mains disconnected binary sensor",
+          "url": "https://github.com/home-assistant/core/pull/194887",
+          "repository": "home-assistant/core"
+        }
+      ],
+      "externalSources": [],
+      "media": []
+    },
+    {
+      "id": "lifx-infrared-brightness-slider",
+      "title": "Fine-tune the infrared light beyond four presets",
+      "dek": "LIFX Nightvision owners also get a repair notice for replacing the retiring selector.",
+      "body": [
+        "Nightvision bulbs accept a continuous range of infrared output, but their Home Assistant control offered only off, 25%, 50% and full brightness. Avi Miller replaces those choices with a slider covering 0–100%.",
+        "The old selector is scheduled for removal in July 2027. A repair checks whether automations or scripts still use it and links to the affected editors before allowing it to be removed. The replacement uses a number value rather than a named preset."
+      ],
+      "kind": "daily",
+      "placement": "brief",
+      "score": 77,
+      "contributors": [
+        "Djelibeybi"
+      ],
+      "contributorProfiles": [
+        {
+          "login": "Djelibeybi",
+          "name": "Avi Miller",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/103232?v=4",
+          "profileUrl": "https://github.com/Djelibeybi"
+        }
+      ],
+      "reviewers": [
+        "frenck",
+        "silamon"
+      ],
+      "approvers": [
+        "frenck",
+        "silamon"
+      ],
+      "reviewerProfiles": [
+        {
+          "login": "frenck",
+          "name": "Franck Nijhof",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/195327?v=4",
+          "profileUrl": "https://github.com/frenck"
+        },
+        {
+          "login": "silamon",
+          "name": "Simon Lamon",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/32477463?v=4",
+          "profileUrl": "https://github.com/silamon"
+        }
+      ],
+      "topics": [
+        "Home Assistant"
+      ],
+      "pullRequests": [
+        {
+          "id": "5511839882",
+          "title": "Document the LIFX infrared brightness number entity",
+          "url": "https://github.com/home-assistant/home-assistant.io/pull/51225",
+          "repository": "home-assistant/home-assistant.io"
+        },
+        {
+          "id": "5511844227",
+          "title": "Replace the LIFX infrared brightness select with a number entity",
+          "url": "https://github.com/home-assistant/core/pull/194779",
+          "repository": "home-assistant/core"
+        }
+      ],
+      "externalSources": [],
+      "media": []
+    },
+    {
+      "id": "fujitsu-remote-model-control",
+      "title": "An air conditioner that only obeyed “off” regains its controls",
+      "dek": "Selecting the AR-REW4E remote model also enables the correct half-degree Celsius settings.",
+      "body": [
+        "A Fujitsu unit could beep at a command without changing mode, while Home Assistant displayed the requested setting. Its AR-REW4E remote uses different command bytes from the model ESPHome previously assumed; switching off worked because that command uses a different format.",
+        "The new model option selects the right commands and temperature encoding for both sending and receiving. AR-REW4E uses half-degree Celsius steps, while the existing default model keeps whole-degree steps. Fahrenheit-encoded incoming frames remain unsupported.",
+        "@delight-f verified that the previously ignored commands work on the unit. This is their first contribution to ESPHome."
+      ],
+      "kind": "daily",
+      "placement": "brief",
+      "score": 77,
+      "contributors": [
+        "delight-f"
+      ],
+      "contributorProfiles": [
+        {
+          "login": "delight-f",
+          "name": null,
+          "avatarUrl": "https://avatars.githubusercontent.com/u/76928118?v=4",
+          "profileUrl": "https://github.com/delight-f"
+        }
+      ],
+      "reviewers": [
+        "bdraco"
+      ],
+      "approvers": [
+        "bdraco"
+      ],
+      "reviewerProfiles": [
+        {
+          "login": "bdraco",
+          "name": "J. Nick Koston",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/663432?v=4",
+          "profileUrl": "https://github.com/bdraco"
+        }
+      ],
+      "topics": [
+        "ESPHome"
+      ],
+      "pullRequests": [
+        {
+          "id": "5535757341",
+          "title": "[fujitsu_general] Add a model option for ARRAH2E and ARREW4E remotes",
+          "url": "https://github.com/esphome/esphome/pull/23423",
+          "repository": "esphome/esphome"
+        }
+      ],
+      "externalSources": [],
+      "media": []
+    },
+    {
+      "id": "linux-voice-short-sound-delay",
+      "title": "A short chime leaves less waiting before you speak",
+      "dek": "The Linux assistant also avoids clipping the end of sounds on the tested PulseAudio setup.",
+      "body": [
+        "A wake chime could finish audibly while the assistant still waited before listening. Linux Voice Assistant estimates the audio left to play instead of applying one fixed delay to every clip. In a PulseAudio timing test, a 0.3-second chime was reported complete after 0.44 seconds, down from about 0.92 seconds.",
+        "A related adjustment also preserves the end of short sounds on the tested desktop audio setup. A 0.3-second tone reached the output in full instead of losing roughly its final tenth of a second. An earlier Raspberry Pi measurement showed no difference, and outputs that need leading silence may behave differently."
+      ],
+      "kind": "daily",
+      "placement": "brief",
+      "score": 76,
+      "contributors": [
+        "florian-asche"
+      ],
+      "contributorProfiles": [
+        {
+          "login": "florian-asche",
+          "name": "Florian Asche",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/2785700?v=4",
+          "profileUrl": "https://github.com/florian-asche"
+        }
+      ],
+      "reviewers": [],
+      "approvers": [],
+      "reviewerProfiles": [],
+      "topics": [
+        "Voice"
+      ],
+      "pullRequests": [
+        {
+          "id": "5537100778",
+          "title": "Finish short sounds when their audio has been played out",
+          "url": "https://github.com/OHF-Voice/linux-voice-assistant/pull/654",
+          "repository": "OHF-Voice/linux-voice-assistant"
+        },
+        {
+          "id": "5545545032",
+          "title": "Stop playing silence around every sound in the mpv players",
+          "url": "https://github.com/OHF-Voice/linux-voice-assistant/pull/660",
+          "repository": "OHF-Voice/linux-voice-assistant"
+        }
+      ],
+      "externalSources": [],
+      "media": []
+    },
+    {
+      "id": "audio-tls13-by-default",
+      "title": "Spoken replies can reach servers requiring newer encryption",
+      "dek": "ESPHome audio components enable TLS 1.3 without a manual build setting.",
+      "body": [
+        "A device fetching a spoken reply or music over an encrypted HTTPS connection can fail before playback starts if the server accepts only TLS 1.3. ESPHome’s speaker media player and web audio source enable that newer encryption protocol automatically.",
+        "This matters for setups explicitly using a TLS 1.3-only server, including Home Assistant’s optional Modern v6 profile. A companion change logs a useful error when opening an HTTPS address fails, while keeping the signed media URL out of the log.",
+        "Earlier work repaired devices whose configurations already requested TLS 1.3. Enabling it for the audio components removes that manual setup step, though an explicit setting can still turn it off."
+      ],
+      "kind": "daily",
+      "placement": "brief",
+      "score": 75,
+      "contributors": [
+        "martijnbuts"
+      ],
+      "contributorProfiles": [
+        {
+          "login": "martijnbuts",
+          "name": null,
+          "avatarUrl": "https://avatars.githubusercontent.com/u/103023334?v=4",
+          "profileUrl": "https://github.com/martijnbuts"
+        }
+      ],
+      "reviewers": [
+        "bdraco"
+      ],
+      "approvers": [
+        "bdraco"
+      ],
+      "reviewerProfiles": [
+        {
+          "login": "bdraco",
+          "name": "J. Nick Koston",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/663432?v=4",
+          "profileUrl": "https://github.com/bdraco"
+        }
+      ],
+      "topics": [
+        "ESPHome"
+      ],
+      "pullRequests": [
+        {
+          "id": "5548170098",
+          "title": "[esp32] Add an option and a helper to offer TLS 1.3",
+          "url": "https://github.com/esphome/esphome/pull/23494",
+          "repository": "esphome/esphome"
+        },
+        {
+          "id": "5548177462",
+          "title": "[speaker][audio_http] Offer TLS 1.3 when fetching media",
+          "url": "https://github.com/esphome/esphome/pull/23495",
+          "repository": "esphome/esphome"
+        },
+        {
+          "id": "5544544521",
+          "title": "[audio] Say why opening an https URL failed",
+          "url": "https://github.com/esphome/esphome/pull/23465",
+          "repository": "esphome/esphome"
+        },
+        {
+          "id": "5548173401",
+          "title": "[esp32] Document enable_mbedtls_tls13",
+          "url": "https://github.com/esphome/esphome.io/pull/8298",
+          "repository": "esphome/esphome.io"
+        }
+      ],
+      "externalSources": [],
+      "media": []
+    },
+    {
+      "id": "opensubsonic-household-library-sync",
+      "title": "Library scans spare a shared music server thousands of requests",
+      "dek": "OpenSubsonic lyrics load when needed, reducing rate-limit failures for households with several accounts.",
+      "body": [
+        "Each household member can connect to the same music server with their own account, keeping listening records separate. But each connection scans its collection. In James MacDonald’s 7,700-track library, unnecessary lyrics lookups accounted for about 7,700 of roughly 10,000 requests per scan.",
+        "His first contribution to Music Assistant’s server removes those lookups from library and album-track listings, while still retrieving lyrics when needed. The change extends an approach already used for playlists and searches to the scans that pushed several accounts over his server’s request limit."
+      ],
+      "kind": "daily",
+      "placement": "brief",
+      "score": 74,
+      "contributors": [
+        "jDmacD"
+      ],
+      "contributorProfiles": [
+        {
+          "login": "jDmacD",
+          "name": "James MacDonald",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/6770688?v=4",
+          "profileUrl": "https://github.com/jDmacD"
+        }
+      ],
+      "reviewers": [
+        "khers"
+      ],
+      "approvers": [
+        "khers"
+      ],
+      "reviewerProfiles": [
+        {
+          "login": "khers",
+          "name": "Eric Munson",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/11153535?v=4",
+          "profileUrl": "https://github.com/khers"
+        }
+      ],
+      "topics": [
+        "Music Assistant"
+      ],
+      "pullRequests": [
+        {
+          "id": "5543400308",
+          "title": "Sync OpenSubsonic library and album tracks without per-track lyrics fetches",
+          "url": "https://github.com/music-assistant/server/pull/8286",
+          "repository": "music-assistant/server"
+        }
+      ],
+      "externalSources": [],
+      "media": []
+    },
+    {
+      "id": "knx-ai-building-spaces",
+      "title": "Give an AI assistant the building’s room map",
+      "dek": "The tools read an imported KNX project’s floors and spaces, separately from Home Assistant areas.",
+      "body": [
+        "A room identifier means little to an assistant that cannot find the floor or building it belongs to. Matthias Alphart adds tools that list and describe spaces in an imported ETS project—the configuration file for a KNX installation.",
+        "The assistant can inspect a room’s enclosing spaces, its subspaces and the devices and functions placed in it, then narrow device searches to that location. These are the locations recorded in the KNX project, not Home Assistant areas."
+      ],
+      "kind": "daily",
+      "placement": "brief",
+      "score": 73,
+      "contributors": [
+        "farmio"
+      ],
+      "contributorProfiles": [
+        {
+          "login": "farmio",
+          "name": "Matthias Alphart",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/12422879?v=4",
+          "profileUrl": "https://github.com/farmio"
+        }
+      ],
+      "reviewers": [
+        "silamon"
+      ],
+      "approvers": [
+        "silamon"
+      ],
+      "reviewerProfiles": [
+        {
+          "login": "silamon",
+          "name": "Simon Lamon",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/32477463?v=4",
+          "profileUrl": "https://github.com/silamon"
+        }
+      ],
+      "topics": [
+        "Home Assistant"
+      ],
+      "pullRequests": [
+        {
+          "id": "5539226529",
+          "title": "Expose the ETS building structure in the KNX LLM API",
+          "url": "https://github.com/home-assistant/core/pull/195156",
+          "repository": "home-assistant/core"
+        }
+      ],
+      "externalSources": [],
+      "media": []
+    },
+    {
+      "id": "duco-air-quality-targets",
+      "title": "Adjust the air-quality targets that drive ventilation",
+      "dek": "Duco nodes expose carbon-dioxide and humidity setpoints as configuration controls.",
+      "body": [
+        "A room’s ventilation target becomes adjustable through ESPHome instead of only readable as an air-quality measurement. New number controls read and change the carbon-dioxide and relative-humidity setpoints on supported Duco nodes.",
+        "The carbon-dioxide control spans 0–2,000 parts per million in steps of 10; humidity spans 0–90 percent in steps of five. Home Assistant lists both under the device’s configuration controls, and a change reads back the stored value immediately."
+      ],
+      "kind": "daily",
+      "placement": "brief",
+      "score": 71,
+      "contributors": [
+        "w1ll14m"
+      ],
+      "contributorProfiles": [
+        {
+          "login": "w1ll14m",
+          "name": null,
+          "avatarUrl": "https://avatars.githubusercontent.com/u/514392?v=4",
+          "profileUrl": "https://github.com/w1ll14m"
+        }
+      ],
+      "reviewers": [
+        "bdraco"
+      ],
+      "approvers": [
+        "bdraco"
+      ],
+      "reviewerProfiles": [
+        {
+          "login": "bdraco",
+          "name": "J. Nick Koston",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/663432?v=4",
+          "profileUrl": "https://github.com/bdraco"
+        }
+      ],
+      "topics": [
+        "ESPHome"
+      ],
+      "pullRequests": [
+        {
+          "id": "5517132135",
+          "title": "[duco] Add DucoSetpoint for CO2 and RH",
+          "url": "https://github.com/esphome/esphome/pull/23348",
+          "repository": "esphome/esphome"
+        }
+      ],
+      "externalSources": [],
+      "media": []
+    },
+    {
+      "id": "google-health-heart-rate-sensors",
+      "title": "Heart-rate readings join the health dashboard",
+      "dek": "Google Health supplies the latest and daily average, with optional minimum and maximum sensors.",
+      "body": [
+        "A fifteen-minute refresh brings pulse measurements into Home Assistant without waiting for the hourly body-measurement update. The Google Health connection enables the latest heart rate and the day’s average by default, while minimum and maximum readings are optional.",
+        "Allen Porter uses the existing permission for health metrics and measurements; the new readings do not require a separate permission."
+      ],
+      "kind": "daily",
+      "placement": "brief",
+      "score": 70,
+      "contributors": [
+        "allenporter"
+      ],
+      "contributorProfiles": [
+        {
+          "login": "allenporter",
+          "name": "Allen Porter",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/6026418?v=4",
+          "profileUrl": "https://github.com/allenporter"
+        }
+      ],
+      "reviewers": [
+        "frenck",
+        "silamon"
+      ],
+      "approvers": [
+        "frenck",
+        "silamon"
+      ],
+      "reviewerProfiles": [
+        {
+          "login": "frenck",
+          "name": "Franck Nijhof",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/195327?v=4",
+          "profileUrl": "https://github.com/frenck"
+        },
+        {
+          "login": "silamon",
+          "name": "Simon Lamon",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/32477463?v=4",
+          "profileUrl": "https://github.com/silamon"
+        }
+      ],
+      "topics": [
+        "Home Assistant"
+      ],
+      "pullRequests": [
+        {
+          "id": "5543946773",
+          "title": "Add heart rate sensors to Google Health docs",
+          "url": "https://github.com/home-assistant/home-assistant.io/pull/51304",
+          "repository": "home-assistant/home-assistant.io"
+        },
+        {
+          "id": "5543939812",
+          "title": "Add heart rate sensors to Google Health",
+          "url": "https://github.com/home-assistant/core/pull/195213",
+          "repository": "home-assistant/core"
+        }
+      ],
+      "externalSources": [],
+      "media": []
+    },
+    {
+      "id": "velbus-devices-follow-live-bus",
+      "title": "Added Velbus devices appear without a restart",
+      "dek": "Velbus also clears removed modules and their entities after a full scan.",
+      "body": [
+        "A module that appeared after initial setup could be missing from Home Assistant even though it was present on the Velbus network. Ongoing discovery adds devices and channels as the bus changes, across the integration’s platforms.",
+        "Maikel Punie also removes stale device records and their entities after a full scan. Reconnecting triggers a rescan, with repeated requests held back to avoid overwhelming the connection."
+      ],
+      "kind": "daily",
+      "placement": "brief",
+      "score": 70,
+      "contributors": [
+        "cereal2nd"
+      ],
+      "contributorProfiles": [
+        {
+          "login": "cereal2nd",
+          "name": "Maikel Punie",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/3715825?v=4",
+          "profileUrl": "https://github.com/cereal2nd"
+        }
+      ],
+      "reviewers": [
+        "silamon"
+      ],
+      "approvers": [
+        "silamon"
+      ],
+      "reviewerProfiles": [
+        {
+          "login": "silamon",
+          "name": "Simon Lamon",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/32477463?v=4",
+          "profileUrl": "https://github.com/silamon"
+        }
+      ],
+      "topics": [
+        "Home Assistant"
+      ],
+      "pullRequests": [
+        {
+          "id": "5255258783",
+          "title": "Add dynamic and stale device handling to Velbus",
+          "url": "https://github.com/home-assistant/core/pull/192005",
+          "repository": "home-assistant/core"
+        }
+      ],
+      "externalSources": [],
+      "media": []
+    },
+    {
+      "id": "plug32-current-noise",
+      "title": "An idle smart plug stops reporting phantom current",
+      "dek": "The ESPHome power-meter correction also prevents gaps in readings from steady loads such as heaters.",
+      "body": [
+        "A LocalBytes Plug32 with nothing connected could report about 0.15 amps from measurement noise. The HLW8032 driver applies the chip’s measurement floor so that this no-load reading becomes zero.",
+        "The same change keeps the power-factor measurement—the relationship between useful power and the electricity drawn—available when measurement noise pushes it just beyond its valid range. The shared driver correction addresses gaps observed with steady loads such as heaters.",
+        "This is @MichaelMKKelly’s first contribution to ESPHome."
+      ],
+      "kind": "daily",
+      "placement": "brief",
+      "score": 70,
+      "contributors": [
+        "MichaelMKKelly"
+      ],
+      "contributorProfiles": [
+        {
+          "login": "MichaelMKKelly",
+          "name": null,
+          "avatarUrl": "https://avatars.githubusercontent.com/u/100048727?v=4",
+          "profileUrl": "https://github.com/MichaelMKKelly"
+        }
+      ],
+      "reviewers": [
+        "bdraco",
+        "rici4kubicek"
+      ],
+      "approvers": [
+        "bdraco",
+        "rici4kubicek"
+      ],
+      "reviewerProfiles": [
+        {
+          "login": "bdraco",
+          "name": "J. Nick Koston",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/663432?v=4",
+          "profileUrl": "https://github.com/bdraco"
+        },
+        {
+          "login": "rici4kubicek",
+          "name": "Richard Kubíček",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/16214392?v=4",
+          "profileUrl": "https://github.com/rici4kubicek"
+        }
+      ],
+      "topics": [
+        "ESPHome"
+      ],
+      "pullRequests": [
+        {
+          "id": "5544243646",
+          "title": "[hlw8032] Clamp a power factor above 1 and gate current on a 50mA minimum",
+          "url": "https://github.com/esphome/esphome/pull/23463",
+          "repository": "esphome/esphome"
+        }
+      ],
+      "externalSources": [],
+      "media": []
+    },
+    {
+      "id": "palazzetti-motorized-stove-door",
+      "title": "Open a supported stove’s motorized door from Home Assistant",
+      "dek": "Compatible Palazzetti models expose open and close commands.",
+      "body": [
+        "A stove with a supported motorized door gets a door control alongside its existing Palazzetti entities. The integration creates it only when the stove reports that door control is available.",
+        "The commands open or close the door. A communication failure or a rejected command is reported as an error."
+      ],
+      "kind": "daily",
+      "placement": "brief",
+      "score": 66,
+      "contributors": [
+        "dotvav"
+      ],
+      "contributorProfiles": [
+        {
+          "login": "dotvav",
+          "name": "dotvav",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/2826930?v=4",
+          "profileUrl": "https://github.com/dotvav"
+        }
+      ],
+      "reviewers": [
+        "frenck",
+        "joostlek"
+      ],
+      "approvers": [
+        "frenck",
+        "joostlek"
+      ],
+      "reviewerProfiles": [
+        {
+          "login": "frenck",
+          "name": "Franck Nijhof",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/195327?v=4",
+          "profileUrl": "https://github.com/frenck"
+        },
+        {
+          "login": "joostlek",
+          "name": "Joost Lekkerkerker",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/7083755?v=4",
+          "profileUrl": "https://github.com/joostlek"
+        }
+      ],
+      "topics": [
+        "Home Assistant"
+      ],
+      "pullRequests": [
+        {
+          "id": "5513518233",
+          "title": "Add cover platform to Palazzetti documentation",
+          "url": "https://github.com/home-assistant/home-assistant.io/pull/51227",
+          "repository": "home-assistant/home-assistant.io"
+        },
+        {
+          "id": "5513528259",
+          "title": "Add cover platform to Palazzetti integration",
+          "url": "https://github.com/home-assistant/core/pull/194811",
+          "repository": "home-assistant/core"
+        }
+      ],
+      "externalSources": [],
+      "media": []
+    },
+    {
+      "id": "miele-hood-filter-saturation",
+      "title": "Cooker-hood filters show how full they are",
+      "dek": "Compatible Miele appliances expose separate grease and charcoal saturation readings.",
+      "body": [
+        "Two diagnostic sensors expose filter saturation values that compatible cooker hoods already provide. That makes grease and charcoal filter condition visible alongside the appliance’s other readings.",
+        "Steven makes a first contribution to Home Assistant Core with the addition, verified on a DAS4630 hood. The readings are percentages rather than an inferred maintenance schedule."
+      ],
+      "kind": "daily",
+      "placement": "brief",
+      "score": 66,
+      "contributors": [
+        "steven-cardini"
+      ],
+      "contributorProfiles": [
+        {
+          "login": "steven-cardini",
+          "name": "Steven",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/6807298?v=4",
+          "profileUrl": "https://github.com/steven-cardini"
+        }
+      ],
+      "reviewers": [
+        "astrandb",
+        "frenck",
+        "silamon"
+      ],
+      "approvers": [
+        "astrandb",
+        "frenck",
+        "silamon"
+      ],
+      "reviewerProfiles": [
+        {
+          "login": "astrandb",
+          "name": "Åke Strandberg",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/5016010?v=4",
+          "profileUrl": "https://github.com/astrandb"
+        },
+        {
+          "login": "frenck",
+          "name": "Franck Nijhof",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/195327?v=4",
+          "profileUrl": "https://github.com/frenck"
+        },
+        {
+          "login": "silamon",
+          "name": "Simon Lamon",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/32477463?v=4",
+          "profileUrl": "https://github.com/silamon"
+        }
+      ],
+      "topics": [
+        "Home Assistant"
+      ],
+      "pullRequests": [
+        {
+          "id": "5381311741",
+          "title": "Add Miele hood filter saturation sensors",
+          "url": "https://github.com/home-assistant/home-assistant.io/pull/50833",
+          "repository": "home-assistant/home-assistant.io"
+        },
+        {
+          "id": "5381238050",
+          "title": "Add Miele hood grease and charcoal filter saturation sensors",
+          "url": "https://github.com/home-assistant/core/pull/193314",
+          "repository": "home-assistant/core"
+        }
+      ],
+      "externalSources": [],
+      "media": []
+    },
+    {
+      "id": "samsung-h-j-tv-pairing",
+      "title": "Older Samsung TVs get past a failed setup",
+      "dek": "Some H- and J-series models need the encrypted control connection checked directly.",
+      "body": [
+        "A television could support remote commands but still fail setup because it did not offer the newer device-information interface. Detection checks the encrypted connection before falling back to the older method, so the missing interface no longer rules out these models.",
+        "The television owner verified PIN pairing and remote-key commands on a UE55H6400. The correction targets affected H/J models that provide encrypted remote control but lack the newer device-information interface."
+      ],
+      "kind": "daily",
+      "placement": "brief",
+      "score": 65,
+      "contributors": [
+        "chemelli74"
+      ],
+      "contributorProfiles": [
+        {
+          "login": "chemelli74",
+          "name": "Simone Chemelli",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/57354320?v=4",
+          "profileUrl": "https://github.com/chemelli74"
+        }
+      ],
+      "reviewers": [
+        "silamon"
+      ],
+      "approvers": [
+        "silamon"
+      ],
+      "reviewerProfiles": [
+        {
+          "login": "silamon",
+          "name": "Simon Lamon",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/32477463?v=4",
+          "profileUrl": "https://github.com/silamon"
+        }
+      ],
+      "topics": [
+        "Home Assistant"
+      ],
+      "pullRequests": [
+        {
+          "id": "5542782140",
+          "title": "Fix Samsung TV setup for encrypted models without the REST API",
+          "url": "https://github.com/home-assistant/core/pull/195198",
+          "repository": "home-assistant/core"
+        }
+      ],
+      "externalSources": [],
+      "media": []
+    },
+    {
+      "id": "energyid-full-directive-schedule",
+      "title": "Read the whole energy plan in one action",
+      "dek": "Scripts and dashboard cards can retrieve a directive’s complete current schedule.",
+      "body": [
+        "A current-state sensor shows only the instruction in effect. The new EnergyID action returns the complete schedule held for selected directive sensors, giving scripts and dashboard cards the full plan to work with.",
+        "The response uses data already held by the integration, without making another request to EnergyID. It extends the existing directive sensors from the instruction in effect to the complete schedule."
+      ],
+      "kind": "daily",
+      "placement": "brief",
+      "score": 64,
+      "contributors": [
+        "Molier"
+      ],
+      "contributorProfiles": [
+        {
+          "login": "Molier",
+          "name": "Oscar",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/7408635?v=4",
+          "profileUrl": "https://github.com/Molier"
+        }
+      ],
+      "reviewers": [
+        "silamon"
+      ],
+      "approvers": [
+        "silamon"
+      ],
+      "reviewerProfiles": [
+        {
+          "login": "silamon",
+          "name": "Simon Lamon",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/32477463?v=4",
+          "profileUrl": "https://github.com/silamon"
+        }
+      ],
+      "topics": [
+        "Home Assistant"
+      ],
+      "pullRequests": [
+        {
+          "id": "4664164761",
+          "title": "Add get_directive_schedule action to EnergyID",
+          "url": "https://github.com/home-assistant/core/pull/183470",
+          "repository": "home-assistant/core"
+        }
+      ],
+      "externalSources": [],
+      "media": []
+    },
+    {
+      "id": "izone-preserve-manual-hostnames",
+      "title": "Keep a heating controller reachable by name",
+      "dek": "Entering a different address for an existing iZone controller offers to update it.",
+      "body": [
+        "A manually entered hostname can keep an iZone controller reachable when automatic discovery does not cross a subnet. The integration preserves that name instead of replacing it with an IP address discovered later.",
+        "Entering a new address for a controller that is already configured opens a confirmation step. A controller waiting for setup is reloaded after the correction, while an active connection keeps its entities available."
+      ],
+      "kind": "daily",
+      "placement": "brief",
+      "score": 63,
+      "contributors": [
+        "Swamp-Ig"
+      ],
+      "contributorProfiles": [
+        {
+          "login": "Swamp-Ig",
+          "name": "Penny Wood",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/6317645?v=4",
+          "profileUrl": "https://github.com/Swamp-Ig"
+        }
+      ],
+      "reviewers": [
+        "silamon"
+      ],
+      "approvers": [
+        "silamon"
+      ],
+      "reviewerProfiles": [
+        {
+          "login": "silamon",
+          "name": "Simon Lamon",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/32477463?v=4",
+          "profileUrl": "https://github.com/silamon"
+        }
+      ],
+      "topics": [
+        "Home Assistant"
+      ],
+      "pullRequests": [
+        {
+          "id": "5545651375",
+          "title": "Keep user-entered iZone hostnames and update hosts from Enter host",
+          "url": "https://github.com/home-assistant/core/pull/195230",
+          "repository": "home-assistant/core"
+        }
+      ],
+      "externalSources": [],
+      "media": []
+    },
+    {
+      "id": "broadlink-sensor-cable-late-discovery",
+      "title": "A slow sensor cable no longer needs a reload",
+      "dek": "Broadlink RM4 temperature and humidity sensors appear when the optional cable starts supplying readings.",
+      "body": [
+        "An RM4 Pro or Mini can briefly report zero readings while its optional HTS2 sensor cable settles. Previously, that first response could prevent the temperature and humidity sensors from appearing until the integration was reloaded.",
+        "The connection watches later updates and creates those optional sensors once a non-zero reading arrives. Other Broadlink device types are unchanged."
+      ],
+      "kind": "daily",
+      "placement": "brief",
+      "score": 60,
+      "contributors": [
+        "mayerwin"
+      ],
+      "contributorProfiles": [
+        {
+          "login": "mayerwin",
+          "name": null,
+          "avatarUrl": "https://avatars.githubusercontent.com/u/2272127?v=4",
+          "profileUrl": "https://github.com/mayerwin"
+        }
+      ],
+      "reviewers": [
+        "frenck"
+      ],
+      "approvers": [
+        "frenck"
+      ],
+      "reviewerProfiles": [
+        {
+          "login": "frenck",
+          "name": "Franck Nijhof",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/195327?v=4",
+          "profileUrl": "https://github.com/frenck"
+        }
+      ],
+      "topics": [
+        "Home Assistant"
+      ],
+      "pullRequests": [
+        {
+          "id": "5550404029",
+          "title": "Add Broadlink RM4 sensors when the HTS2 cable reports after setup",
+          "url": "https://github.com/home-assistant/core/pull/195284",
+          "repository": "home-assistant/core"
+        }
+      ],
+      "externalSources": [],
+      "media": []
+    }
+  ],
+  "roadmapUpdates": []
+}
