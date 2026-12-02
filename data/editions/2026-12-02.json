@@ -1,0 +1,2736 @@
+{
+  "date": "2026-12-02",
+  "generatedAt": "2026-12-02T05:02:49.191Z",
+  "windowStart": "2026-12-01T04:56:49.349Z",
+  "windowEnd": "2026-12-02T04:56:49.349Z",
+  "timezone": "Europe/Amsterdam",
+  "stats": {
+    "mergedPullRequests": 524,
+    "repositories": 59,
+    "contributors": 147,
+    "dependencyUpdates": 78,
+    "hacsNewIntegrations": 0
+  },
+  "lead": {
+    "id": "5581875307",
+    "title": "Make the 30 second player buffer limit configurable",
+    "summary": "What does this implement/fix? This PR adds a player max buffer duration ms option to SendspinServer , which sets how much audio the server buffers ahead on each player.",
+    "url": "https://github.com/Sendspin/aiosendspin/pull/655",
+    "repository": "Sendspin/aiosendspin",
+    "organization": "Sendspin",
+    "author": "maximmaxim345",
+    "mergedAt": "2026-12-01T08:38:09Z",
+    "labels": [
+      "breaking-change"
+    ],
+    "kind": "platform",
+    "score": 68,
+    "additions": 85,
+    "deletions": 3,
+    "changedFiles": 17
+  },
+  "highlights": [
+    {
+      "id": "5596402329",
+      "title": "Add a troubleshooter for playback problems to a player's settings",
+      "summary": "What does this implement/fix? A player that stutters or stops is a common support question, and the setting that helps is easy to miss.",
+      "unlocks": "Unlocks: Add a troubleshooter for playback problems to a player's settings.",
+      "url": "https://github.com/music-assistant/frontend/pull/3389",
+      "repository": "music-assistant/frontend",
+      "organization": "Music Assistant",
+      "author": "marcelveldt",
+      "mergedAt": "2026-12-02T00:09:03Z",
+      "labels": [
+        "new-feature"
+      ],
+      "kind": "feature",
+      "score": 66,
+      "additions": 549,
+      "deletions": 43,
+      "changedFiles": 16
+    },
+    {
+      "id": "5595947196",
+      "title": "Add a troubleshooter for playback problems to a player's settings",
+      "summary": "What does this implement/fix? A player that stutters or stops on weak Wi Fi is a common support question, and the fix (a lower playback quality) is easy to miss in the settings.",
+      "unlocks": "Unlocks: Add a troubleshooter for playback problems to a player's settings.",
+      "url": "https://github.com/music-assistant/server/pull/8410",
+      "repository": "music-assistant/server",
+      "organization": "Music Assistant",
+      "author": "marcelveldt",
+      "mergedAt": "2026-12-02T00:06:46Z",
+      "labels": [
+        "new-feature"
+      ],
+      "kind": "feature",
+      "score": 59.1,
+      "additions": 911,
+      "deletions": 5,
+      "changedFiles": 6
+    },
+    {
+      "id": "5574451559",
+      "title": "Preserve album disc subtitles from local file tags",
+      "summary": "What does this implement/fix? The purpose of this change is to show disc subtitles in the UI.",
+      "url": "https://github.com/music-assistant/server/pull/8382",
+      "repository": "music-assistant/server",
+      "organization": "Music Assistant",
+      "author": "tgorochowik",
+      "mergedAt": "2026-12-01T17:35:52Z",
+      "labels": [
+        "enhancement"
+      ],
+      "kind": "platform",
+      "score": 58.7,
+      "additions": 292,
+      "deletions": 4,
+      "changedFiles": 14
+    },
+    {
+      "id": "5593293926",
+      "title": "Add on-demand playback and catalogue search to Pandora",
+      "summary": "What does this implement/fix? Adds on demand playback and catalogue search to the Pandora provider, for accounts whose login carries the onDemand flag.",
+      "unlocks": "Unlocks: Add on-demand playback and catalogue search to Pandora.",
+      "url": "https://github.com/music-assistant/server/pull/8406",
+      "repository": "music-assistant/server",
+      "organization": "Music Assistant",
+      "author": "chrisuthe",
+      "mergedAt": "2026-12-01T21:29:43Z",
+      "labels": [
+        "new-feature"
+      ],
+      "kind": "feature",
+      "score": 58.2,
+      "additions": 3354,
+      "deletions": 72,
+      "changedFiles": 13
+    }
+  ],
+  "briefs": [
+    {
+      "id": "5588797580",
+      "title": "Keep the fraction of a second in the playback position of queues and live sources",
+      "summary": "What does this implement/fix? The models keep the fraction of a second in the playback position since 1.1.256, and #8399 took that over for live sources.",
+      "url": "https://github.com/music-assistant/server/pull/8401",
+      "repository": "music-assistant/server",
+      "organization": "Music Assistant",
+      "author": "MarvinSchenkel",
+      "mergedAt": "2026-12-01T17:07:08Z",
+      "labels": [
+        "enhancement"
+      ],
+      "kind": "platform",
+      "score": 56.5,
+      "additions": 99,
+      "deletions": 36,
+      "changedFiles": 18
+    },
+    {
+      "id": "5593420759",
+      "title": "[ci] Add the esp-web-tools browser flow to the hardware-test skill",
+      "summary": "Adds the esp web tools browser flow to the hardware test skill: the real install dialog runs in Chrome with a fake Web Serial bridged to a real board, so Improv provisioning, install and…",
+      "unlocks": "Unlocks: [ci] Add the esp-web-tools browser flow to the hardware-test skill.",
+      "url": "https://github.com/esphome/esphome/pull/23657",
+      "repository": "esphome/esphome",
+      "organization": "ESPHome",
+      "author": "bdraco",
+      "mergedAt": "2026-12-02T04:09:15Z",
+      "labels": [
+        "code-quality",
+        "mega-pr"
+      ],
+      "kind": "feature",
+      "score": 56,
+      "additions": 981,
+      "deletions": 1,
+      "changedFiles": 21
+    },
+    {
+      "id": "5593493021",
+      "title": "[ci] Add the current_based simulator and logger on_message flows to the hardware-test skill",
+      "summary": "Adds a simulated motor for the current based cover and the logger on message kit to the hardware test skill, so learned durations and the per line dispatch cost can be checked on a board without a blind.",
+      "unlocks": "Unlocks: [ci] Add the current_based simulator and logger on_message flows to the hardware-test skill.",
+      "url": "https://github.com/esphome/esphome/pull/23674",
+      "repository": "esphome/esphome",
+      "organization": "ESPHome",
+      "author": "bdraco",
+      "mergedAt": "2026-12-02T04:23:10Z",
+      "labels": [
+        "code-quality",
+        "mega-pr"
+      ],
+      "kind": "feature",
+      "score": 55.9,
+      "additions": 941,
+      "deletions": 0,
+      "changedFiles": 22
+    },
+    {
+      "id": "5288370899",
+      "title": "[cap1188][mpr121][rdm6300][sx1509][ttp229_bsf][ttp229_lsf] Publish children through cg.HubFunction",
+      "summary": "What does this implement/fix? Moves the cap1188, mpr121, ttp229 bsf, ttp229 lsf, rdm6300 and sx1509 keypad binary sensors onto cg.HubFunction (#22102), so each hub calls one generated…",
+      "url": "https://github.com/esphome/esphome/pull/22634",
+      "repository": "esphome/esphome",
+      "organization": "ESPHome",
+      "author": "bdraco",
+      "mergedAt": "2026-12-02T00:48:01Z",
+      "labels": [
+        "component: mpr121",
+        "component: rdm6300",
+        "component: sx1509",
+        "component: ttp229_bsf",
+        "component: ttp229_lsf",
+        "has-tests",
+        "core",
+        "code-quality",
+        "component: cap1188"
+      ],
+      "kind": "platform",
+      "score": 55.9,
+      "additions": 647,
+      "deletions": 257,
+      "changedFiles": 48
+    },
+    {
+      "id": "5569599293",
+      "title": "Read integration connectivity from the Marketplace data",
+      "summary": "Breaking change Proposed change The Marketplace now reads the connectivity of each integration from the catalog, like zigbee or cloud .",
+      "unlocks": "Unlocks: Read integration connectivity from the Marketplace data.",
+      "url": "https://github.com/home-assistant/core/pull/195619",
+      "repository": "home-assistant/core",
+      "organization": "Home Assistant",
+      "author": "balloobbot",
+      "mergedAt": "2026-12-01T19:04:11Z",
+      "labels": [
+        "core",
+        "small-pr",
+        "new-feature",
+        "has-tests",
+        "quality scale: internal",
+        "integration: marketplace"
+      ],
+      "kind": "feature",
+      "score": 54.7,
+      "additions": 120,
+      "deletions": 9,
+      "changedFiles": 11
+    },
+    {
+      "id": "5577895687",
+      "title": "Save satellite wake word audio to debug recordings",
+      "summary": "It would be useful (for debugging, and for training a custom wake word model) to capture wake word recordings from voice pipelines.",
+      "unlocks": "Unlocks: Save satellite wake word audio to debug recordings.",
+      "url": "https://github.com/home-assistant/core/pull/195716",
+      "repository": "home-assistant/core",
+      "organization": "Home Assistant",
+      "author": "domdomegg",
+      "mergedAt": "2026-12-01T20:42:09Z",
+      "labels": [
+        "new-feature",
+        "has-tests",
+        "quality scale: internal",
+        "integration: assist_pipeline"
+      ],
+      "kind": "feature",
+      "score": 52,
+      "additions": 220,
+      "deletions": 22,
+      "changedFiles": 3
+    },
+    {
+      "id": "5574452364",
+      "title": "Display disc subtitles in album track headings",
+      "summary": "What does this implement/fix? The purpose of this change is to show disc subtitles in the UI.",
+      "url": "https://github.com/music-assistant/frontend/pull/3375",
+      "repository": "music-assistant/frontend",
+      "organization": "Music Assistant",
+      "author": "tgorochowik",
+      "mergedAt": "2026-12-01T17:26:41Z",
+      "labels": [
+        "enhancement"
+      ],
+      "kind": "platform",
+      "score": 51.8,
+      "additions": 64,
+      "deletions": 36,
+      "changedFiles": 4
+    },
+    {
+      "id": "5587749194",
+      "title": "Take elapsed times with a fraction of a second from the models",
+      "summary": "What does this implement/fix? The models keep the fraction of a second in the playback position of player media and stream metadata since 1.1.256 (music assistant/models#503).",
+      "url": "https://github.com/music-assistant/server/pull/8399",
+      "repository": "music-assistant/server",
+      "organization": "Music Assistant",
+      "author": "MarvinSchenkel",
+      "mergedAt": "2026-12-01T15:06:53Z",
+      "labels": [
+        "enhancement",
+        "dependencies-reviewed"
+      ],
+      "kind": "platform",
+      "score": 51.5,
+      "additions": 62,
+      "deletions": 6,
+      "changedFiles": 10
+    },
+    {
+      "id": "5560748947",
+      "title": "Show the song and program that play on ARD Sounds radio stations",
+      "summary": "What does this implement/fix? ARD Sounds radio shows no song, artist or cover.",
+      "url": "https://github.com/music-assistant/server/pull/8335",
+      "repository": "music-assistant/server",
+      "organization": "Music Assistant",
+      "author": "jordiboehme",
+      "mergedAt": "2026-12-01T06:24:53Z",
+      "labels": [
+        "enhancement"
+      ],
+      "kind": "platform",
+      "score": 51,
+      "additions": 898,
+      "deletions": 3,
+      "changedFiles": 3
+    },
+    {
+      "id": "5506671772",
+      "title": "Add new Touchline thermostats and allow removing stale ones",
+      "summary": "Add thermostats that are paired after setup, and let users remove thermostats that are no longer paired.",
+      "unlocks": "Unlocks: Add new Touchline thermostats and allow removing stale ones.",
+      "url": "https://github.com/home-assistant/core/pull/194701",
+      "repository": "home-assistant/core",
+      "organization": "Home Assistant",
+      "author": "mnordseth",
+      "mergedAt": "2026-12-01T18:23:45Z",
+      "labels": [
+        "new-feature",
+        "integration: touchline",
+        "has-tests",
+        "by-code-owner",
+        "quality scale: silver",
+        "quality-scale"
+      ],
+      "kind": "feature",
+      "score": 50.6,
+      "additions": 131,
+      "deletions": 8,
+      "changedFiles": 5
+    },
+    {
+      "id": "5593411167",
+      "title": "[ci] Add the speaker IDLE stack loopback flow to the hardware-test skill",
+      "summary": "Adds the speaker IDLE stack flow to the hardware test skill: one ESP32 S3 plays through the speaker chain and records its own I2S output through the GPIO matrix, so speaker state timing can…",
+      "unlocks": "Unlocks: [ci] Add the speaker IDLE stack loopback flow to the hardware-test skill.",
+      "url": "https://github.com/esphome/esphome/pull/23655",
+      "repository": "esphome/esphome",
+      "organization": "ESPHome",
+      "author": "bdraco",
+      "mergedAt": "2026-12-02T04:08:47Z",
+      "labels": [
+        "code-quality",
+        "mega-pr"
+      ],
+      "kind": "feature",
+      "score": 50.4,
+      "additions": 974,
+      "deletions": 1,
+      "changedFiles": 12
+    },
+    {
+      "id": "4721133631",
+      "title": "Don't fail the entry when a per-device status read fails in Fluss+",
+      "summary": "Breaking change Not a breaking change.",
+      "unlocks": "Unlocks: Don't fail the entry when a per-device status read fails in Fluss+.",
+      "url": "https://github.com/home-assistant/core/pull/184090",
+      "repository": "home-assistant/core",
+      "organization": "Home Assistant",
+      "author": "igitur",
+      "mergedAt": "2026-12-01T18:20:00Z",
+      "labels": [
+        "hacktoberfest",
+        "small-pr",
+        "has-tests",
+        "bugfix",
+        "integration: fluss",
+        "quality scale: bronze"
+      ],
+      "kind": "feature",
+      "score": 50.4,
+      "additions": 130,
+      "deletions": 24,
+      "changedFiles": 8
+    },
+    {
+      "id": "5573267280",
+      "title": "Give Emby albums and artists their MusicBrainz ids",
+      "summary": "Emby already holds the MusicBrainz release, release group and artist ids of albums and artists in ProviderIds, but the provider did not request or parse them.",
+      "url": "https://github.com/music-assistant/server/pull/8377",
+      "repository": "music-assistant/server",
+      "organization": "Music Assistant",
+      "author": "EspenOst",
+      "mergedAt": "2026-12-01T09:13:38Z",
+      "labels": [
+        "enhancement"
+      ],
+      "kind": "platform",
+      "score": 50.3,
+      "additions": 111,
+      "deletions": 2,
+      "changedFiles": 3
+    },
+    {
+      "id": "5588365181",
+      "title": "Add OpenAI Ultrafast Mode",
+      "summary": "Add Ultrafast mode for eligible OpenAI models.",
+      "unlocks": "Unlocks: Add OpenAI Ultrafast Mode.",
+      "url": "https://github.com/home-assistant/core/pull/195836",
+      "repository": "home-assistant/core",
+      "organization": "Home Assistant",
+      "author": "Shulyaka",
+      "mergedAt": "2026-12-01T17:06:47Z",
+      "labels": [
+        "small-pr",
+        "new-feature",
+        "has-tests",
+        "by-code-owner",
+        "integration: openai_conversation",
+        "quality scale: bronze",
+        "top 200"
+      ],
+      "kind": "feature",
+      "score": 50.1,
+      "additions": 74,
+      "deletions": 29,
+      "changedFiles": 7
+    },
+    {
+      "id": "5593461305",
+      "title": "[ci] Add the Duco virtual_uart node type and per-node mode flows to the hardware-test skill",
+      "summary": "Adds Duco box models on virtual uart to the hardware test skill, so node type discovery and per node mode, time remaining and flow level changes can be checked on any board without a UART.",
+      "unlocks": "Unlocks: [ci] Add the Duco virtual_uart node type and per-node mode flows to the hardware-test skill.",
+      "url": "https://github.com/esphome/esphome/pull/23667",
+      "repository": "esphome/esphome",
+      "organization": "ESPHome",
+      "author": "bdraco",
+      "mergedAt": "2026-12-02T00:47:16Z",
+      "labels": [
+        "code-quality",
+        "mega-pr"
+      ],
+      "kind": "feature",
+      "score": 49.5,
+      "additions": 863,
+      "deletions": 2,
+      "changedFiles": 11
+    },
+    {
+      "id": "5511564913",
+      "title": "[mipi_spi] Add ES3C28P model (ILI9341V)",
+      "summary": "What does this implement/fix? Adds the LCDwiki ES3C28P (a 2.8\" 240x320 ILI9341V IPS panel on an ESP32 S3 N16R8) as a named mipi spi model.",
+      "unlocks": "Unlocks: [mipi_spi] Add ES3C28P model (ILI9341V).",
+      "url": "https://github.com/esphome/esphome/pull/23333",
+      "repository": "esphome/esphome",
+      "organization": "ESPHome",
+      "author": "mvoss96",
+      "mergedAt": "2026-12-01T21:10:48Z",
+      "labels": [
+        "new-feature",
+        "needs-tests",
+        "component: mipi_spi",
+        "medium-pr"
+      ],
+      "kind": "feature",
+      "score": 49.5,
+      "additions": 58,
+      "deletions": 2,
+      "changedFiles": 1
+    },
+    {
+      "id": "5585900218",
+      "title": "[i2s_audio] Report IDLE once every frame written has played",
+      "summary": "What does this implement/fix? The i2s audio speaker reports STATE IDLE once every frame written to it has played.",
+      "url": "https://github.com/esphome/esphome/pull/23635",
+      "repository": "esphome/esphome",
+      "organization": "ESPHome",
+      "author": "kahrendt",
+      "mergedAt": "2026-12-01T18:24:21Z",
+      "labels": [
+        "has-tests",
+        "code-quality",
+        "by-code-owner",
+        "component: i2s_audio",
+        "stacked-pr"
+      ],
+      "kind": "platform",
+      "score": 49.5,
+      "additions": 290,
+      "deletions": 13,
+      "changedFiles": 13
+    },
+    {
+      "id": "5587765618",
+      "title": "Log when an artist found through a streaming link has another name on MusicBrainz",
+      "summary": "What does this implement/fix? When an artist is identified on MusicBrainz through one of its streaming links and the MusicBrainz artist has a different name, Music Assistant now writes a line to the log at info level.",
+      "url": "https://github.com/music-assistant/server/pull/8400",
+      "repository": "music-assistant/server",
+      "organization": "Music Assistant",
+      "author": "OzGav",
+      "mergedAt": "2026-12-01T15:48:01Z",
+      "labels": [
+        "enhancement"
+      ],
+      "kind": "platform",
+      "score": 49.5,
+      "additions": 92,
+      "deletions": 12,
+      "changedFiles": 2
+    }
+  ],
+  "dependencies": [
+    {
+      "title": "Bump ZHA to 2.5.2 and zha-quirks to 2.5.1",
+      "url": "https://github.com/home-assistant/core/pull/195925",
+      "repository": "home-assistant/core",
+      "author": "TheJulianJES"
+    },
+    {
+      "title": "Bump python-picnic-api2 to 2.0.2",
+      "url": "https://github.com/home-assistant/core/pull/195847",
+      "repository": "home-assistant/core",
+      "author": "codesalatdev"
+    },
+    {
+      "title": "Bump aioshelly to 14.7.0",
+      "url": "https://github.com/home-assistant/core/pull/195893",
+      "repository": "home-assistant/core",
+      "author": "bieniu"
+    },
+    {
+      "title": "Bump intents to 2026.12.1",
+      "url": "https://github.com/home-assistant/core/pull/195845",
+      "repository": "home-assistant/core",
+      "author": "synesthesiam"
+    },
+    {
+      "title": "Bump ws to fix the frontend audit",
+      "url": "https://github.com/home-assistant/installer/pull/749",
+      "repository": "home-assistant/installer",
+      "author": "edenhaus"
+    },
+    {
+      "title": "Bump victron-mqtt to 2026.12.0",
+      "url": "https://github.com/home-assistant/core/pull/195838",
+      "repository": "home-assistant/core",
+      "author": "tomer-w"
+    },
+    {
+      "title": "Bump aioipp to 0.22.0",
+      "url": "https://github.com/home-assistant/core/pull/195833",
+      "repository": "home-assistant/core",
+      "author": "brianegge"
+    },
+    {
+      "title": "Update dependency cally to v0.10.1",
+      "url": "https://github.com/home-assistant/frontend/pull/56338",
+      "repository": "home-assistant/frontend",
+      "author": "renovate[bot]"
+    },
+    {
+      "title": "Bump aiomelcloudhome to 0.3.3",
+      "url": "https://github.com/home-assistant/core/pull/195839",
+      "repository": "home-assistant/core",
+      "author": "erwindouna"
+    },
+    {
+      "title": "Bump midea-local to 15.4.0",
+      "url": "https://github.com/home-assistant/core/pull/195804",
+      "repository": "home-assistant/core",
+      "author": "chemelli74"
+    },
+    {
+      "title": "Bump pymiele to 0.6.4",
+      "url": "https://github.com/home-assistant/core/pull/195822",
+      "repository": "home-assistant/core",
+      "author": "astrandb"
+    },
+    {
+      "title": "Bump skoda-public-api to 1.5.0",
+      "url": "https://github.com/home-assistant/core/pull/195811",
+      "repository": "home-assistant/core",
+      "author": "DavidMagyarics"
+    },
+    {
+      "title": "Update cronsim to 2.9",
+      "url": "https://github.com/home-assistant/core/pull/195706",
+      "repository": "home-assistant/core",
+      "author": "renovate[bot]"
+    },
+    {
+      "title": "Bump yolink-api to 0.6.7",
+      "url": "https://github.com/home-assistant/core/pull/195831",
+      "repository": "home-assistant/core",
+      "author": "colinsurprenant"
+    },
+    {
+      "title": "Update dependency leaflet.markercluster to v2",
+      "url": "https://github.com/home-assistant/frontend/pull/56236",
+      "repository": "home-assistant/frontend",
+      "author": "renovate[bot]"
+    },
+    {
+      "title": "Update dependency tar to v8",
+      "url": "https://github.com/home-assistant/frontend/pull/56303",
+      "repository": "home-assistant/frontend",
+      "author": "renovate[bot]"
+    },
+    {
+      "title": "Bump tesla-fleet-api to 1.25.0",
+      "url": "https://github.com/home-assistant/core/pull/195756",
+      "repository": "home-assistant/core",
+      "author": "Bre77"
+    },
+    {
+      "title": "Update dependency @rspack/dev-server to v2.2.3",
+      "url": "https://github.com/home-assistant/frontend/pull/56307",
+      "repository": "home-assistant/frontend",
+      "author": "renovate[bot]"
+    },
+    {
+      "title": "Update dependency lint-staged to v17.6.3",
+      "url": "https://github.com/home-assistant/frontend/pull/56308",
+      "repository": "home-assistant/frontend",
+      "author": "renovate[bot]"
+    },
+    {
+      "title": "chore(deps): update pnpm to v12.24.0",
+      "url": "https://github.com/home-assistant/installer/pull/738",
+      "repository": "home-assistant/installer",
+      "author": "renovate[bot]"
+    },
+    {
+      "title": "Bump aerosmart-modbus to 0.3.10",
+      "url": "https://github.com/home-assistant/core/pull/195750",
+      "repository": "home-assistant/core",
+      "author": "kayloehmann"
+    },
+    {
+      "title": "Bump python-homewizard-energy to 10.4.1",
+      "url": "https://github.com/home-assistant/core/pull/195759",
+      "repository": "home-assistant/core",
+      "author": "lexpostma"
+    },
+    {
+      "title": "Bump airthings-cloud to 0.4.0",
+      "url": "https://github.com/home-assistant/core/pull/195394",
+      "repository": "home-assistant/core",
+      "author": "LaStrada"
+    },
+    {
+      "title": "Bump cross-spawn from 7.0.6 to 7.1.2",
+      "url": "https://github.com/home-assistant/home-assistant.io/pull/51377",
+      "repository": "home-assistant/home-assistant.io",
+      "author": "dependabot[bot]"
+    },
+    {
+      "title": "Bump aiounifi to 103",
+      "url": "https://github.com/home-assistant/core/pull/195720",
+      "repository": "home-assistant/core",
+      "author": "LOOHP"
+    },
+    {
+      "title": "Update dependency deepmerge to v4.0.1",
+      "url": "https://github.com/home-assistant/supervisor/pull/7557",
+      "repository": "home-assistant/supervisor",
+      "author": "renovate[bot]"
+    },
+    {
+      "title": "Update pnpm to v12.24.0",
+      "url": "https://github.com/home-assistant/frontend/pull/56302",
+      "repository": "home-assistant/frontend",
+      "author": "renovate[bot]"
+    },
+    {
+      "title": "Update babel monorepo to v8.1.4",
+      "url": "https://github.com/home-assistant/frontend/pull/56301",
+      "repository": "home-assistant/frontend",
+      "author": "renovate[bot]"
+    },
+    {
+      "title": "Update wyoming to v1.12.0",
+      "url": "https://github.com/home-assistant/app-whisper/pull/31",
+      "repository": "home-assistant/app-whisper",
+      "author": "renovate[bot]"
+    },
+    {
+      "title": "Update pnpm to v12.24.0",
+      "url": "https://github.com/home-assistant/contributors.home-assistant.io/pull/273",
+      "repository": "home-assistant/contributors.home-assistant.io",
+      "author": "renovate[bot]"
+    },
+    {
+      "title": "Update OTBR beta to v2026.12.0",
+      "url": "https://github.com/home-assistant/app-openthread-border-router/pull/43",
+      "repository": "home-assistant/app-openthread-border-router",
+      "author": "renovate[bot]"
+    },
+    {
+      "title": "Update dependency pnpm to v12.24.0",
+      "url": "https://github.com/home-assistant/home-assistant.io/pull/51370",
+      "repository": "home-assistant/home-assistant.io",
+      "author": "renovate[bot]"
+    },
+    {
+      "title": "Update coverage to 7.17.5",
+      "url": "https://github.com/home-assistant/core/pull/195705",
+      "repository": "home-assistant/core",
+      "author": "renovate[bot]"
+    },
+    {
+      "title": "⬆️ Update dependency astral-sh/uv to v0.13.12",
+      "url": "https://github.com/home-assistant-libs/tuya-device-handlers/pull/841",
+      "repository": "home-assistant-libs/tuya-device-handlers",
+      "author": "renovate[bot]"
+    },
+    {
+      "title": "⬆️ Update astral-sh/setup-uv action to v10.4.1",
+      "url": "https://github.com/home-assistant-libs/python-go2rtc-client/pull/439",
+      "repository": "home-assistant-libs/python-go2rtc-client",
+      "author": "renovate[bot]"
+    },
+    {
+      "title": "⬆️ Update dependency astral-sh/uv to v0.13.11",
+      "url": "https://github.com/home-assistant-libs/tuya-device-handlers/pull/840",
+      "repository": "home-assistant-libs/tuya-device-handlers",
+      "author": "renovate[bot]"
+    },
+    {
+      "title": "⬆️ Update astral-sh/setup-uv action to v10.4.1",
+      "url": "https://github.com/home-assistant-libs/tuya-device-handlers/pull/839",
+      "repository": "home-assistant-libs/tuya-device-handlers",
+      "author": "renovate[bot]"
+    },
+    {
+      "title": "⬆️ Update dependency prek to v0.6.0",
+      "url": "https://github.com/home-assistant-libs/tuya-device-handlers/pull/837",
+      "repository": "home-assistant-libs/tuya-device-handlers",
+      "author": "renovate[bot]"
+    },
+    {
+      "title": "build(deps-dev): Bump prek from 0.5.11 to 0.5.12",
+      "url": "https://github.com/home-assistant-libs/aiowebostv/pull/827",
+      "repository": "home-assistant-libs/aiowebostv",
+      "author": "dependabot[bot]"
+    },
+    {
+      "title": "build(deps-dev): Bump tox from 4.67.15 to 4.67.17",
+      "url": "https://github.com/home-assistant-libs/aiowebostv/pull/826",
+      "repository": "home-assistant-libs/aiowebostv",
+      "author": "dependabot[bot]"
+    },
+    {
+      "title": "Bump the \"ty-checker\" group with 2 updates across multiple ecosystems",
+      "url": "https://github.com/home-assistant-libs/aiowebostv/pull/825",
+      "repository": "home-assistant-libs/aiowebostv",
+      "author": "dependabot[bot]"
+    },
+    {
+      "title": "Bump release-drafter/release-drafter from 7.10.0 to 7.11.0",
+      "url": "https://github.com/home-assistant-libs/voluptuous-serialize/pull/234",
+      "repository": "home-assistant-libs/voluptuous-serialize",
+      "author": "dependabot[bot]"
+    },
+    {
+      "title": "Bump ruff from 0.17.3 to 0.17.6",
+      "url": "https://github.com/home-assistant-libs/voluptuous-serialize/pull/235",
+      "repository": "home-assistant-libs/voluptuous-serialize",
+      "author": "dependabot[bot]"
+    },
+    {
+      "title": "Bump sharp from 0.35.5 to 0.35.6",
+      "url": "https://github.com/esphome/devices.esphome.io/pull/2072",
+      "repository": "esphome/devices.esphome.io",
+      "author": "dependabot[bot]"
+    },
+    {
+      "title": "Bump the artifacts group across 1 directory with 2 updates",
+      "url": "https://github.com/esphome/build-action/pull/116",
+      "repository": "esphome/build-action",
+      "author": "dependabot[bot]"
+    },
+    {
+      "title": "Bump release-drafter/release-drafter from 7.7.0 to 7.10.0",
+      "url": "https://github.com/esphome/build-action/pull/117",
+      "repository": "esphome/build-action",
+      "author": "dependabot[bot]"
+    },
+    {
+      "title": "Bump marked from 18.2.1 to 18.3.0",
+      "url": "https://github.com/music-assistant/frontend/pull/3377",
+      "repository": "music-assistant/frontend",
+      "author": "dependabot[bot]"
+    },
+    {
+      "title": "Bump dompurify from 3.4.17 to 3.5.0",
+      "url": "https://github.com/music-assistant/frontend/pull/3381",
+      "repository": "music-assistant/frontend",
+      "author": "dependabot[bot]"
+    },
+    {
+      "title": "Bump @vue/test-utils from 2.5.1 to 2.6.0",
+      "url": "https://github.com/music-assistant/frontend/pull/3382",
+      "repository": "music-assistant/frontend",
+      "author": "dependabot[bot]"
+    },
+    {
+      "title": "Bump vite from 8.3.8 to 8.4.0",
+      "url": "https://github.com/music-assistant/frontend/pull/3384",
+      "repository": "music-assistant/frontend",
+      "author": "dependabot[bot]"
+    },
+    {
+      "title": "Bump typescript-eslint from 8.73.0 to 8.74.0",
+      "url": "https://github.com/music-assistant/frontend/pull/3379",
+      "repository": "music-assistant/frontend",
+      "author": "dependabot[bot]"
+    },
+    {
+      "title": "Bump eslint from 10.15.0 to 10.16.0",
+      "url": "https://github.com/music-assistant/frontend/pull/3383",
+      "repository": "music-assistant/frontend",
+      "author": "dependabot[bot]"
+    },
+    {
+      "title": "Bump @tanstack/vue-form from 1.33.5 to 1.33.6",
+      "url": "https://github.com/music-assistant/frontend/pull/3378",
+      "repository": "music-assistant/frontend",
+      "author": "dependabot[bot]"
+    },
+    {
+      "title": "Bump vue-i18n from 11.4.23 to 11.4.24",
+      "url": "https://github.com/music-assistant/frontend/pull/3386",
+      "repository": "music-assistant/frontend",
+      "author": "dependabot[bot]"
+    },
+    {
+      "title": "Bump lint-staged from 17.6.1 to 17.6.2",
+      "url": "https://github.com/music-assistant/frontend/pull/3385",
+      "repository": "music-assistant/frontend",
+      "author": "dependabot[bot]"
+    },
+    {
+      "title": "Bump `aiosendspin` to 12.0.0 and remove legacy device management",
+      "url": "https://github.com/music-assistant/server/pull/8397",
+      "repository": "music-assistant/server",
+      "author": "maximmaxim345"
+    },
+    {
+      "title": "Bump actions/checkout from 4.4.0 to 7.0.1",
+      "url": "https://github.com/Sendspin/sendspin-for-linux/pull/53",
+      "repository": "Sendspin/sendspin-for-linux",
+      "author": "dependabot[bot]"
+    },
+    {
+      "title": "Bump actions/download-artifact from 4.3.0 to 8.0.2",
+      "url": "https://github.com/Sendspin/sendspin-for-linux/pull/52",
+      "repository": "Sendspin/sendspin-for-linux",
+      "author": "dependabot[bot]"
+    },
+    {
+      "title": "Bump actions/upload-artifact from 4.6.2 to 7.0.2",
+      "url": "https://github.com/Sendspin/sendspin-for-linux/pull/51",
+      "repository": "Sendspin/sendspin-for-linux",
+      "author": "dependabot[bot]"
+    },
+    {
+      "title": "Build(deps): Bump release-drafter/release-drafter from 7.10.0 to 7.11.0",
+      "url": "https://github.com/Sendspin/aiosendspin/pull/640",
+      "repository": "Sendspin/aiosendspin",
+      "author": "dependabot[bot]"
+    },
+    {
+      "title": "Build(deps-dev): Bump ruff from 0.17.5 to 0.17.6",
+      "url": "https://github.com/Sendspin/aiosendspin/pull/641",
+      "repository": "Sendspin/aiosendspin",
+      "author": "dependabot[bot]"
+    },
+    {
+      "title": "chore(deps): update dependency likec4 to v1.61.1",
+      "url": "https://github.com/OpenHomeFoundation/web-api/pull/170",
+      "repository": "OpenHomeFoundation/web-api",
+      "author": "renovate[bot]"
+    },
+    {
+      "title": "chore(deps): update dependency typescript-eslint to v8.74.0",
+      "url": "https://github.com/OpenHomeFoundation/web-api/pull/171",
+      "repository": "OpenHomeFoundation/web-api",
+      "author": "renovate[bot]"
+    },
+    {
+      "title": "Bump the python-dependencies group across 1 directory with 7 updates",
+      "url": "https://github.com/zigpy/zha/pull/1115",
+      "repository": "zigpy/zha",
+      "author": "dependabot[bot]"
+    },
+    {
+      "title": "Bump zha-quirks from 2.5.0 to 2.5.1",
+      "url": "https://github.com/zigpy/zha/pull/1118",
+      "repository": "zigpy/zha",
+      "author": "dependabot[bot]"
+    },
+    {
+      "title": "Bump zigpy from 2.5.1 to 2.5.2",
+      "url": "https://github.com/zigpy/zha/pull/1114",
+      "repository": "zigpy/zha",
+      "author": "dependabot[bot]"
+    },
+    {
+      "title": "chore(deps): update dependency tsx to ^4.23.15",
+      "url": "https://github.com/zwave-js/log-analyzer/pull/66",
+      "repository": "zwave-js/log-analyzer",
+      "author": "renovate[bot]"
+    },
+    {
+      "title": "chore(deps): update dependency @alcalzone/release-script to v3.8.0",
+      "url": "https://github.com/zwave-js/log-transports/pull/209",
+      "repository": "zwave-js/log-transports",
+      "author": "renovate[bot]"
+    },
+    {
+      "title": "chore(deps): update dependency ts-node to ^10.9.2",
+      "url": "https://github.com/zwave-js/log-transports/pull/208",
+      "repository": "zwave-js/log-transports",
+      "author": "renovate[bot]"
+    },
+    {
+      "title": "chore(deps): update dependency eslint-plugin-react-refresh to ^0.5.8",
+      "url": "https://github.com/zwave-js/log-analyzer/pull/65",
+      "repository": "zwave-js/log-analyzer",
+      "author": "renovate[bot]"
+    },
+    {
+      "title": "Bump aioesphomeapi from 46.30.1 to 46.31.0",
+      "url": "https://github.com/OHF-Voice/linux-voice-assistant/pull/682",
+      "repository": "OHF-Voice/linux-voice-assistant",
+      "author": "dependabot[bot]"
+    },
+    {
+      "title": "Bump release-drafter/release-drafter from 7.10.0 to 7.11.0",
+      "url": "https://github.com/OHF-Voice/hassil/pull/319",
+      "repository": "OHF-Voice/hassil",
+      "author": "dependabot[bot]"
+    },
+    {
+      "title": "Bump pylint from 4.1.3 to 4.1.4",
+      "url": "https://github.com/OHF-Voice/hassil/pull/323",
+      "repository": "OHF-Voice/hassil",
+      "author": "dependabot[bot]"
+    },
+    {
+      "title": "chore(deps-ci): bump the github-actions group with 2 updates",
+      "url": "https://github.com/Bluetooth-Devices/oralb-ble/pull/212",
+      "repository": "Bluetooth-Devices/oralb-ble",
+      "author": "dependabot[bot]"
+    },
+    {
+      "title": "chore(deps-ci): bump browniebroke/hacktoberfest-labeler-action from 2.7.0 to 3.0.0 in the github-actions group",
+      "url": "https://github.com/Bluetooth-Devices/xiaomi-ble/pull/418",
+      "repository": "Bluetooth-Devices/xiaomi-ble",
+      "author": "dependabot[bot]"
+    },
+    {
+      "title": "chore(ci): bump astral-sh/setup-uv from 10.3.3 to 10.4.0 in the github-actions group",
+      "url": "https://github.com/Bluetooth-Devices/bthome-ble/pull/446",
+      "repository": "Bluetooth-Devices/bthome-ble",
+      "author": "dependabot[bot]"
+    },
+    {
+      "title": "chore(ci): bump browniebroke/hacktoberfest-labeler-action from 2.7.0 to 3.0.0 in the github-actions group",
+      "url": "https://github.com/Bluetooth-Devices/thermopro-ble/pull/229",
+      "repository": "Bluetooth-Devices/thermopro-ble",
+      "author": "dependabot[bot]"
+    },
+    {
+      "title": "chore(ci): bump the github-actions group with 4 updates",
+      "url": "https://github.com/Bluetooth-Devices/bluetooth-data-tools/pull/332",
+      "repository": "Bluetooth-Devices/bluetooth-data-tools",
+      "author": "dependabot[bot]"
+    }
+  ],
+  "pulse": [
+    {
+      "product": "Home Assistant",
+      "today": 258,
+      "thisWeek": 1819,
+      "sinceRelease": 7,
+      "lastReleaseDate": "2026-12-02"
+    },
+    {
+      "product": "Music Assistant",
+      "today": 55,
+      "thisWeek": 443,
+      "sinceRelease": 202,
+      "lastReleaseDate": "2026-11-27"
+    },
+    {
+      "product": "ESPHome",
+      "today": 82,
+      "thisWeek": 519,
+      "sinceRelease": 979,
+      "lastReleaseDate": "2026-11-18"
+    }
+  ],
+  "landedReleases": [
+    {
+      "id": "home-assistant/core:465651385",
+      "product": "Home Assistant",
+      "repository": "home-assistant/core",
+      "name": "2026.12.0b5",
+      "tag": "2026.12.0b5",
+      "url": "https://github.com/home-assistant/core/releases/tag/2026.12.0b5",
+      "publishedAt": "2026-12-02T00:35:39Z",
+      "channel": "prerelease",
+      "accent": "blue"
+    },
+    {
+      "id": "home-assistant/core:465621392",
+      "product": "Home Assistant",
+      "repository": "home-assistant/core",
+      "name": "2026.12.0b4",
+      "tag": "2026.12.0b4",
+      "url": "https://github.com/home-assistant/core/releases/tag/2026.12.0b4",
+      "publishedAt": "2026-12-01T23:54:35Z",
+      "channel": "prerelease",
+      "accent": "blue"
+    },
+    {
+      "id": "zigpy/zigpy:465562489",
+      "product": "Zigpy",
+      "repository": "zigpy/zigpy",
+      "name": "2.5.2",
+      "tag": "2.5.2",
+      "url": "https://github.com/zigpy/zigpy/releases/tag/2.5.2",
+      "publishedAt": "2026-12-01T22:52:03Z",
+      "channel": "stable",
+      "accent": "green"
+    }
+  ],
+  "publishedPosts": [
+    {
+      "id": "home-assistant-blog:c9fac1af386fd4527502aae1",
+      "title": "Companion app: Ending support for Android 6.0",
+      "url": "https://www.home-assistant.io/blog/2026/12/01/companion-app-ending-support-for-android-6/",
+      "publisher": "Home Assistant Blog",
+      "publishedAt": "2026-12-01T00:00:00.000Z",
+      "kind": "Blog post"
+    },
+    {
+      "id": "home-assistant-contributors-blog:2f27d1596269b4449cd99ca6",
+      "title": "New integrations now go to the Home Assistant Marketplace",
+      "url": "https://contributors.home-assistant.io/blog/2026/12/01/new-integrations-go-to-the-marketplace/",
+      "publisher": "Home Assistant Contributors Blog",
+      "publishedAt": "2026-12-01T00:00:00.000Z",
+      "kind": "Blog post"
+    }
+  ],
+  "releases": [
+    {
+      "product": "ESPHome",
+      "kind": "Beta",
+      "accent": "green",
+      "date": "2026-12-02",
+      "sourceId": "ical:6erh1r5tmkkcv34m6e3a2c5sbc@google.com/2026-12-02",
+      "version": "2026.12"
+    },
+    {
+      "product": "Home Assistant",
+      "kind": "Release",
+      "accent": "blue",
+      "date": "2026-12-02",
+      "sourceId": "ical:5b4ns7pc5lojtu3a643ts8a9pv@google.com/2026-12-02",
+      "version": "2026.12"
+    },
+    {
+      "product": "ESPHome",
+      "kind": "Release",
+      "accent": "green",
+      "date": "2026-12-16",
+      "sourceId": "ical:7u7o4m2jef4edchfokh3h3rvv6@google.com/2026-12-16",
+      "version": "2026.12"
+    },
+    {
+      "product": "Music Assistant",
+      "kind": "Release",
+      "accent": "rust",
+      "date": "2026-12-16",
+      "version": "2.11",
+      "sourceId": "ical:2nvc60navbuake679tll25tpub@google.com/2026-12-16"
+    },
+    {
+      "product": "Home Assistant",
+      "kind": "Beta",
+      "accent": "blue",
+      "date": "2026-12-30",
+      "sourceId": "ical:4do8chta4eh6rs73jj2u1t6l9g@google.com/2026-12-30",
+      "version": "2027.1"
+    },
+    {
+      "product": "ESPHome",
+      "kind": "Beta",
+      "accent": "green",
+      "date": "2027-01-06",
+      "sourceId": "ical:6erh1r5tmkkcv34m6e3a2c5sbc@google.com/2027-01-06",
+      "version": "2027.1"
+    },
+    {
+      "product": "Home Assistant",
+      "kind": "Release",
+      "accent": "blue",
+      "date": "2027-01-06",
+      "sourceId": "ical:5b4ns7pc5lojtu3a643ts8a9pv@google.com/2027-01-06",
+      "version": "2027.1"
+    }
+  ],
+  "communityMeetups": [
+    {
+      "id": "evt-87JtJwYoojgDwdR@events.lu.ma",
+      "title": "Home Assistant Meetup Köln",
+      "url": "https://luma.com/83fycwc9",
+      "startAt": "2026-12-03T17:00:00.000Z",
+      "endAt": "2026-12-03T21:00:00.000Z",
+      "allDay": false,
+      "date": "2026-12-03",
+      "endDate": "2026-12-03",
+      "location": "REWE Digital GmbH, Schanzenstraße 6-20, 51063 Köln, Germany",
+      "calendarUrls": [
+        "https://luma.com/homeassistant"
+      ]
+    },
+    {
+      "id": "evt-JrQQIH3uBJV4C3A@events.lu.ma",
+      "title": "Home Assistant Meetup - Carpi",
+      "url": "https://luma.com/yjfnms6a",
+      "startAt": "2026-12-12T08:30:00.000Z",
+      "endAt": "2026-12-12T11:30:00.000Z",
+      "allDay": false,
+      "date": "2026-12-12",
+      "endDate": "2026-12-12",
+      "location": "TERMINAL - Terre d’Argine Innovation Lab, Piazzale Allende Salvador, 5, 41012 Carpi MO, Italy",
+      "calendarUrls": [
+        "https://luma.com/homeassistant"
+      ]
+    },
+    {
+      "id": "evt-yC5ywiM6Gj5NPUq@events.lu.ma",
+      "title": "Home Assistant Community Meetup Peshawar",
+      "url": "https://luma.com/mtmgcsec",
+      "startAt": "2027-01-02T09:00:00.000Z",
+      "endAt": "2027-01-02T12:00:00.000Z",
+      "allDay": false,
+      "date": "2027-01-02",
+      "endDate": "2027-01-02",
+      "location": "Peshawar, Pakistan",
+      "calendarUrls": [
+        "https://luma.com/homeassistant"
+      ]
+    },
+    {
+      "id": "evt-3GIz2yYPGSZ8Gnw@events.lu.ma",
+      "title": "Orlando Home Assistant Meetup: Get-Together & Gear Swap",
+      "url": "https://luma.com/qpe49nll",
+      "startAt": "2027-01-09T14:00:00.000Z",
+      "endAt": "2027-01-09T17:00:00.000Z",
+      "allDay": false,
+      "date": "2027-01-09",
+      "endDate": "2027-01-09",
+      "location": "Stardust Video & Coffee, 1842 Winter Park Rd, Orlando, FL 32803, USA",
+      "calendarUrls": [
+        "https://luma.com/homeassistant"
+      ]
+    },
+    {
+      "id": "evt-9d75XRFz6VpfCfI@events.lu.ma",
+      "title": "Home Assistant Community Meetup - Tauranga",
+      "url": "https://luma.com/0nai7yth",
+      "startAt": "2027-01-26T04:30:00.000Z",
+      "endAt": "2027-01-26T05:30:00.000Z",
+      "allDay": false,
+      "date": "2027-01-26",
+      "endDate": "2027-01-26",
+      "location": "148 Durham Street, Tauranga 3110, New Zealand",
+      "calendarUrls": [
+        "https://luma.com/homeassistant"
+      ]
+    }
+  ],
+  "notes": [],
+  "releasePreviews": [
+    {
+      "id": "Home Assistant/2026.12",
+      "product": "Home Assistant",
+      "version": "2026.12",
+      "title": "2026.12 Beta: Under cover 🪟",
+      "url": "https://rc.home-assistant.io/blog/2026/11/25/release-202612/",
+      "body": "Note\n\nWelcome to the beta release notes for Home Assistant 2026.12 🎉\n\nPlease note that these release notes are a work in progress. 👷‍♀️ We will be\ncompleting them over the next couple of days. Not all features might be final\nyet, and some features may not make it into the final release.\n\nWant to help test the beta? Awesome! ❤️ We have documented how you\ncan join our beta channel and install the beta here.\n\nWhile running the beta, we highly recommend joining our #beta channel on\nthe Home Assistant Discord chat! 💬 Most developers and beta\ntesters are in this channel during the beta period to share experiences, ideas,\nand iterate over new features, fine-tuning them before the final release.\nIt’s a really fun place to hang out. 😎\n\nReporting issues: As this is a beta test, you might encounter unexpected\nbehavior or issues. 🐞 We use the GitHub issue tracker to track beta issues.\nYou can find our issue trackers and the reported issues during beta here:\n\nReport(ed) beta dashboards/UI/frontend issues\n\nReport(ed) beta integrations/automations/backend/core issues\n\nReport(ed) beta documentation issues\n\n🙏 When reporting issues, make sure to mention the exact beta version you are\nrunning in the issue description. This will help us identify and track the\nissue correctly. Read more about reporting issues here.\n\nIssues introduced in the beta are processed with priority. 🔝\n\nTip\n\nDon’t forget to join our release party live stream on YouTube on December 2, 2026, at 20:00 GMT / 12:00 PT / 21:00 CET!\n\nHome Assistant 2026.12! 🎉\n\nTwo months ago, I told you Home Assistant Cloud was on its way to becoming Home Assistant Link, and that the change was planned for December. Well, it’s December. 😄 As of this release, it’s official. Same service, and nothing for you to do. And because I still regularly meet people who think Nabu Casa owns Home Assistant (it doesn’t), that section also explains who is who.\n\nYou might have guessed my favorite from the title: the new cover dialog. 🪟 Our old one worked, but that upside-down slider never made much sense for a garage door. The new one draws your actual cover, and you control it by grabbing that drawing. A while back, I asked on the roadmap if we could try to get this shipped in 2026.12. A whole group of people made it happen: designers, product people, developers, and many of you who tried the prototype and gave feedback. Thank you!\n\nYou know by now I’m an automation person, so my second favorite won’t surprise you: buttons that do more. Double press, triple press, press and hold, all with the same triggers, whatever brand your remote is. It’s the groundwork, and not every integration supports it yet, but I can’t wait to see where this goes. 🔘\n\nHas your TV ever turned on the lights by saying something that sounded a bit like “Okay Nabu”? Then head over to Labs and try the next generation of voice. 🗣️\n\nThere’s more: a camera player that works the same everywhere, home batteries that are measured instead of guessed, an AI assistant that helps you set up your home, and 15 new integrations! 🚀\n\nAnd thank you to everyone who took part in the Month of “What the Heck?!” in November. Several of your WTHs are already fixed in this release, and more are on their way. ❤️\n\nThis is also the last release of 2026, and what a year it has been. Purpose-specific triggers and conditions graduated from Labs, we got a whole new map, HACS became the Marketplace in by far our biggest release ever. And this year, we have seen almost 50,000 pull requests to Home Assistant. Fifty. Thousand. That is an insane amount. 🤯 I honestly don’t know how to thank you all for that, but here it goes: thank you! For every pull request, every translation, every answer on the forum, every bug report, and every WTH. ❤️\n\nWhatever you celebrate, I wish you and everyone in your home happy holidays and a great start of the new year. Take a break, enjoy the time with the people around you, and maybe don’t rebuild your entire setup on New Year’s Eve. 😉 🎄\n\nSee you in January!\n\nEnjoy the (beta) release!\n\n../Frenck\n\nHome Assistant Cloud is now Home Assistant Link\n\nA cover dialog you can grab\n\nTry the next generation of voice\n\nYour voice timers, now in Home Assistant\n\nButtons that do more\n\nA camera player that works the same everywhere\n\nA smarter Energy dashboard\n\nBatteries, measured instead of guessed\n\nEnergy meters you forgot about\n\nMore energy improvements\n\nIntegrations\n\nNew integrations\n\nNoteworthy improvements to existing integrations\n\nIntegration quality scale achievements\n\nNow available to set up from the UI\n\nFarewell to the following\n\nOther noteworthy changes\n\nFind what you have, then add it\n\nWhat is Home Assistant doing?\n\nYour AI assistant can do more\n\nNeed help? Join the community\n\nBackward-incompatible changes\n\nAll changes\n\nA huge thank you to all the contributors who made this release possible! And a special shout-out to @piitaya who helped write these release notes. Also, @maartenla, @Markus98, @JamesFromIT, and @CoMPaTech for putting effort into tweaking its contents. Thanks to them, these release notes are in great shape. ❤️\n\nHome Assistant Cloud is now Home Assistant Link\n\nTwo months ago, Nabu Casa announced that Home Assistant Cloud is getting a new name. With this release, it happens: Home Assistant Cloud is now Home Assistant Link. Same service, new name.\n\nWhy the change? Big Tech has given “the cloud” a bad name. Ever-rising subscription prices, outages, data harvesting, and devices that turn into paperweights the day their cloud is switched off. Home Assistant Link has never worked that way, but its name suggested it did. It even made some people think it was a way to run Home Assistant in the cloud, which it never was. Home Assistant runs in your home.\n\nThe new name describes what the service actually does: it links your local Home Assistant to a few optional online extras. Remote access when you are away from home. Alexa and Google Assistant without a weekend of setup. Off-site backups Home Assistant has built-in functionality to create files containing a copy of your configuration. This can be used to restore your Home Assistant as well as migrate to a new system. The backup feature is available for all installation types. [Learn more], encrypted with a key that only you have. “Speech-to-text” Technology that turns spoken words into text. Assist uses speech-to-text when you talk to it. Integrations provide speech-to-text. Some run locally, and others run in the cloud. [Learn more] and “text-to-speech” Technology that turns text into spoken words. Assist uses text-to-speech to reply out loud. Home Assistant can also use it to make announcements on media players and voice satellites. Integrations provide text-to-speech. Some run locally, and others run in the cloud. [Learn more] for your voice assistants. And if you ever stop using it, your home keeps working, lights and all.\n\nIt is also how Home Assistant stays independent. Home Assistant is owned by the Open Home Foundation, a nonprofit, not by a company. Nabu Casa is a commercial partner of the foundation: it runs Home Assistant Link and makes the official Home Assistant hardware. Nabu Casa contributes the majority of the profits from subscriptions to the Open Home Foundation, which funds the development of Home Assistant. No investors, no advertising, and no selling your data. If you are curious about the full story, the announcement by Carl Albertsson is a great read.\n\nIn Home Assistant, you see the new name and a new icon in Settings, in the voice assistant setup, and everywhere else the service shows up. Some wording changed along with it: cloud backups are now called off-site backups.\n\nThere is nothing for you to do. Your subscription, remote access, voice, and backups keep working as they did. The integration still uses the cloud domain, so your YAML YAML is a human-readable data serialization language. It is used to store and transmit data in a structured format. In Home Assistant, YAML is used for configuration, for example in the configuration.yaml or automations.yaml files. [Learn more] configuration, automations Automations in Home Assistant allow you to automatically respond to things that happen in and around your home. [Learn more], and scripts A script is a saved list of steps that runs when you start it, for example, from a dashboard, with Assist, or from an automation. Unlike an automation, a script has no triggers, so it doesn’t start by itself. [Learn more] keep working too.\n\nThanks to the Nabu Casa team, and to everyone who shared their thoughts on the new name after the announcement! ❤️\n\nA cover dialog you can grab\n\nBlinds, shutters, curtains, garage doors, gates: in Home Assistant, they are all covers Covers are devices such as blinds, garage doors, etc that can be opened and closed and optionally set to a specific position. [Learn more]. And until now, they all got the same dialog, with an upside-down slider and a few buttons. That slider made sense for some covers, and was plain confusing for others. It never felt like you were controlling the thing hanging in front of your window.\n\nSo, we redesigned the cover dialog from scratch. It now shows a drawing of your cover, based on what kind of cover it is: a shutter looks like a shutter, a garage door like a garage door. And the drawing is the control. Tap it to send the cover to that position, or drag it to move it from where it is now. Covers that can only open and close do so with a swipe past halfway. Doors, windows, and dampers get a clean, simple panel instead, because Home Assistant also uses those types for things like pet doors and car windows.\n\nBelow the drawing are labeled Open, Stop, and Close buttons. Covers with tilt get a switch between position and tilt, just like the light dialog switches between brightness and color. And you can add your favorite positions, so “half open” is always one tap away.\n\nThe drawing only shows what your cover actually reports. While a cover is moving, the position you asked for is shown separately, until the cover gets there or stops. And for keyboard and screen reader users, the drawing works as a regular slider.\n\nThe rest of the interface changed with it. Your covers now light up blue when they’re open, matching the sky behind the drawing, on tiles and card features as well. And the icons got a refresh: awnings finally have an icon of their own, gates open and close with proper arrows, and the window icon now looks like a window wherever you live.\n\nThis one started as an Open Home Foundation roadmap opportunity, and it took a whole group to get here. It went through several rounds of design, a clickable prototype, and lots of feedback from the community. The team at MotionBlinds, a Works with Home Assistant partner, even shared the designs from their own app, showing every type of cover they make.\n\nThanks, @mbb365, for the design, @piitaya, for building it, and @jlpouffier, @matthiasdebaat, @mkerstner, and @abb848 for steering it through the roadmap! And thanks to @wendevlin for reviewing it, and everyone who tried the prototype and shared their thoughts. ❤️\n\nTry the next generation of voice\n\nYour voice satellite A standalone device with a microphone that you use to talk to Assist.\nSome voice satellites also have a speaker to play Assist’s replies. Unlike a browser or the Home Assistant Companion app, a voice satellite isn’t signed in to a user account. This means Home Assistant can’t tell who is speaking. Each voice satellite uses at least one assistant. listens for its wake word on the device itself. That check has to be quick and has to run on a tiny chip, so it is a little eager. You probably know the result: the television says something that sounds a bit like “Okay Nabu”, and suddenly your living room lights up. Not great during a movie.\n\nThe next generation of voice fixes this with a second opinion. When a satellite wakes up, Home Assistant sends that bit of audio to a much larger and smarter wake word model, which double-checks whether you really said the wake word. If you didn’t, nothing happens. That larger model runs in a new Voice Support app Apps are additional standalone third-party software packages that can be installed on Home Assistant OS. [Learn more], on your own hardware.\n\nThat second opinion opens the door to two more improvements:\n\nNo more waiting for the beep. Say the wake word and your command in one go: “Okay Nabu, turn on the lights.” With next-generation voice turned on, there is no wake sound to wait for.\n\nFewer cut-off commands. The app also listens for when you stop talking. It is better at hearing quiet voices and children, so a short pause or a soft voice no longer ends your command halfway.\n\nWant to try it? Labs is where you can try features that are still in development. Go to Settings > System > Labs and turn on Next-generation voice. On Home Assistant Operating System Home Assistant OS, the Home Assistant Operating System, is an embedded, minimalistic, operating system designed to run the Home Assistant ecosystem on single board computers (like the Raspberry Pi) or Virtual Machines. It includes Home Assistant Core, the Home Assistant Supervisor, and supports apps. Home Assistant Supervisor keeps it up to date, removing the need for you to manage an operating system. Home Assistant Operating System is the recommended installation type for most users., Home Assistant installs the app and sets up the new Voice support integration for you. Changed your mind? Turn it off again, and the app is removed. If you run Home Assistant Container Home Assistant Container is a standalone container-based installation of Home Assistant Core. Any OCI compatible runtime can be used, but the documentation focus is on Docker. [Learn more], you run the app yourself; the documentation explains how.\n\nBefore you turn it on:\n\nIt’s a preview. This is in Labs for a reason. It is still in development and may change, and we’d love to hear how it works in your home.\n\nSupported wake words. It currently verifies Okay Nabu, Hey Jarvis, and Hey Mycroft. If a satellite has another wake word active as well, it keeps working as it does today, without the second opinion.\n\nVoice Preview Edition. The Home Assistant Voice Preview Edition needs its beta firmware for this. The documentation shows how to install it.\n\nThanks, @arturpragacz and @synesthesiam!\n\nYour voice timers, now in Home Assistant\n\n“Okay Nabu, set a timer for 10 minutes.” Until now, you could only check or change that timer by voice.\n\nESPHome voice satellites, like the Home Assistant Voice Preview Edition, now keep their timers in a new timer list entity An entity represents a sensor, actor, or function in Home Assistant. Entities are used to monitor physical properties or to control other entities. An entity is usually part of a device or a service. [Learn more]. That makes them part of your home. Start a timer from an automation Automations in Home Assistant allow you to automatically respond to things that happen in and around your home. [Learn more], like a three-minute tea timer when the kettle switches off. Add time to it, pause it, or cancel it. Or send a notification You can use notifications to send messages, pictures, and more, to devices. [Learn more] to your phone when it finishes, in case you are not in the kitchen to hear it.\n\nAnd you don’t need an automation to see them. The new timer list card shows all timers of a satellite with a live countdown. Start a new one, add time, pause, or cancel, right from your dashboard. Select the entity, and its dialog gives you the same controls. So you can check how long the pasta still needs, without asking.\n\nThanks, @synesthesiam and @balloob!\n\nButtons that do more\n\nA button on the wall is one of the nicest ways to control your home. Everybody in the house understands it, no phone or voice command needed. But a button with only one trick is a bit of a waste. Most remotes and wall switches can tell the difference between a single press, a double press, and holding the button down. Using that in Home Assistant meant digging through device triggers that look different for every brand, or writing a template A template is an automation definition that can include variables for the action or data from the trigger values. This allows automations to generate dynamic actions. [Learn more] to read the event type. Not exactly the kind of thing you set up in a minute.\n\nThis release lays the groundwork to fix that. Buttons get a set of triggers that work the same way, whatever brand the button is.\n\nThe Button pressed trigger isn’t just for the buttons on your dashboard anymore. It now works with the buttons on your remotes and wall switches too. Under Number of presses, pick a double, triple, or quadruple press. One press turns on the ceiling light. Two presses turn on every light in the room. Three presses? That one’s up to you. 😉\n\nHolding a physical button gets its own triggers:\n\nButton held fires when you hold a button down. Set an Interval, and it keeps firing while you hold it. Hold the button to dim the light, step by step, until it is just right.\n\nButton hold ended fires when you let go. Start the blinds when you hold the button, and stop them when you release it.\n\nAnd there is a new Button is being held condition Conditions check whether something is true at that moment, for example, whether a door is closed. You can use them in automations and scripts. If a condition is not met, the actions that come after it in the same sequence do not run. At the top level of an automation or script, this stops the automation or script. [Learn more], which checks whether a button is held down right now. Use it like a shift key: a button does something else while you hold another one.\n\nYou set all of this up in the automation editor, just like any other trigger A trigger is the part of an automation that makes the automation start when something specific happens, for example, when the sun sets, a door opens, or a button is pressed. [Learn more]. Pick your remote or switch as the target, or an entire area An area in Home Assistant is a logical grouping of devices and entities that represents a room or space in your home, such as the living room, kitchen, or garage. [Learn more], and select what should happen.\n\nA few things to know:\n\nThis is the start. The triggers work with buttons whose integration reports presses in the new, standard way, and integrations are moving over one by one. Right now, Zigbee Home Automation, for most Zigbee remotes and wall switches, and Universal Devices ISY/IoX support all of it. Lutron Caséta and OpenDisplay support Button pressed. Buttons of other integrations can already show up when you pick a target, but they won’t trigger anything until their integration has moved over. More will follow in the coming releases. Integration developers can find the details in the developer blog.\n\nNot every button can do everything. A double press only works if the button reports multiple presses, and repeating while held only works if it reports both the start and the end of a hold. The documentation of each trigger explains the details.\n\nExisting automations keep working. Nothing changes until you use the new options.\n\nThanks, @abmantis, @nielsrowinbik, and @TheJulianJES!\n\nA camera player that works the same everywhere\n\nOpening a camera in Home Assistant used to give you the video player of your browser. So it looked and worked differently in Chrome, Safari, Firefox, and the Companion apps The official Home Assistant app for Android and Apple devices. On phones, tablets, and Macs, it shows your Home Assistant interface, like a browser does. It can also share data from your device’s sensors with Home Assistant and receive notifications. The Home Assistant Companion app also works on smartwatches and in cars, with Android Auto, Android Automotive OS, or Apple CarPlay. [Learn more]. And some things, like picture in picture for some types of streams, were just not there.\n\nThe camera dialog now has a player of its own, with the same controls everywhere:\n\nZoom in. Pinch, double-click, or hold Ctrl or Cmd and scroll to zoom in on the details. Drag to look around. A small map shows which part of the image you are looking at.\n\nPicture in picture. Keep the camera in a small floating window, so you can keep an eye on the front door while you do something else. This now also works for MJPEG cameras.\n\nSee how it connects. There are different ways a video stream can reach you, like WebRTC, HLS, or MJPEG. A badge shows which one your camera uses. Select it for an explanation of what that means.\n\nThe screen stays on while the camera is open, so your tablet doesn’t go to sleep while you watch who’s at the door.\n\nThanks, @wendevlin!\n\nA smarter Energy dashboard\n\nBatteries, measured instead of guessed\n\nUntil now, the Energy dashboard only knew how much energy went into your home battery and how much came out. Where that energy came from, and where it went, was an estimate. And estimates can be wrong: charge your battery from the grid at night, and the dashboard could show it as solar charging.\n\nIf your battery reports it, you can now measure it per direction: from the grid, from solar, to your home, and to the grid. When you add a battery, the first question is what your battery measures, and the form follows from there. The energy cards and the power flow chart then use the real numbers, and only estimate what isn’t measured. Batteries that only report the total going in and out keep working exactly as before.\n\nAnd if your battery reports its usable capacity, you can now pick that sensor for the battery capacity, instead of typing in a number. Useful for batteries whose capacity changes over time.\n\nThanks, @MindFreeze and @thomasvt1!\n\nEnergy meters you forgot about\n\nWho hasn’t added a new smart plug and forgotten to add it to the Energy dashboard? Or never noticed that the inverter integration also gives you a solar energy sensor?\n\nSettings > Energy now tells you. It lists the energy, gas, and water meters that keep track of your usage, but aren’t in your Energy dashboard yet, on the tab they belong to. Pick where each one belongs, like grid consumption, solar production, or an individual device, and select Add. Not interested? Select Dismiss, and it won’t bother you again.\n\nThanks, @erwindouna!\n\nMore energy improvements\n\nEnergy settings on a page of their own. Sources and devices in the energy settings now open on a full page, instead of a dialog. Thanks, @MindFreeze!\n\nOne line per type. Have several solar inverters or grid connections? The energy cards can now combine sources of the same type into one entry, using Combine sources in the date picker. The Energy dashboard does this on the Electricity, Gas, and Water tabs. Thanks, @MindFreeze!\n\nGas devices. Just like water, you can now add individual gas devices, like your stove or boiler, to the Energy dashboard. Thanks, @Jump-333!\n\nWhat did it cost? The electricity usage graph shows the net cost of the selected period, including what you got back for the energy you returned to the grid. Thanks, @kdvlr!\n\nSmall things. The period selector shows the day of the week when you look at a single day. When comparing, the Totals table shows the previous values below the current ones, so it no longer needs a scrollbar on narrow cards. And Power sources (graph) is now called Power profile (graph), which better describes what it shows. Thanks, @TCWORLD, @sadilek, and @NoRi2909!\n\nIntegrations\n\nThanks to our community for keeping pace with the new integrations Integrations connect and integrate Home Assistant with your devices, services, and more. [Learn more] and improvements to existing ones! You’re all awesome 🥰\n\nNew integrations\n\nWe welcome the following new integrations in this release:\n\nBenQ Projector Infrared, added by @rrooggiieerr, launching at 🥈 silver quality\n\nControl a BenQ projector using an infrared emitter that is already set up in Home Assistant. Add an infrared receiver, and Home Assistant even follows along when you use the projector’s own remote. Movie night, one tap.\n\nBUSY Bar, added by @truetug\n\nKeep an eye on the battery and Wi-Fi connection of your BUSY Bar, a desktop status display, over your local network.\n\nCroma Infrared, added by @Dr-Blank, launching at 🏆 platinum quality\nControl a Croma Google TV, sold in India by Croma, using an infrared emitter that is already set up in Home Assistant. Turn the TV off at bedtime, or open YouTube, Netflix, or Prime Video as part of a scene Scenes capture the states you want certain entities to be. For example, a scene can specify that light A should be turned on and light B should be bright red. [Learn more], without the TV on your network. Infrared is one-way, so the integration cannot read the TV’s state.\n\nDaikin Infrared, added by @javitonino, launching at 🥈 silver quality\n\nControl a Daikin air conditioner using an infrared emitter that is already set up in Home Assistant. With an infrared receiver, it also follows the Daikin remote, so Home Assistant knows when someone changes the temperature the old-fashioned way. Is your unit on your network? Then the Daikin AC integration can read its real state.\n\nE3/DC, added by @AlCalzone, launching at 🥈 silver quality\n\nConnect an E3/DC home power station from HagerEnergy over your local network. See the power flowing between your solar panels, battery, house, grid, and wallboxes, and know when your house runs on backup power.\n\nElectrolux, added by @electrolux-oss\n\nConnect your Electrolux, AEG, and Frigidaire appliances, with an integration built by Electrolux itself. It supports a long list of appliances: dishwashers, washing machines, dryers, fridges, ovens, hobs, hoods, air purifiers, air conditioners, dehumidifiers, and robot vacuums. Get a notification You can use notifications to send messages, pictures, and more, to devices. [Learn more] when the laundry is done, or start the vacuum when everyone leaves the house.\n\nFujitsu Infrared, added by @Dr-Blank, launching at 🥈 silver quality\n\nControl a Fujitsu General air conditioner, also sold as O General, using an infrared emitter that is already set up in Home Assistant. With an infrared receiver, it follows the physical remote too.\n\nIntesis Modbus, added by @TimoPtr\n\nControl an air conditioner connected to an Intesis Modbus gateway, locally over a serial connection. Turn it on and off, and change its mode, target temperature, and fan speed. This first version supports the gateway for a single Mitsubishi Heavy Industries indoor unit.\n\nNAD Infrared, added by @rrooggiieerr, launching at 🥈 silver quality\n\nControl NAD receivers, amplifiers, CD players, and cassette decks using an infrared emitter that is already set up in Home Assistant. For example, turn on your receiver and switch to the right input when your TV turns on.\n\nPowersensor, added by @bookman-dius\n\nBring your Powersensor plugs and sensors into Home Assistant, locally. Measure the power and energy of your mains, solar, or a single appliance, or the water use of your home.\n\nSony Infrared, added by @googanhiem\n\nControl a Sony TV using an infrared emitter that is already set up in Home Assistant. It works with Bravia sets from the older KDL models through current Google TV models. Is your TV on your network? Then the Sony Bravia TV integration can read its real state.\n\nTile BLE, added by @joostlek\n\nTrack your Tile Bluetooth trackers locally, without the Tile cloud. Put one on your keys, and let Home Assistant remind you when you leave without them. Can’t find them? Press Ring, and your Tile plays its song. It works next to the cloud-based Tile integration, so you can use either, or both.\n\nTimer list, added by @synesthesiam\n\nA new building block that lets an integration provide several countdown timers in a single entity An entity represents a sensor, actor, or function in Home Assistant. Entities are used to monitor physical properties or to control other entities. An entity is usually part of a device or a service. [Learn more]. ESPHome voice satellites are the first to use it for the timers you set by voice.\n\nTrimlight, added by @bsholy\n\nControl Trimlight Edge Pro permanent outdoor lighting over your local network. For example, turn off your outdoor lights at bedtime.\n\nVoice support, added by @arturpragacz\n\nTry the next generation of voice in Home Assistant Labs. Read more about it above.\n\nThis release also has new virtual integrations. Virtual integrations are stubs that are handled by other (existing) integrations to help with findability. These ones are new:\n\nAEG, provided by Electrolux, added by @ferenc-fustos-electrolux\n\nAquaRite, provided by NeoPool, added by @svasek\n\nBayrol, provided by NeoPool, added by @svasek\n\nBrilix, provided by NeoPool, added by @svasek\n\nCasatelli, provided by Palazzetti, added by @dotvav\n\nCertikin, provided by NeoPool, added by @svasek\n\nDagen, provided by NeoPool, added by @svasek\n\nFonte Flamme, provided by Palazzetti, added by @dotvav\n\nFrigidaire, provided by Electrolux, added by @ferenc-fustos-electrolux\n\nGodin, provided by Palazzetti, added by @dotvav\n\nHayward, provided by NeoPool, added by @svasek\n\nInvicta, provided by Palazzetti, added by @dotvav\n\nJøtul, provided by Palazzetti, added by @dotvav\n\nKripsol, provided by NeoPool, added by @svasek\n\nO General Infrared, provided by Fujitsu Infrared, added by @Dr-Blank\n\nPoolstar, provided by NeoPool, added by @svasek\n\nRoyal 1915, provided by Palazzetti, added by @dotvav\n\nSugar Valley, provided by NeoPool, added by @svasek\n\nTurboFonte, provided by Palazzetti, added by @dotvav\n\nWij Vergelijken Energie, provided by EARN-E P1 Meter, added by @Miggets7\n\nWPalaControl, provided by Palazzetti, added by @dotvav\n\n+Home, provided by Electrolux, added by @ferenc-fustos-electrolux\n\nNoteworthy improvements to existing integrations\n\nIt is not just new integrations Integrations connect and integrate Home Assistant with your devices, services, and more. [Learn more] that have been added; existing ones keep getting better too. Here are some of the noteworthy improvements this release:\n\nMatter now supports the new closure devices from Matter 1.5, like garage doors, gates, and roof windows, as covers Covers are devices such as blinds, garage doors, etc that can be opened and closed and optionally set to a specific position. [Learn more]. Matter cameras that support it, like the Aqara Camera Hub G350, can switch night vision on, off, or to auto. And battery-powered devices tell you how many batteries they need, in addition to the battery type. Thanks, @lboue and @tomfrenzel!\n\nTuya had a big month, mostly thanks to new contributors. Air conditioners gained Eco and Sleep switches, presence sensors with fall detection report a fall, and smart circuit breakers report their leakage current, temperature, and faults. Pet feeders with a camera report the food level and when food gets stuck, and TION Breezer fresh air ventilators, single-phase power clamps, EV chargers, and a new type of security camera are now supported too. Standing desks show their height. Thanks, @alberttwong, @nobeautifulsalt, @XiyeNishino, @coen1111, @untcoder2, @saihtaM, @kupka, @jjprz, and @mhalano!\n\nESPHome devices can now receive radio frequency signals as well, so a handheld remote or a 433 MHz sensor can reach Home Assistant through an ESPHome device. Thanks, @abmantis!\n\nShelly fans are now real fan entities An entity represents a sensor, actor, or function in Home Assistant. Entities are used to monitor physical properties or to control other entities. An entity is usually part of a device or a service. [Learn more], with a boost switch and the sensors of the fan. Plugs and power strips gained a setting for what their LED shows, and Gen2+ switches and covers can lock their physical input, so little fingers can’t turn things on. Switches report how long and how often they have been on, the Wall Display gained brightness controls, and the new shelly.command action An action makes Home Assistant do something, for example, turn on a light, send a notification, or activate a scene. Automations and scripts run a list of actions. [Learn more] lets you send any command to a device, for features without an entity. Shelly’s new IR Controller Gen4 works as an infrared emitter and receiver out of the box: add it like any other Shelly device, and the infrared integrations in this release can use it. And the recordings and snapshots on the storage of a Shelly camera now show up in the media browser, with thumbnails. Thanks, @thecode, @bieniu, @YuvalWS, and @chemelli74!\n\nPhilips Hue gradient lights, like the Play gradient lightstrip, Signe, and Festavia, can now set the color of each segment separately. The segments are hidden by default, so the light keeps working as one light, until you need more. Thanks, @marcelveldt!\n\nHomeKit Bridge cameras can now record to HomeKit Secure Video. Turn it on per camera in the options, and link a motion sensor to it. Thanks, @RaHehl!\n\nMusic Assistant gained crossfade and autoplay switches, the settings of your Sonos speakers, like loudness, night mode, and speech enhancement, and a shuffle option when you start playing an album or playlist. Thanks, @fmunkes and @marcelveldt!\n\nRing cameras can talk back: they now work with the two-way audio preview in Labs. Thanks, @cmatte!\n\nReolink recordings now have thumbnails in the media browser, instead of placeholders. Thanks, @michaljonik!\n\nUniFi Network shows the schedule of your firewall policies, and can change it. Block the kids’ network until tomorrow morning, right from an automation Automations in Home Assistant allow you to automatically respond to things that happen in and around your home. [Learn more]. Gateways also get an “update entity” An update entity is an entity that indicates if an update is available for a device or service. [Learn more] for their IPS engine. Thanks, @bhamiltoncx and @IvanAlekseev!\n\nUniFi Protect supports smoke detectors, with events for smoke and carbon monoxide alarms, and for maintenance, like a low battery or a self-test. Thanks, @RaHehl!\n\nAlexa Devices now supports the Amazon Smart Thermostat and the Amazon Smart Plug. Thanks, @chemelli74 and @jamesonuk!\n\nSwitchBot Bluetooth can now sign in to your SwitchBot account through your browser during setup, instead of asking for your username and password, to find your devices and fetch the encryption key of locks and other encrypted devices. Thanks, @zerzhang!\n\nHomeWizard Energy Sockets can now use the local v2 API, so you can turn them on and off and use the switch lock. Thanks, @lexpostma and @nvanofwegen!\n\nFRITZ!Box Tools shows the signal strength and the link speed of each connected device. Thanks, @mib1185!\n\nSynology DSM shows an “update entity” An update entity is an entity that indicates if an update is available for a device or service. [Learn more] for each package on your NAS. Thanks, @epenet!\n\nONVIF cameras report events like line crossing as an event entity An event entity represents a momentary occurrence without a lasting state, for example, when you press a doorbell or a button on a remote control. Instead of a state such as on or off, the event entity keeps track of when the last event was detected and its event type, such as a single press or a long press. [Learn more]. Thanks, @jterrace!\n\nVeSync air fryers can be paused, resumed, and stopped, tell you when the cook is done, and dual-basket fryers are supported. Humidifiers got their RGB night light as a light, purifiers report their filter life and VOC level, and fans their temperature. Thanks, @cdnninja, @KindOfNerdy, @FredM67, @MangelSpec, and @joshje!\n\nKNX can now suggest entities based on your ETS project. It knows what each channel is, like a light switching actuator, so you don’t have to set up every group address by hand. And its AI tools can now create those entities for you. Thanks, @farmio and @ab-tools!\n\nOverkiz ovens can be started and stopped, and report their door, whether they reached the temperature, and when they’re done, and Atlantic towel dryers that are controlled with heating levels now work. Thanks, @Mincka and @Aarklendoia!\n\nHomematicIP Cloud added the universal dimmer as a light, an action An action makes Home Assistant do something, for example, turn on a light, send a notification, or activate a scene. Automations and scripts run a list of actions. [Learn more] to arm the alarm even when a window is still open, the valve positions of floor heating actuators, and color temperature for the light strip controller. Thanks, @lackas!\n\nViessmann ViCare heating circuits gained an operating mode select, heat pumps report their heat production, and Vitoset Aqua water softeners report their salt supply and water use. Rooms report their temperature, humidity, and condensation risk. Thanks, @lackas, @tomekwl, and @skornehl!\n\nFreebox can now control roller shutters paired with a Freebox Delta or Freebox Home, and shows the traffic of its LAN ports. Thanks, @slater0013 and @davinov!\n\nŠkoda grew up fast, with a whole group of new contributors. See where your car is parked, whether its doors, windows, and trunk are closed, start and stop charging and the active ventilation, set the charge limit, and turn on the air conditioning to the temperature you want. Thanks, @pballhausen, @DavidMagyarics, and @dvx76!\n\nSystem Bridge turns your computer into a proper device in Home Assistant: control the brightness and power of its displays, put it to sleep, restart, or lock it, run your saved commands, and react when you select a notification on it. The media player can now seek, set the volume, and show the cover art. Thanks, @timmo001 and @eikw!\n\nBosch SHC keeps growing: events for each key of the Universal Switch, alarm and tamper sensors for the Outdoor Siren, and more for the Motion Detector II. Bosch Smart Camera gained a privacy mode switch, the camera light, and a firmware update entity. Thanks, @mosandlt!\n\nSleepIQ shows when you went to bed and got up, how long you slept restfully and how long it took you to fall asleep, lets you set your favorite firmness, and turns Responsive Air on and off. Thanks, @veteranbv!\n\nWithings scales report your metabolic age, and the sleep sensors gained the time in bed, sleep efficiency, and, where available, the apnea-hypopnea index. Google Health added sleep, nutrition, heart rate variability, and oxygen saturation sensors. Thanks, @SH1FT-W, @timboothby, and @allenporter!\n\nTractive reports the health status of your pet’s resting heart rate, breathing, and scratching, and Fressnapf Tracker tells you when the tracker last checked in. Thanks, @f4llenz and @Uli112Winsen!\n\nZonneplan shows the electricity price per quarter hour, and an action An action makes Home Assistant do something, for example, turn on a light, send a notification, or activate a scene. Automations and scripts run a list of actions. [Learn more] returns the upcoming prices, so you can charge your car in the cheapest hours. Thanks, @bartvanraaij!\n\nFor the weather fans: Foreca gained sensors and forecast actions, including air quality, IRM KMI Weather Belgium added weather warnings, pollen, and a rain radar, and SMHI and Stookwijzer now show their radar and advice map as an image. Thanks, @EetuPelkonen, @YP30, @silamon, @gjohansson-ST, and @fwestenberg!\n\nLiteLLM can now be used for “text-to-speech” Technology that turns text into spoken words. Assist uses text-to-speech to reply out loud. Home Assistant can also use it to make announcements on media players and voice satellites. Integrations provide text-to-speech. Some run locally, and others run in the cloud. [Learn more] and AI tasks, and Google Cloud text-to-speech starts speaking sooner with Chirp 3 HD voices. Thanks, @lucemans and @mikahtr!\n\nIntegration quality scale achievements\n\nOne thing we are incredibly proud of in Home Assistant is our integration quality scale. This scale helps us and our contributors to ensure integrations are of high quality, maintainable, and provide the best possible user experience.\n\nThis release, we celebrate several integrations Integrations connect and integrate Home Assistant with your devices, services, and more. [Learn more] that have improved their quality scale:\n\n13 integrations reached platinum 🏆\n\nAccuWeather, thanks to @bieniu\n\nHP Printer, thanks to @chemelli74\n\nImou, thanks to @Imou-OpenPlatform\n\nMijn Farmad Apotheek, thanks to @DaanVervacke\n\nmy-PV, thanks to @rrooggiieerr\n\nNettigo Air Monitor, thanks to @bieniu\n\nNRGkick, thanks to @andijakl\n\nProxmox VE, thanks to @CoMPaTech\n\nSamsung Smart TV, thanks to @chemelli74\n\nSony Bravia TV, thanks to @bieniu\n\nSpin EV Charger, thanks to @Dr-Blank\n\nSwitcher, thanks to @thecode\n\nVitesy, thanks to @chemelli74\n\n1 integration reached gold 🥇\n\nMétéo-France, thanks to @piitaya\n\n22 integrations reached silver 🥈\n\nA Better Routeplanner, thanks to @mtandersson\n\nAlpha Bidet Infrared, thanks to @eseverson\n\nBLUETTI Modbus, thanks to @chpego\n\nEARN-E P1 Meter, thanks to @Miggets7\n\nEdifier Infrared, thanks to @abmantis\n\nForeca, thanks to @EetuPelkonen\n\nGeoSphere Austria Warnings, thanks to @tklecka\n\nHoliday, thanks to @gjohansson-ST\n\nINDI Allsky, thanks to @TN-1\n\niZone, thanks to @Swamp-Ig\n\nMeteoAlarm, thanks to @mastermc0\n\nMonarch Money, thanks to @bradleyseanf\n\nOpen-Meteo, thanks to @frenck\n\nPalazzetti, thanks to @dotvav\n\nPersang Infrared, thanks to @Dr-Blank\n\nPhilips Infrared, thanks to @javitonino\n\nPterodactyl, thanks to @elmurato\n\nSamsung Infrared, thanks to @lmaertin\n\nSeafile, thanks to @erwindouna\n\nSilverCrest Infrared, thanks to @tr4nt0r\n\nSmartyPlants, thanks to @bigbimbs\n\nTrafikverket Weather Station, thanks to @Vortitron\n\n4 integrations reached bronze 🥉\n\nGree Climate, thanks to @cmroche\n\nRoth Touchline, thanks to @mnordseth\n\nSchlage, thanks to @dknowles2\n\nSystem Bridge, thanks to @timmo001\n\nThis is a huge achievement for these integrations and their maintainers. The effort and dedication required to reach these quality levels is significant, as it involves extensive testing, documentation, error handling, and often complete rewrites of parts of the integration.\n\nA big thank you to all the contributors involved! 👏\n\nNow available to set up from the UI\n\nWhile most integrations Integrations connect and integrate Home Assistant with your devices, services, and more. [Learn more] can be set up directly from the Home Assistant user interface, some were only available using YAML configuration. We keep moving more integrations to the UI, making them more accessible for everyone to set up and use.\n\nThe following integrations are now available via the Home Assistant UI:\n\nCompensation, done by @gjohansson-ST\n\nEPH Controls, done by @roberty99\n\nLondon Air, done by @MichaelMKKelly\n\nMeraki, done by @felixblang\n\nMeteoAlarm, done by @mastermc0\n\nMicrosoft Text-to-Speech (TTS), done by @mib1185\n\nFarewell to the following\n\nTime for a little cleaning. The following “integrations” Integrations connect and integrate Home Assistant with your devices, services, and more. [Learn more] are no longer available as of this release:\n\nCrownstone has been removed. The Crownstone cloud service, which the integration depended on, has shut down. Thanks, @tr4nt0r!\n\nFitbit has been removed, because Google shut down the Fitbit Web API on November 2, 2026. Use the Google Health integration instead. Thanks, @allenporter!\n\nOther noteworthy changes\n\nThere is even more packed into this release. Several of these come straight from the Month of “What the Heck?!”. Thanks to everyone who posted, and keep them coming! Here are some of the other changes worth a mention:\n\nDuplicate a dashboard. Want a second dashboard that looks almost like the first one? Open the menu of a dashboard in Settings > Dashboards and select Duplicate. Give it a name, and you get a copy with all its views. No more copying YAML around, which was no fun at all on a phone. Thanks, @RhochR!\n\nColor your gauges your way. The gauge card editor now lets you pick a single color, or define your own segments, each with its own color and label. Segments existed before, but only in YAML YAML is a human-readable data serialization language. It is used to store and transmit data in a structured format. In Home Assistant, YAML is used for configuration, for example in the configuration.yaml or automations.yaml files. [Learn more], so most people never knew. The bar gauge card feature gets the same segments editor, and the bar gauge on the tile card gets severity colors. Thanks, @karwosts and @Jump-333!\n\nDate formats without the puzzle. The clock and date cards now have date format presets: short, medium, long, full, and ISO 8601, each with a preview of today’s date. Building your own format part by part is still possible under Custom. Thanks, @timmo001!\n\nButtons or a slider for your fan. The fan speed card feature lets you choose between buttons for each speed or a slider. Fans with many speeds used to get a slider, no matter how wide your card was. Thanks, @pcan08!\n\nA neon map, and directions. The map gets a neon theme. And when you select a person, device, or zone on the map, a navigate button opens it in the navigation app of your phone, or OpenStreetMap on other devices. Thanks, @maartenla!\n\nDrag your dashboard views into place. In edit mode, drag the tab of a view to where you want it, instead of moving it one step at a time. On a touch screen, press and hold a tab first. From this WTH. Thanks, @wendevlin!\n\nWhen was that token last used? Long-lived access tokens are the keys you give other apps and services to connect to Home Assistant. The tokens in your profile now show when, and from which IP address, they were last used. Useful when you’re cleaning up tokens nobody uses anymore. From this WTH. Thanks, @zweckj!\n\nAdd time to a running timer. Changing a timer can now add more time than it started with. Ten minutes into a 45-minute timer, add 15 minutes, and it runs for 50 more. From this WTH. Thanks, @danieldotnl!\n\nShow when a timer finishes, your way. Cards that show when a timer finishes can now use a shorter time format, like only the time, instead of the full date and time. From this WTH. Thanks, @karwosts!\n\nPin your timeline colors. In the history timeline, states without a color of their own, like the states of a text sensor, got their color in the order they showed up, so the same state could change color between visits. Your theme can now pin those colors. From this WTH. Thanks, @MindFreeze!\n\nCopy values from the energy sources table. You can now select the energy and cost values in the table, and copy them. From this WTH. Thanks, @MindFreeze!\n\nFind everything without an area. The area filter on the devices, entities, automations, scripts, scenes, and helpers pages has a No area option, so you can find what still needs a home. From this WTH. Thanks, @marcinbauer-ohf!\n\nOne device, many parts. Power strips, multi-gang switches, and dual plugs used to be one device A device is a model representing a physical or logical unit that contains entities. with numbered switches. In Matter, Zigbee Home Automation, HomeKit Device, and UniFi Network, each outlet or channel is now a device of its own, so you can give it its own name and area An area in Home Assistant is a logical grouping of devices and entities that represents a room or space in your home, such as the living room, kitchen, or garage. [Learn more]. Thanks, @MartinHjelmare, @TheJulianJES, @stoppyz0r, and @Kane610!\n\nSearch for an address. When you set the location of a zone Zones allow you to specify certain regions on a map. They enable zone presence-detection and can be used in automations. For example, to start the vacuum after you left home or start the heating at home when you leave the office. [Learn more], you can now search for an address or a place, instead of dragging the pin around the map. Thanks, @Suryeah!\n\nCategories in the Marketplace. Custom integrations can now use the same categories as built-in integrations, and the Marketplace shows them, with a filter. Thanks, @frenck!\n\nErrors where they belong. When an automation Automations in Home Assistant allow you to automatically respond to things that happen in and around your home. [Learn more] or script A script is a saved list of steps that runs when you start it, for example, from a dashboard, with Assist, or from an automation. Unlike an automation, a script has no triggers, so it doesn’t start by itself. [Learn more] can’t be saved, the editor now marks the trigger, condition, or action that has the problem, and shows the error at the field itself, in your language. No more guessing which of your 20 actions it was. Thanks, @wendevlin and @emontnemery!\n\nClean up in one go. Select several automations or scripts and delete them at once. The devices table gained an optional serial number column, and the entities table a device class column and filter. Thanks, @frenck and @Mr-Hell!\n\nA healthier Zigbee network. The Zigbee Home Automation panel has a new Network health page that shows the devices with a weak connection, and devices that joined but never finished setting up, without opening each device page. Thanks, @hoizi89!\n\nHelpers, easier to find and place. The create helper dialog groups helpers A helper is a virtual entity you create inside Home Assistant. It is not backed by a physical device. Helpers store values, track state, or do calculations that your automations and dashboards need. [Learn more] into categories, with a description of each one. You can pick the area of a new helper right away, and Home Assistant shows you the helper once it’s created. Thanks, @wendevlin and @MindFreeze!\n\nIcons for your areas. Name an area An area in Home Assistant is a logical grouping of devices and entities that represents a room or space in your home, such as the living room, kitchen, or garage. [Learn more] “Kitchen”, and the icon picker suggests a stove, a fridge, and a countertop. The lists on an area page got icons as well. Thanks, @piitaya and @Markus98!\n\nHistory graphs that tell the truth. A sensor that doesn’t change sends nothing, so a fan that was off all night used to be drawn slowly ramping up. History graphs now hold the last value across those gaps. Thanks, @MindFreeze!\n\nYour theme, everywhere. Switches, buttons, and other controls now follow the primary color of a custom theme, instead of staying blue. Thanks, @wendevlin!\n\nLook back in your automations. The new recorder.get_history action An action makes Home Assistant do something, for example, turn on a light, send a notification, or activate a scene. Automations and scripts run a list of actions. [Learn more] gives your automations Automations in Home Assistant allow you to automatically respond to things that happen in and around your home. [Learn more] and scripts A script is a saved list of steps that runs when you start it, for example, from a dashboard, with Assist, or from an automation. Unlike an automation, a script has no triggers, so it doesn’t start by itself. [Learn more] the state history of any entity, not only its statistics. Thanks, @HarvsG!\n\nRead this before you update. “Update entities” An update entity is an entity that indicates if an update is available for a device or service. [Learn more] can show a message above their release notes, like a warning not to unplug the device while it updates. Thanks, @jpbede!\n\nBluetooth proxies, one place. Remote Bluetooth adapters, like ESPHome Bluetooth proxies, can now be configured from the Bluetooth adapters page. Thanks, @geekyboi!\n\nAssist The voice assistant built into Home Assistant.\nYou can use Assist by talking or typing in the Home Assistant web interface and in the Home Assistant Companion app. You can also use it by talking through a voice satellite. You can set up several assistants, each with its own language and conversation agent. [Learn more] knows where you are. “Turn on the light” from a voice satellite A standalone device with a microphone that you use to talk to Assist.\nSome voice satellites also have a speaker to play Assist’s replies. Unlike a browser or the Home Assistant Companion app, a voice satellite isn’t signed in to a user account. This means Home Assistant can’t tell who is speaking. Each voice satellite uses at least one assistant. in the bedroom now first looks for lights in the bedroom, even if there’s an entity called “light” somewhere else in the house. Thanks, @arturpragacz!\n\nA stop button. Media players that can both pause and stop, like Google Cast, now show a stop button in their dialog. Thanks, @elupus!\n\nKnow when your disk wears out. Home Assistant Supervisor has a disk lifetime sensor, so you can get a warning before your SSD wears out. Thanks, @MB901!\n\nBetter logs. The logs page can filter by level, shows how many errors and warnings each integration has, and remembers your search. After you turn off debug logging, the extra detailed logging that helps track down problems, you get a button to download the log, instead of a download that starts right away. And you can now turn it on for an integration before you set it up, to capture what goes wrong during setup. Thanks, @timmo001, @erwindouna, and @gjohansson-ST!\n\nEasier to use with a screen reader. Dialogs, buttons, switches, checkboxes, and many other controls now have proper names, and pickers announce how many results they found. Thanks, @maartenla, @wendevlin, @chanellebingham, @lexpostma, and @jbouwh!\n\nSelamat datang! Home Assistant now speaks Malay (Bahasa Melayu). Thanks, @zubir2k!\n\nFind what you have, then add it\n\nYou just got a new device. Is it an integration? A brand? A Zigbee device? Until now, adding something meant searching one long, flat list of integrations and hoping you picked the right name.\n\nAdding something new now starts in one place: the Add device or integration dialog. What Home Assistant already discovered comes first. Below that, you can add a Zigbee, Z-Wave, or Matter device, for the protocols you use. Or browse by category, like Climate or Blinds & curtains, or by brand, with the integrations of each brand grouped together. Search finds brands, categories, integrations, and helpers, and you can filter to local or cloud integrations.\n\nThanks, @frenck!\n\nWhat is Home Assistant doing?\n\nHome Assistant does a lot behind the scenes. Most of the time, that’s exactly how it should be: things just work, and you don’t have to think about it. But when something is slow, broken, or quietly eating your disk space, you want answers. And until now, those answers were often hidden in a log file.\n\nThis release gives you a better look under the hood, without opening a single log file.\n\nWatch Home Assistant start\n\nRestarting Home Assistant used to be a bit of a waiting game. A message told you it was still starting, and named the integration that was taking the longest. That made it look like Home Assistant was working through your integrations Integrations connect and integrate Home Assistant with your devices, services, and more. [Learn more] one at a time, while in reality, it sets up many of them at once.\n\nNow, while Home Assistant starts, select the info button on the startup message to see what is going on, live. How many integrations are set up, which ones are setting up right now and for how long, and which ones failed. Once Home Assistant is up and running, it tells you if any integration needs your attention. The details show how long the startup took and which integrations were the slowest. So the next time a restart takes forever, you know who to blame. 😉\n\nIs this integration healthy?\n\nAn integration that shows as loaded isn’t always fine. A sensor might be unavailable, there might be an open repair, or the log might be filling up with errors. Each of those lives in a different place in Home Assistant.\n\nEach integration entry now has a Health item in its three-dots menu, which brings it all together. It tells you whether the entry is running and, if not, why. It shows how many of its entities An entity represents a sensor, actor, or function in Home Assistant. Entities are used to monitor physical properties or to control other entities. An entity is usually part of a device or a service. [Learn more] are available, the open repairs, the recent errors and warnings in the log, and how long it took to set up. Each problem links straight to the place where you can fix it.\n\nWhy is my database so big?\n\nThat question comes up a lot, and until now, the answer was a single number. Unless you were up for writing your own database queries, that is.\n\nThe Storage page in Settings > System > Storage now has a Database card. Select Calculate, give it a moment on a big database, and it shows how much space your database uses, which tables take up that space, and how much of it is unused. And, most importantly, which entities An entity represents a sensor, actor, or function in Home Assistant. Entities are used to monitor physical properties or to control other entities. An entity is usually part of a device or a service. [Learn more] are responsible. Sort and search the list. Spotted a sensor that is writing a new value every second? Select it to open its settings, and decide whether you need to keep all that history. Made some changes? Select Recalculate to measure again.\n\nThe Storage page used to be available only on Home Assistant Operating System Home Assistant OS, the Home Assistant Operating System, is an embedded, minimalistic, operating system designed to run the Home Assistant ecosystem on single board computers (like the Raspberry Pi) or Virtual Machines. It includes Home Assistant Core, the Home Assistant Supervisor, and supports apps. Home Assistant Supervisor keeps it up to date, removing the need for you to manage an operating system. Home Assistant Operating System is the recommended installation type for most users. and supervised installations. It now shows up on every installation type, so Home Assistant Container Home Assistant Container is a standalone container-based installation of Home Assistant Core. Any OCI compatible runtime can be used, but the documentation focus is on Docker. [Learn more] users get the Database card too.\n\nThanks, @erwindouna, for all three of these!\n\nYour AI assistant can do more\n\nLast release, your AI assistant learned to look into Home Assistant and help you troubleshoot. This release, it learns to help you set things up and keep them tidy. Paulus and Allen went on quite a tool-building spree this month. 😅\n\nSay you just unpacked a box of new sensors, and Home Assistant discovered all of them. Normally, that’s the start of an evening of setting them up one by one, renaming them, and putting each one in the right room. Now you can ask: “Add the new sensors, give them clear names, put each one in the right area, and give them a Security label.” Your assistant adds the integration, renames the devices, and sorts them into your areas. You check the result.\n\nOr: “Why didn’t the hallway light turn on last night?” Your assistant reads the automation, looks at what it did last night, and tells you. Or: “Is my home battery set up right in the Energy dashboard?”\n\nThat assistant doesn’t have to live inside Home Assistant. Your favorite AI app or agent, like Claude, ChatGPT, or Cursor, can do the same through the Model Context Protocol server. Model Context Protocol, or MCP, is a standard way for AI apps to connect to other apps, like Home Assistant. Turn it on under Settings > System > AI, paste the URL into your AI app, and it can help you set up your home, using the same tools.\n\nLet’s start with the everyday stuff, which works for everyone in your home:\n\n“Turn off the lights in 5 minutes” now works from any device, not only from voice satellites that support timers.\n\nBroadcast to a room. “Tell the kids dinner is ready” can now go to the speakers in one area An area in Home Assistant is a logical grouping of devices and entities that represents a room or space in your home, such as the living room, kitchen, or garage. [Learn more] or on one floor, instead of every speaker in the house.\n\nWhat an assistant can do depends on the AI tools you give it. They come in sets: Device control lets it control the devices you exposed to voice assistants, and the Home Assistant set lets it manage Home Assistant itself. That second set is for administrators only, and it grows a lot:\n\nAdd integrations and helpers. Your assistant can see which discovered devices are waiting for you, add an integration Integrations connect and integrate Home Assistant with your devices, services, and more. [Learn more] or helper, and change the options of an integration you already have.\n\nOrganize your home. Create and change areas An area in Home Assistant is a logical grouping of devices and entities that represents a room or space in your home, such as the living room, kitchen, or garage. [Learn more], floors A floor in Home Assistant is a logical grouping of areas that are meant to match the physical floors in your home. Devices & entities are not assigned to floors but to areas. Floors can be used in automations and scripts as a target for actions. For example, to turn off all the lights on the downstairs floor when you go to bed. [Learn more], and labels Labels in Home Assistant allow grouping elements irrespective of their physical location or type. Labels can be assigned to areas, devices, entities, automations, scenes, scripts, and helpers. Labels can be used in automations and scripts as a target for actions. Labels can also be used to filter data. [Learn more]. Rename devices A device is a model representing a physical or logical unit that contains entities. and entities An entity represents a sensor, actor, or function in Home Assistant. Entities are used to monitor physical properties or to control other entities. An entity is usually part of a device or a service. [Learn more], put them in the right area, hide or disable them, and set the unit and display precision of a sensor. It can also read and change your home’s information, like its location, time zone, and unit system.\n\nUnderstand your automations. It can read your automations Automations in Home Assistant allow you to automatically respond to things that happen in and around your home. [Learn more], scripts A script is a saved list of steps that runs when you start it, for example, from a dashboard, with Assist, or from an automation. Unlike an automation, a script has no triggers, so it doesn’t start by itself. [Learn more], scenes Scenes capture the states you want certain entities to be. For example, a scene can specify that light A should be turned on and light B should be bright red. [Learn more], and blueprints A blueprint is a script, automation, or template entity configuration with certain parts marked as configurable. This allows you to create multiple scripts, automations, or template entities based on the same blueprint, with each having its own configuration-specific settings. Blueprints are shared by the community on the blueprints exchange in the forum. [Learn more], and the traces of what they did.\n\nEnergy and history. It can read and change your Energy dashboard settings, and search your long-term statistics Home Assistant keeps statistics for sensors that have a state class, such as measurement, total, or total increasing. Every 5 minutes, it saves short-term statistics, which are deleted after 10 days by default. Every hour, it saves long-term statistics, which are never deleted automatically. The Energy dashboard and statistics cards use them. [Learn more], even by the name you use for a sensor.\n\nRepairs and apps. It can list your open repairs, and your installed apps, including which ones have an update.\n\nTwo things to keep in mind:\n\nThese tools change things, without asking first. That’s the point, but it’s also why you choose when to hand them out. Add the Home Assistant set only to an assistant you use to manage Home Assistant, and keep a separate one with Device control for everyday use. The AI tools documentation shows how.\n\nYou stay in charge. Only administrators can use these tools, and you decide which assistant or AI app gets them. Want an AI app that can only look, not touch? Set the Model Context Protocol server to expose read-only tools.\n\nThanks, @balloob and @allenporter!\n\nNeed help? Join the community\n\nHome Assistant has a great community of users who are all more than willing to help each other out. So, join us!\n\nOur very active Discord chat server is an excellent place to be, and don’t forget to join our amazing forums.\n\nFound a bug or issue? Please report it in our issue tracker to get it fixed! Or check our help page for guidance on more places you can go.\n\nAre you more into email? Sign up for the Open Home Foundation Newsletter to get the latest news about features, things happening in our community, and other projects that support the Open Home straight into your inbox.\n\nBackward-incompatible changes\n\nWe do our best to avoid making changes to existing functionality that might unexpectedly impact your Home Assistant installation. Unfortunately, sometimes it is inevitable.\n\nWe always make sure to document these changes to make the transition as easy as possible for you. This release has the following backward-incompatible changes:\n\nAccuWeather\n\nThe values of two AccuWeather sensor attributes have changed so they can be translated:\n\nThe direction attribute of the forecast Wind speed day, Wind speed night, Wind gust speed day and Wind gust speed night sensors is now lowercase, for example nw instead of NW.\n\nThe level attribute of the UV index sensor is now very_high instead of very high. The other levels ( low, moderate, high, extreme ) are unchanged.\n\nIf you use these attribute values in automations, scripts or templates, update them to the new values.\n\n( @bieniu - #194057 ) ( AccuWeather documentation )\n\nAprilAire\n\nThe AprilAire integration now identifies a thermostat by its MAC address in the standard zero-padded form (for example b4:82:55:00:1a:05 ). Earlier versions dropped the leading zero of some parts of the address ( b4:82:55:0:1a:5 ).\n\nIf your thermostat’s MAC address is affected, its configuration entry, device and entities are migrated to the corrected address automatically the first time Home Assistant starts after the update. Entity IDs, names, areas and history are kept, and no action is needed.\n\nThe migration cannot be undone. If you later downgrade to an earlier Home Assistant version, a migrated AprilAire entry will fail to set up with an “Invalid MAC address” error.\n\n( @chamberlain2007 - #186563 ) ( AprilAire documentation )\n\nESPHome\n\nTimers set by voice on ESPHome voice satellites now belong to the satellite’s timer list entity. Reloading the ESPHome integration now clears its active and paused timers. Avoid reloading while timers are running, or set them again after the reload. As before, timers are kept in memory only and are lost when Home Assistant restarts.\n\n( @synesthesiam - #193495 ) ( ESPHome documentation ) ( Timer list documentation )\n\nBitcoin\n\nThe Bitcoin sensors now report numbers instead of rounded text. Templates and automations get the full value, for example 6448.36 instead of 6448.4; the dashboard still rounds it for display. The statistics timestamp is now a date and time instead of a number of milliseconds.\n\nThe blocks size now has a unit. Setups that already existed keep showing bytes, new setups show megabytes. You can change the unit in the entity settings.\n\nMost sensors now keep long-term statistics. The exchange rate does not, because its unit is the currency you selected; the market price in USD does.\n\n( @Nihvel - #189510 ) ( Bitcoin documentation )\n\nBSB-LAN\n\nThe climate target temperature now shows the setpoint the controller applies, instead of always the comfort setpoint. In heat, changing it changes the comfort or reduced setpoint in effect, and in auto and off it does nothing. To change the other setpoints, use the new comfort and reduced temperature entities.\n\nThe none preset is replaced by comfort. In auto, presets now temporarily override the time program instead of switching to permanent reduced mode, which now shows as heat with the eco preset. Devices on the PPS bus no longer have presets.\n\n( @piitaya - #187891 ) ( BSB-LAN documentation )\n\nThe water heater target temperature now shows the setpoint the controller applies, instead of always the nominal setpoint. In performance and eco, changing it changes the nominal or reduced setpoint in effect, and in off it does nothing. To change the other setpoint, use the new nominal and reduced temperature entities.\n\n( @piitaya - #188197 ) ( BSB-LAN documentation )\n\nBleBox devices\n\nToggling the tilt of a BleBox shutter with 180 degree slats that are closed at 100 now opens them. Before, it moved them to the other closed end, 0. To close them at 0, use the close tilt action instead.\n\n( @piitaya - #194416 ) ( BleBox devices documentation )\n\nCrownstone\n\nThe Crownstone integration has been removed. Crownstone has largely left its consumer smart home business: the Android app was removed from the Google Play Store in 2024, and the Crownstone Cloud service, which the integration depended on, has shut down. You can remove the integration from Settings > Devices & services.\n\n( @tr4nt0r - #190620 ) ( Crownstone documentation )\n\nCover and Lutron Caséta\n\nToggling the tilt of a Lutron Caseta tilt-only blind that is closed at 100 now opens the slats. Before, it moved them to the other closed end, 0. To close them at 0, use the close tilt action instead.\n\n( @piitaya - #194017 ) ( Cover documentation ) ( Lutron Caséta documentation )\n\nCover and Overkiz\n\nOpening the tilt of a Somfy bioclimatic pergola now turns the slats to vertical, at tilt 60, where they let the most light through. Before, it sent the open command of the pergola, which turns them further. To get that position back, set the tilt position to 100.\n\n( @piitaya - #194027 ) ( Cover documentation ) ( Overkiz documentation )\n\nCover and Qbus\n\nToggling the tilt of Qbus slats that are closed at 100 now opens them. Before, it moved them to the other closed end, 0. To close them at 0, use the close tilt action instead.\n\n( @piitaya - #194019 ) ( Cover documentation ) ( Qbus documentation )\n\nEvent and Universal Devices ISY/IoX\n\nISY994 button event entities now use the revised standard button event types. The press_end event type is replaced by single_press, and multi_press_end is replaced by multi_press. The multi_press_count event attribute is renamed to press_count. Automations, scripts and templates that check the event_type or multi_press_count attribute of ISY994 button event entities need to be updated.\n\n( @abmantis - #188103 ) ( Event documentation ) ( Universal Devices ISY/IoX documentation )\n\nFitbit\n\nThe Fitbit integration has been removed because Google permanently shut down the legacy Fitbit Web API and its OAuth endpoints on November 2, 2026. Because legacy Fitbit OAuth credentials and tokens do not carry over to Google’s new API, automatic migration is not possible.\n\nTo continue accessing your Fitbit data in Home Assistant, set up the Google Health integration, remove your existing Fitbit integration entries from Settings > Devices & services, and optionally delete any unused Fitbit OAuth credentials in Application credentials.\n\n( @allenporter - #191154 ) ( Fitbit documentation )\n\nFuelprices.dk\n\nWhen Fuelprices.dk includes a station in its response but omits a product’s price, the price sensor now shows unknown instead of unavailable. If an automation or dashboard checks for unavailable to detect missing prices, include unknown in that check. This lets Home Assistant distinguish a missing price from a station or service outage.\n\n( @MTrab - #193780 ) ( Fuelprices.dk documentation )\n\nFuelprices.dk now logs temporary polling failures at info level. These failures no longer fire system_log_event. If you use that event in an automation to detect Fuelprices.dk outages, change the trigger to watch for a Fuelprices.dk price sensor becoming unavailable.\n\n( @MTrab - #193785 ) ( Fuelprices.dk documentation )\n\nGeoNet NZ Quakes\n\nA custom scan interval set in YAML is now ignored. The integration now always updates every 5 minutes.\n\n( @tr4nt0r - #188964 ) ( GeoNet NZ Quakes documentation )\n\nGeoNet NZ Volcano\n\nA custom scan interval set in YAML is now ignored. The integration now always updates every 5 minutes.\n\n( @tr4nt0r - #189371 ) ( GeoNet NZ Volcano documentation )\n\nHome Assistant Supervisor\n\nThe supervisor/api websocket command now requires an administrator user. Non-administrator users could previously use it to read add-on info and to create and validate ingress sessions for any add-on. The Home Assistant frontend no longer uses it for non-administrators, so this only affects custom clients that call supervisor/api with a non-administrator user. Such clients need to use the supervisor/ingress/info, supervisor/ingress/session and supervisor/ingress/validate_session commands instead, which only allow add-ons whose ingress panel is not administrator-only.\n\n( @agners - #188782 ) ( Home Assistant Supervisor documentation )\n\nIf you use the community app Home Assistant Matter Hub, update it to version 2.1.0 or newer. Older versions can no longer be opened from the sidebar. The archived t0bst4r/home-assistant-matter-hub won’t get a fix, so if you still use that one, migrate to the RiDDiX version.\n\nFor app developers: requests through ingress now include the standard X-Forwarded-Prefix header, with the same value as X-Ingress-Path. X-Ingress-Path is deprecated and will be removed in Home Assistant 2027.12. Use one of the two headers, not both, or the ingress path is applied twice.\n\n( @felipecrs - #193747 ) ( Home Assistant Supervisor documentation )\n\nHomeKit Device\n\nHomeKit accessories with more than one outlet or light of the same kind, such as power strips, now get a child device for each outlet or light. The entities of each part move to its child device.\n\nEntity IDs, history and the names you set yourself are kept, but the displayed names change: an outlet you renamed to “Kettle” now shows the name of its child device in front, for example “Eve Energy Strip 1 Kettle”. To get a short name, rename the child device and turn on Main entity of the device for the entity. Templates and notifications that use the friendly_name attribute of these entities may show a different name.\n\n( @stoppyz0r - #191607 ) ( HomeKit Device documentation )\n\nHome Connect\n\nIf the country of your Home Assistant is set to China, Home Connect now uses the Home Connect servers for China. You might need to turn on the Sync to China option for your application in the Home Connect developer portal.\n\n( @Diegorro98 - #191033 ) ( Home Connect documentation )\n\niZone\n\nThe exclude option in the iZone YAML configuration no longer has any effect. Controllers listed in it now show up as discovered devices. Add them, or select Ignore to hide them. Then remove exclude from your configuration.yaml file.\n\n( @Swamp-Ig - #192023 ) ( iZone documentation )\n\nIn unusual iZone setups with unusual upgrade histories, config entries from before 2026.8 that list more than one controller are now removed, with a repair listing the controller IDs. Add your controller again to restore it.\n\n( @Swamp-Ig - #192456 ) ( iZone documentation )\n\nMatter\n\nMatter devices that expose the same kind of outlet on several endpoints, such as the sockets of a multi-socket smart plug, are now represented as separate child devices when the device names them, with semantic tags or a known label.\n\nPreviously all non-bridged endpoints of a node were collapsed onto a single device and the duplicated entities were disambiguated with a numeric or label suffix, for example Switch (top) and Switch (bottom). Each such outlet now becomes its own child device of the main device, named for example Top, Bottom or Channel 1, and its entities drop the suffix.\n\nExisting entities keep their entity IDs and keep working in automations, scripts and dashboards, and targeting the main device still controls all of its child devices. The affected entities do move onto new child devices though, which is semantically a breaking change, so device based grouping or per entity customizations on those entities may need to be reviewed after the update.\n\nThe friendly_name of the affected entities changes, because the displayed name is built from the entity’s own device and its entity name. On the Eve Energy dual outlet, switch.eve_energy_20ecn4101_switch_top goes from Eve Energy 20ECN4101 Switch (top) to Top. Templates and notifications that use friendly_name are affected. If you renamed one of these entities, the child device name replaces the main device’s name, for example a renamed Kettle on the bottom outlet goes from Eve Energy 20ECN4101 Kettle to Bottom Kettle.\n\nOnly On/Off Plug-in Unit endpoints (outlets and relays) that appear on more than one endpoint of the same device, and that the device names, are split. When the device reports per-outlet power and energy through a separate measurement endpoint linked by Power Topology, those sensors move to the outlet’s child device too and lose their numeric suffix. Multi-button remotes, bridged devices and composed appliances are unchanged, apart from the parts of a split outlet, which go to its child device.\n\n( @MartinHjelmare - #186033 ) ( Matter documentation )\n\nMatter covers of type shutter, projector screen or unknown used the awning device class. Shutters now use shutter, and the other types no longer have a device class. If you use the device class in automations, templates or dashboards, update them.\n\n( @piitaya - #191820 ) ( Matter documentation )\n\nMétéo-France\n\nThe state of the Météo-France weather alert sensor was always in French ( Vert, Jaune, Orange, Rouge ), whatever the language of Home Assistant. It is now green, yellow, orange or red, and shown in your language in the interface. Update the automations, scripts and templates that check the state of this sensor.\n\n( @piitaya - #190917 ) ( Météo-France documentation )\n\nOpenDisplay\n\nThe button_down / button_up event types are deprecated in favor of the standard press_start / press_end event types, which work with the new button.pressed trigger.\n\nFor a smoother migration, the deprecated event types are still fired, so existing automations that trigger on them keep working until they are removed in 2027.6. However, the event entity now ends on the standard event type, so automations and templates that read the current event_type might need to be adjusted.\n\n( @abmantis - #177409 ) ( OpenDisplay documentation )\n\nOverkiz\n\nSomfy RTS tilt-only venetian blinds only turn their slats, so their cover entity now only has tilt actions. The Open, Close, and Stop actions are removed, because they turned the slats to one of the two closed ends. Use the tilt actions instead: Open tilt turns the slats to the My position, Close tilt closes them, and Stop tilt stops them.\n\nThe tilt actions no longer turn the slats one step. Use the new Open tilt one step and Close tilt one step buttons for that.\n\nIf your automations or scripts use cover.open_cover, cover.close_cover, or cover.stop_cover on one of these blinds, change them to cover.open_cover_tilt, cover.close_cover_tilt, or cover.stop_cover_tilt, or use the step buttons.\n\n( @bramkragten - #194732 ) ( Overkiz documentation )\n\nPortainer\n\nPortainer’s disk space sensors (container, image and volume disk usage per environment, and the size of each volume) are now disabled by default. They are also disabled on existing installations, because Docker can take a long time to compute them on slower hosts. To keep using a sensor, re-enable it on its entity page; enabled disk space sensors update every 30 minutes.\n\n( @erwindouna - #173307 ) ( Portainer documentation )\n\nRecorder and SQL\n\nSQLAlchemy, the database library behind the recorder and the SQL integration, now URL-decodes the database name or SQLite file path in a database URL. If a database URL you entered has a % followed by two hexadecimal digits in the database name or file path, it is now read as an escaped character: a database named ha%20db is now read as ha db. To keep using the same database, write the % as %25, for example mysql://user:password@host/ha%2520db. Otherwise Home Assistant connects to a different database, or creates a new, empty SQLite database. Usernames, passwords and the default recorder database are not affected.\n\n( @gjohansson-ST - #188514 ) ( Recorder documentation ) ( SQL documentation )\n\nCustom integrations: data entry flows\n\nCustom integrations whose config, options or other data entry flows return a step result with a plain string type (such as \"form\" or \"abort\" ) instead of the FlowResultType enum now fail with a TypeError. This has logged a deprecation warning since Home Assistant 2022.7 and was scheduled to stop working in 2025.1. Use the flow helpers, such as async_show_form, async_create_entry and async_abort, or FlowResultType, to build step results.\n\n( @gjohansson-ST - #189583 )\n\nSkybeacon\n\nThe Skybeacon temperature and humidity sensors no longer have the device and model state attributes. They always held the same fixed values ( SKYBEACON and 1 ) and did not describe the actual device. If you use them in templates or automations, remove those references.\n\n( @epenet - #189993 ) ( Skybeacon documentation )\n\nSmartThings\n\nNew SmartThings setups can no longer use the Home Assistant Cloud login. To set up SmartThings, create a SmartThings Personal Access Token with the application scopes selected, on an account with an active SmartThings API plan. Home Assistant uses the token to create your own SmartThings app. Existing entries that use the Home Assistant Cloud login are moved to this setup the next time they are reauthenticated.\n\n( @julieganzer - #191668 ) ( SmartThings documentation )\n\nSystem Bridge\n\nThe System Bridge power_command, open_path, open_url, send_keypress and send_text actions now need an admin user, as they control the host. Calls from non-admin users fail with an unauthorized error.\n\nThese actions also now fail when System Bridge reports an error or the connection is closed, instead of returning the error in the action response. If an automation or script checked the response for an error, handle the failed action instead, for example with continue_on_error.\n\n( @timmo001 - #190128 ) ( System Bridge documentation )\n\nTessie\n\nThe front trunk, rear trunk and charge port covers of the Tessie integration no longer have the door device class, so they are no longer treated as doors of the home, for example in the security dashboard. If you relied on device_class: door to find them, use their entity IDs instead.\n\n( @piitaya - #191632 ) ( Tessie documentation )\n\nTuya\n\nSome Tuya number and sensor entities were reported with an empty unit of measurement (for example UV index, volume or feeder amount). They now have no unit of measurement instead.\n\nEntity values are unchanged. However, for sensors which already have long-term statistics, Home Assistant will report that the unit has changed and will stop generating statistics until this is fixed. To fix it, go to Settings > Tools > Statistics, select Fix issue next to the sensor, and choose to update the unit of the historic values. This keeps the existing statistics.\n\n( @epenet - #194126 ) ( Tuya documentation )\n\nUniFi Network\n\nUniFi Network port and outlet entities are moved from their network device to child devices. Templates that use device_entities() on the parent device will no longer include these entities, and device_id() for a port or outlet entity will return its child device instead. Update affected templates to use the child device or refer to the entities directly. Existing entity IDs are preserved.\n\nThis groups the controls and measurements belonging to each port or outlet together.\n\n( @Kane610 - #193596 ) ( UniFi Network documentation )\n\nUniFi Protect\n\nUniFi Protect 7.4 moves alarm management to the global alarm manager of UniFi OS, where the NVR Alarm Manager panel no longer works. On those consoles it is replaced by one alarm control panel per arm profile; update automations that use the old panel.\n\n( @RaHehl - #194223 ) ( UniFi Protect documentation )\n\nUtility Meter\n\nUtility meters created in the UI with an offset of 28 days are migrated to an offset of 27 days. They now reset on the 28th day of the period instead of the 29th. An offset of 28 days was never valid: February doesn’t have a 29th day, so monthly meters skipped their reset in February, and YAML-configured meters have never accepted it. If you need a reset on a later day of the month, configure the utility meter in YAML with a cron pattern.\n\n( @emontnemery - #191901 ) ( Utility Meter documentation )\n\nVallox\n\nSeveral Vallox values have been renamed to support translations:\n\nThe preset modes of the Vallox fan and the states of the Current profile sensor: Home, Away, Boost, Fireplace, Extra and Auto are now home, away, boost, fireplace, extra and auto.\n\nThe states of the Cell state sensor: Heat Recovery, Cool Recovery, Bypass and Defrosting are now heat_recovery, cool_recovery, bypass and defrosting.\n\nThe dashboard still shows them by name, now translated. If your automations, scripts or templates use the old names, for example in the fan.set_preset_mode action, update them to the new names.\n\n( @andre-richter - #191917 ) ( Vallox documentation )\n\nVeSync\n\nVeSync now supports both baskets of a dual chamber air fryer. The existing sensors of these air fryers are renamed to Basket 1, for example Basket 1 current temperature, and new Basket 2 sensors are added. The entity IDs of the existing sensors don’t change.\n\n( @cdnninja - #191014 ) ( VeSync documentation )\n\nZ-Wave\n\nSeveral Z-Wave shutter modules now get the device class of what they drive ( shutter, blind, gate or shade ) instead of window, and venetian blind modes use blind instead of shutter. The window triggers and conditions no longer match these covers, so use the cover ones for the new device class instead. If your automations, templates or dashboards rely on the old device class, update them. Covers in gate mode are now exposed as garage doors to HomeKit, Alexa and Google Assistant.\n\nSome Fibaro FGR-223 and Shelly Wave Shutter variants no longer create a separate cover for the slat endpoint. Remove the leftover entity and use the tilt of the main cover.\n\n( @piitaya - #191825 ) ( Z-Wave documentation )\n\nZ-Wave covers using the Window Covering command class (like iBlinds v3) now use blind, curtain or shade instead of window. The window triggers and conditions no longer match them, so use the cover ones for the new device class instead. To keep the old behavior, set “Type” back to Window in the entity settings.\n\n( @piitaya - #191897 ) ( Z-Wave documentation )\n\nWith this release, you will need to update your zwave-js-server instance. You must use zwave-js-server 3.12.0 or greater (schema 52).\n\nIf you use the Z-Wave JS app, you need at least version 1.11.0.\n\nIf you use the Z-Wave JS UI Docker container, you need at least version zwave-js/ [email protected] (release).\n\nIf you run your own Docker container or some other installation method, you will need to update your zwave-js-server instance to at least 3.12.0.\n\n( @AlCalzone - #192310 ) ( Z-Wave documentation )\n\nToggling the tilt of Z-Wave window covering slats that are closed at 100 now opens them. Before, it moved them to the other closed end, 0. To close them at 0, use the close tilt action instead.\n\n( @piitaya - #194420 ) ( Z-Wave documentation )\n\nZigbee Home Automation\n\nZigbee devices with several identical outputs (multi-gang switches and relays, power strips, dual dimmers and cover modules, dual plugs and dual valves) now get a child device per output, for example Channel 1 / Channel 2, Left / Right or Valve 1 / Valve 2. Only specific devices are split for now; the list lives in the ZHA library and its quirks. The entities of each output move to its child device, and device-wide entities stay on the main device.\n\nEntity IDs don’t change, so automations, scripts and dashboards that use them keep working, and targeting the main device still includes its child devices. Displayed names ( friendly_name ) do change, as they’re now built from the child device’s name instead of the main device’s: for example <device name> Light becomes Channel 2 and <device name> Power becomes Channel 2 Power. Custom entity names are kept and shown after the child device’s name. Device based groupings and customizations may need to be reviewed.\n\n( @TheJulianJES - #194481 ) ( Zigbee Home Automation documentation )\n\nIf you are a custom integration developer and want to learn about changes and new features available for your integration: Be sure to follow the blog on our contributors site. The following changes are the most notable for this release:\n\nApps will lose four default Linux capabilities\n\nCover entities can describe their tilt position\n\nDashboard cards can ship as a ZIP file\n\nDeleting the vacuum segments changed repair issue\n\nDeprecated device info constants\n\nDict-style access to device info is deprecated\n\nFrontend component updates in 2026.12\n\nLeave part of your README out of the Marketplace\n\nLive dashboard demos on any web page\n\nLog unreachable devices at info level with UpdateFailedUnreachable\n\nNew integrations now go to the Home Assistant Marketplace\n\nPlain device info dicts are deprecated in Bluetooth data updates\n\nRevised standard event types for button event entities\n\nThe multicast plugin is being deprecated\n\nAll changes\n\nOf course, there is a lot more in this release. You can find a list of all changes made here: Full changelog for Home Assistant Core 2026.12.",
+      "mediaUrls": [
+        "https://www.home-assistant.io/images/blog/2026-12/beta-social.png",
+        "https://avatars.githubusercontent.com/frenck?size=64",
+        "https://rc.home-assistant.io/images/blog/2026-12/link-settings.png",
+        "https://rc.home-assistant.io/images/blog/2026-12/cover-more-info.png",
+        "https://rc.home-assistant.io/images/blog/2026-12/timer-list-dialog.png",
+        "https://rc.home-assistant.io/images/blog/2026-12/temp-camera-player.png",
+        "https://rc.home-assistant.io/images/blog/2026-12/temp-energy-batteries.png",
+        "https://rc.home-assistant.io/images/blog/2026-12/energy-suggestions.png",
+        "https://rc.home-assistant.io/images/blog/2026-12/add-device-or-integration.png",
+        "https://rc.home-assistant.io/images/blog/2026-12/startup-details.png",
+        "https://rc.home-assistant.io/images/blog/2026-12/integration-health.png",
+        "https://rc.home-assistant.io/images/blog/2026-12/database-usage.png"
+      ],
+      "contentHash": "2b794ed17ed595e3ea3b3ed3b4c4042de3cf6561cc209e4b607c5dce788a7877",
+      "fetchedAt": "2026-12-02T05:04:21.021Z",
+      "releaseDate": "2026-12-02T00:00:00.000Z"
+    }
+  ],
+  "articles": [
+    {
+      "id": "home-assistant-2026-12",
+      "title": "Grab the blind, set its position, and make buttons do more",
+      "dek": "Home Assistant 2026.12 arrives today with redesigned cover controls, a voice preview and the Home Assistant Link name.",
+      "body": [
+        "A drawing of your shutter, blind or garage door becomes its control: tap or drag to choose a position, with favourite positions a tap away. The December release replaces the old shared slider with controls matched to what each cover supports. Paul Bottein built the dialog; Matthias de Baat closed its roadmap opportunity after confirming its inclusion in 2026.12.",
+        "Wall buttons gain consistent double-press and hold triggers, beginning with supported integrations rather than every remote. An optional next-generation voice preview in Labs checks wake words a second time locally, lets a command follow without waiting for a beep, and better detects when speech ends. Voice Preview Edition needs beta firmware for this preview.",
+        "Home Assistant Cloud takes the Home Assistant Link name with this release. Subscriptions, remote access, voice and backups continue unchanged, and the integration keeps its existing configuration name.",
+        "Before updating, owners of Somfy RTS tilt-only blinds should change automations to the corresponding tilt actions. Separate Z-Wave server installations need version 3.12.0 or newer; the Z-Wave JS app needs at least 1.11.0. The official release notes list the remaining upgrade actions."
+      ],
+      "kind": "daily",
+      "placement": "lead",
+      "score": 100,
+      "contributors": [
+        "piitaya",
+        "matthiasdebaat"
+      ],
+      "contributorProfiles": [
+        {
+          "login": "piitaya",
+          "name": "Paul Bottein",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/5878303?v=4",
+          "profileUrl": "https://github.com/piitaya"
+        },
+        {
+          "login": "matthiasdebaat",
+          "name": "Matthias de Baat",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/20203284?v=4",
+          "profileUrl": "https://github.com/matthiasdebaat"
+        }
+      ],
+      "reviewers": [
+        "wendevlin"
+      ],
+      "approvers": [
+        "wendevlin"
+      ],
+      "reviewerProfiles": [
+        {
+          "login": "wendevlin",
+          "name": "Wendelin",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/12148533?v=4",
+          "profileUrl": "https://github.com/wendevlin"
+        }
+      ],
+      "topics": [
+        "Home Assistant"
+      ],
+      "pullRequests": [
+        {
+          "id": "5140536277",
+          "title": "Redesign the cover more-info dialog",
+          "url": "https://github.com/home-assistant/frontend/pull/55614",
+          "repository": "home-assistant/frontend"
+        }
+      ],
+      "externalSources": [
+        {
+          "id": "release-preview:Home Assistant/2026.12",
+          "title": "2026.12 Beta: Under cover 🪟",
+          "url": "https://rc.home-assistant.io/blog/2026/11/25/release-202612/",
+          "publisher": "Home Assistant release notes",
+          "publishedAt": "2026-12-02T00:00:00.000Z",
+          "kind": "official_post"
+        },
+        {
+          "id": "roadmap:PVTI_lADOCX3lqc4BTbD7zgo6NHc",
+          "title": "Refined more info screen for covers",
+          "url": "https://github.com/OpenHomeFoundation/roadmap/issues/33",
+          "publisher": "Open Home Foundation Roadmap",
+          "publishedAt": "2026-03-09T13:23:31Z",
+          "kind": "roadmap",
+          "status": "Done",
+          "observedAt": "2026-12-02T04:57:03.947Z"
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/2026-12-02/home-assistant-2026-12-b3112044876f-1046w.webp",
+          "alt": "Shutter control showing 25 percent open, a draggable shutter drawing, Open Stop Close buttons and favourite positions",
+          "caption": "The drawing becomes the position control, with saved positions below.",
+          "width": 1046,
+          "height": 871,
+          "variants": [
+            {
+              "url": "/media/2026-12-02/home-assistant-2026-12-b3112044876f-480w.webp",
+              "width": 480,
+              "height": 400,
+              "bytes": 10398,
+              "type": "image/webp"
+            },
+            {
+              "url": "/media/2026-12-02/home-assistant-2026-12-b3112044876f-960w.webp",
+              "width": 960,
+              "height": 799,
+              "bytes": 45364,
+              "type": "image/webp"
+            },
+            {
+              "url": "/media/2026-12-02/home-assistant-2026-12-b3112044876f-1046w.webp",
+              "width": 1046,
+              "height": 871,
+              "bytes": 28646,
+              "type": "image/webp"
+            }
+          ],
+          "bytes": 84408
+        }
+      ],
+      "frontPage": true
+    },
+    {
+      "id": "new-integrations-marketplace-route",
+      "title": "New integrations take the Marketplace route",
+      "dek": "Core additions become invitation-only; existing integrations keep accepting fixes and features.",
+      "body": [
+        "Building support for a new device or service now means publishing it through the Marketplace. The December 1 contributor announcement ends unsolicited new integrations in Home Assistant Core, while keeping fixes, improvements and new features welcome for integrations already there.",
+        "Franck Nijhof explains that the review backlog has outgrown the available maintainer time, leaving contributors waiting weeks or months. Marketplace authors control their own releases, and users already have access through the browser introduced in Home Assistant 2026.11.",
+        "The project will invite selected integrations into Core; there is no application process. Existing new-integration submissions are being reviewed, with a small number potentially invited and the remainder directed to the Marketplace.",
+        "The two routes do not yet offer identical capabilities. Automatic discovery remains a gap, while better testing and submission tools are planned. Moving existing Core integrations is only being explored, with no decision made."
+      ],
+      "kind": "daily",
+      "placement": "feature",
+      "score": 94,
+      "contributors": [
+        "frenck"
+      ],
+      "contributorProfiles": [
+        {
+          "login": "frenck",
+          "name": "Franck Nijhof",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/195327?v=4",
+          "profileUrl": "https://github.com/frenck"
+        }
+      ],
+      "reviewers": [],
+      "approvers": [],
+      "reviewerProfiles": [],
+      "topics": [
+        "Home Assistant"
+      ],
+      "pullRequests": [],
+      "externalSources": [
+        {
+          "id": "home-assistant-contributors-blog:2f27d1596269b4449cd99ca6",
+          "title": "New integrations now go to the Home Assistant Marketplace",
+          "url": "https://contributors.home-assistant.io/blog/2026/12/01/new-integrations-go-to-the-marketplace/",
+          "publisher": "Home Assistant Contributors Blog",
+          "publishedAt": "2026-12-01T00:00:00.000Z",
+          "kind": "official_post"
+        }
+      ],
+      "media": []
+    },
+    {
+      "id": "guided-playback-troubleshooting",
+      "title": "Describe the playback problem and get a suggested fix",
+      "dek": "A new player-settings guide can change the relevant options and prepare a report when they do not help.",
+      "body": [
+        "Music that stutters or stops after a few seconds can leave you guessing which setting to change. A “Troubleshoot playback” option in a player’s settings asks about the symptom and offers a suitable adjustment, including compressed audio or continuous playback between tracks.",
+        "The guide applies the chosen change. For a speaker group, it also adjusts the leader that actually fetches the audio, so changing a member’s settings alone does not leave the cause untouched.",
+        "If the suggestions run out, it prepares a problem report with the speaker’s make and model, relevant settings and server version, plus a diagnostics download. The speaker’s personal name stays out, and the listener still supplies what happened and how to reproduce it."
+      ],
+      "kind": "daily",
+      "placement": "feature",
+      "score": 89,
+      "contributors": [
+        "marcelveldt"
+      ],
+      "contributorProfiles": [
+        {
+          "login": "marcelveldt",
+          "name": "Marcel van der Veldt",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/6389780?v=4",
+          "profileUrl": "https://github.com/marcelveldt"
+        }
+      ],
+      "reviewers": [],
+      "approvers": [],
+      "reviewerProfiles": [],
+      "topics": [
+        "Music Assistant"
+      ],
+      "pullRequests": [
+        {
+          "id": "5595947196",
+          "title": "Add a troubleshooter for playback problems to a player's settings",
+          "url": "https://github.com/music-assistant/server/pull/8410",
+          "repository": "music-assistant/server"
+        },
+        {
+          "id": "5596402329",
+          "title": "Add a troubleshooter for playback problems to a player's settings",
+          "url": "https://github.com/music-assistant/frontend/pull/3389",
+          "repository": "music-assistant/frontend"
+        }
+      ],
+      "externalSources": [],
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/2026-12-02/guided-playback-troubleshooting-e130070fd62e-1280w.webp",
+          "alt": "Playback troubleshooting dialog with symptom choices and an option to report the problem.",
+          "width": 1280,
+          "height": 820,
+          "variants": [
+            {
+              "url": "/media/2026-12-02/guided-playback-troubleshooting-e130070fd62e-480w.webp",
+              "width": 480,
+              "height": 308,
+              "bytes": 5472,
+              "type": "image/webp"
+            },
+            {
+              "url": "/media/2026-12-02/guided-playback-troubleshooting-e130070fd62e-960w.webp",
+              "width": 960,
+              "height": 615,
+              "bytes": 14958,
+              "type": "image/webp"
+            },
+            {
+              "url": "/media/2026-12-02/guided-playback-troubleshooting-e130070fd62e-1280w.webp",
+              "width": 1280,
+              "height": 820,
+              "bytes": 21914,
+              "type": "image/webp"
+            }
+          ],
+          "bytes": 42344
+        }
+      ]
+    },
+    {
+      "id": "energy-meter-offline-gaps",
+      "title": "Missing meter readings no longer inflate energy totals",
+      "dek": "An unavailable reading interrupts the calculation, leaving the unmeasured interval uncounted.",
+      "body": [
+        "A power meter returning after an outage can show a much higher reading than it did before. ESPHome’s energy calculations stop connecting those two values when the sensor explicitly reports that it is unavailable.",
+        "The previous calculation could connect a zero-watt reading before an eight-hour outage to a 1,000-watt reading afterwards and add four kilowatt-hours. The correction avoids that assumption; it does not recover the energy actually used while the meter was unavailable.",
+        "The same rule applies to a single failed reading. It leaves energy around missing samples uncounted rather than guessing across them."
+      ],
+      "kind": "daily",
+      "placement": "feature",
+      "score": 88,
+      "contributors": [
+        "felipecrs"
+      ],
+      "contributorProfiles": [
+        {
+          "login": "felipecrs",
+          "name": "Felipe Santos",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/29582865?v=4",
+          "profileUrl": "https://github.com/felipecrs"
+        }
+      ],
+      "reviewers": [
+        "bdraco"
+      ],
+      "approvers": [
+        "bdraco"
+      ],
+      "reviewerProfiles": [
+        {
+          "login": "bdraco",
+          "name": "J. Nick Koston",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/663432?v=4",
+          "profileUrl": "https://github.com/bdraco"
+        }
+      ],
+      "topics": [
+        "ESPHome"
+      ],
+      "pullRequests": [
+        {
+          "id": "5576692786",
+          "title": "[integration][total_daily_energy] Don't integrate across NaN gaps",
+          "url": "https://github.com/esphome/esphome/pull/23599",
+          "repository": "esphome/esphome"
+        }
+      ],
+      "externalSources": [],
+      "media": []
+    },
+    {
+      "id": "matter-firmware-download-boundary",
+      "title": "Firmware downloads cannot rewrite other devices’ update files",
+      "dek": "The correction is in the Matter.js library used by applications that serve device updates.",
+      "body": [
+        "A device offered a firmware update could previously use the same permission to upload into the shared image store, including replacing a file intended for other devices. It could also download stored images it had not been offered.",
+        "Ingo Fischer restricts the Matter.js update provider to downloads of the selected image. Ending the offer also ends its permission and any unfinished transfer, while updates to different devices can still run in parallel."
+      ],
+      "kind": "daily",
+      "placement": "feature",
+      "score": 87,
+      "contributors": [
+        "Apollon77"
+      ],
+      "contributorProfiles": [
+        {
+          "login": "Apollon77",
+          "name": "Ingo Fischer",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/11976694?v=4",
+          "profileUrl": "https://github.com/Apollon77"
+        }
+      ],
+      "reviewers": [],
+      "approvers": [],
+      "reviewerProfiles": [],
+      "topics": [
+        "Matter.js"
+      ],
+      "pullRequests": [
+        {
+          "id": "5543209494",
+          "title": "fix(node): limit an OTA requestor to downloading the image it was offered",
+          "url": "https://github.com/matter-js/matter.js/pull/5075",
+          "repository": "matter-js/matter.js"
+        }
+      ],
+      "externalSources": [],
+      "media": []
+    },
+    {
+      "id": "duplicate-integration-entry-cleanup",
+      "title": "Duplicate connections are removed after startup",
+      "dek": "Check the repair notice: devices and entities belonging only to a discarded setup are removed too.",
+      "body": [
+        "Two saved integration connections can claim the same unique identity. A warning has asked owners to remove these collisions since 2024.11; automatic cleanup keeps one connection and removes the others.",
+        "The choice favours a connection that is not ignored, then an enabled one, then the most recently modified. Removing the duplicates also removes devices and entities that belong only to them, so the resulting repair notice asks you to check that the retained connection works.",
+        "The discarded setup data is backed up before deletion, but that file does not include devices or entities. If a removed connection is needed, set up the integration again using the saved information. Cleanup does not proceed if that backup cannot be written."
+      ],
+      "kind": "daily",
+      "placement": "feature",
+      "score": 86,
+      "contributors": [
+        "emontnemery"
+      ],
+      "contributorProfiles": [
+        {
+          "login": "emontnemery",
+          "name": "Erik Montnemery",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/14281572?v=4",
+          "profileUrl": "https://github.com/emontnemery"
+        }
+      ],
+      "reviewers": [
+        "arturpragacz"
+      ],
+      "approvers": [
+        "arturpragacz"
+      ],
+      "reviewerProfiles": [
+        {
+          "login": "arturpragacz",
+          "name": "Artur Pragacz",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/49985303?v=4",
+          "profileUrl": "https://github.com/arturpragacz"
+        }
+      ],
+      "topics": [
+        "Home Assistant"
+      ],
+      "pullRequests": [
+        {
+          "id": "5222505106",
+          "title": "Clean up config entries with duplicate unique IDs on startup",
+          "url": "https://github.com/home-assistant/core/pull/191552",
+          "repository": "home-assistant/core"
+        }
+      ],
+      "externalSources": [],
+      "media": []
+    },
+    {
+      "id": "green-voice-check-deadline",
+      "title": "Wake-word checks fit Green’s two-second deadline",
+      "dek": "The optional Voice Support preview was tested with two Voice Preview Edition devices and unprocessed audio.",
+      "body": [
+        "A red ring or no reply could follow a perfectly audible wake word when verification on Home Assistant Green missed the Voice Preview Edition device’s two-second deadline. The Voice Support preview speeds up that check and prioritises the clearer request when two devices hear it.",
+        "Michael Hansen reports that, in a replay of 81 recorded wake-word windows on a Green, the slowest complete check fell from 3.16 seconds to 1.03 seconds. None exceeded 1.8 seconds, compared with 18 before.",
+        "A small live test used a Green, two Voice Preview Edition devices and Home Assistant 2026.12.0b3 with cloud speech recognition’s unprocessed audio channel. All seven wake-ups were accepted; in the five heard by both devices, the clearer one answered and the other received its verdict within the deadline. The reported result does not extend to enhanced audio."
+      ],
+      "kind": "daily",
+      "placement": "feature",
+      "score": 86,
+      "contributors": [
+        "synesthesiam"
+      ],
+      "contributorProfiles": [
+        {
+          "login": "synesthesiam",
+          "name": "Michael Hansen",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/2743976?v=4",
+          "profileUrl": "https://github.com/synesthesiam"
+        }
+      ],
+      "reviewers": [],
+      "approvers": [],
+      "reviewerProfiles": [],
+      "topics": [
+        "Voice"
+      ],
+      "pullRequests": [
+        {
+          "id": "5577649206",
+          "title": "Verify in time on a Green, with one satellite or two",
+          "url": "https://github.com/OHF-Voice/app-voice-support/pull/17",
+          "repository": "OHF-Voice/app-voice-support"
+        }
+      ],
+      "externalSources": [],
+      "media": []
+    },
+    {
+      "id": "pandora-on-demand-search",
+      "title": "Choose a Pandora track instead of waiting for its station",
+      "dek": "Accounts with on-demand access gain catalogue search and album listings; station-only accounts keep their existing service.",
+      "body": [
+        "A song or album in Pandora’s catalogue becomes directly searchable and playable through Music Assistant when the account includes on-demand access. The implementation was tested with a Premium account, covering searches, full tracks, albums, stations and skipping.",
+        "Accounts without that entitlement retain their stations. The settings also stop offering high audio quality when Pandora says the account does not include it.",
+        "Pandora’s one-stream-per-account limit remains. Background station lists, searches and ratings no longer interrupt another device, but looking up a particular station can still take over—even when fetching its details rather than starting playback."
+      ],
+      "kind": "daily",
+      "placement": "feature",
+      "score": 85,
+      "contributors": [
+        "chrisuthe"
+      ],
+      "contributorProfiles": [
+        {
+          "login": "chrisuthe",
+          "name": "Chris",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/26907395?v=4",
+          "profileUrl": "https://github.com/chrisuthe"
+        }
+      ],
+      "reviewers": [
+        "marcelveldt"
+      ],
+      "approvers": [
+        "marcelveldt"
+      ],
+      "reviewerProfiles": [
+        {
+          "login": "marcelveldt",
+          "name": "Marcel van der Veldt",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/6389780?v=4",
+          "profileUrl": "https://github.com/marcelveldt"
+        }
+      ],
+      "topics": [
+        "Music Assistant"
+      ],
+      "pullRequests": [
+        {
+          "id": "5593293926",
+          "title": "Add on-demand playback and catalogue search to Pandora",
+          "url": "https://github.com/music-assistant/server/pull/8406",
+          "repository": "music-assistant/server"
+        },
+        {
+          "id": "5594120600",
+          "title": "Disable Pandora's high quality option for accounts without it",
+          "url": "https://github.com/music-assistant/server/pull/8407",
+          "repository": "music-assistant/server"
+        },
+        {
+          "id": "5595123454",
+          "title": "Take the Pandora stream over when a station is looked up by id",
+          "url": "https://github.com/music-assistant/server/pull/8409",
+          "repository": "music-assistant/server"
+        }
+      ],
+      "externalSources": [],
+      "media": []
+    },
+    {
+      "id": "marketplace-connectivity-filter",
+      "title": "Find integrations for the connections you use",
+      "dek": "Marketplace listings identify options such as Zigbee, Bluetooth and cloud connections.",
+      "body": [
+        "A catalogue full of similar products is easier to search when you can narrow it to the way your home connects. The Marketplace adds a connectivity filter beside its category filter, using the connection types supplied by each integration’s listing.",
+        "The same information appears on an integration’s own page. This brings the catalogue metadata into the browsing interface; it does not establish that a particular device model is compatible."
+      ],
+      "kind": "daily",
+      "placement": "brief",
+      "score": 90,
+      "contributors": [],
+      "contributorProfiles": [],
+      "reviewers": [
+        "MindFreeze",
+        "balloob",
+        "frenck"
+      ],
+      "approvers": [
+        "MindFreeze",
+        "frenck"
+      ],
+      "reviewerProfiles": [
+        {
+          "login": "MindFreeze",
+          "name": "Petar Petrov",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/5219205?v=4",
+          "profileUrl": "https://github.com/MindFreeze"
+        },
+        {
+          "login": "balloob",
+          "name": "Paulus Schoutsen",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/1444314?v=4",
+          "profileUrl": "https://github.com/balloob"
+        },
+        {
+          "login": "frenck",
+          "name": "Franck Nijhof",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/195327?v=4",
+          "profileUrl": "https://github.com/frenck"
+        }
+      ],
+      "topics": [
+        "Home Assistant"
+      ],
+      "pullRequests": [
+        {
+          "id": "5569601368",
+          "title": "Filter the Marketplace on integration connectivity",
+          "url": "https://github.com/home-assistant/frontend/pull/56294",
+          "repository": "home-assistant/frontend"
+        },
+        {
+          "id": "5569599293",
+          "title": "Read integration connectivity from the Marketplace data",
+          "url": "https://github.com/home-assistant/core/pull/195619",
+          "repository": "home-assistant/core"
+        }
+      ],
+      "externalSources": [],
+      "media": []
+    },
+    {
+      "id": "local-app-build-cache-cleanup",
+      "title": "Unused app-build files are cleared automatically",
+      "dek": "Supervisor prevents new leftovers accumulating; existing disk use still needs a repair.",
+      "body": [
+        "Updating an app built on your own system could remove the old app image but leave the files used to construct it on disk. Marcel van der Veldt reports roughly 3 GB accumulating per daily update on his test system.",
+        "Supervisor removes unused files released by updates, removals and builds, while preserving files still needed elsewhere. This prevents new leftovers; older ones still need the existing Supervisor repair operation."
+      ],
+      "kind": "daily",
+      "placement": "brief",
+      "score": 88,
+      "contributors": [
+        "marcelveldt"
+      ],
+      "contributorProfiles": [
+        {
+          "login": "marcelveldt",
+          "name": "Marcel van der Veldt",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/6389780?v=4",
+          "profileUrl": "https://github.com/marcelveldt"
+        }
+      ],
+      "reviewers": [
+        "agners",
+        "mdegat01"
+      ],
+      "approvers": [
+        "agners"
+      ],
+      "reviewerProfiles": [
+        {
+          "login": "agners",
+          "name": "Stefan Agner",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/34061?v=4",
+          "profileUrl": "https://github.com/agners"
+        },
+        {
+          "login": "mdegat01",
+          "name": "Mike Degatano",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/2037026?v=4",
+          "profileUrl": "https://github.com/mdegat01"
+        }
+      ],
+      "topics": [
+        "Home Assistant"
+      ],
+      "pullRequests": [
+        {
+          "id": "5212552399",
+          "title": "Free up disk space left behind by locally built apps",
+          "url": "https://github.com/home-assistant/supervisor/pull/7484",
+          "repository": "home-assistant/supervisor"
+        }
+      ],
+      "externalSources": [],
+      "media": []
+    },
+    {
+      "id": "external-components-secret-marking",
+      "title": "Custom components must mark the secrets they hide",
+      "dek": "Before sharing printed configuration, check that external components explicitly conceal their credentials.",
+      "body": [
+        "A setting called password or key no longer hides itself merely because of its name in ESPHome’s configuration output. External component authors must mark sensitive fields explicitly before users share that output.",
+        "Built-in components already use explicit marking. External component authors must wrap sensitive validators with cv.sensitive; otherwise their credentials can appear in the printed configuration. Substitutions keep their separate name-based masking because they have no component schema."
+      ],
+      "kind": "daily",
+      "placement": "brief",
+      "score": 84,
+      "contributors": [
+        "bdraco"
+      ],
+      "contributorProfiles": [
+        {
+          "login": "bdraco",
+          "name": "J. Nick Koston",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/663432?v=4",
+          "profileUrl": "https://github.com/bdraco"
+        }
+      ],
+      "reviewers": [
+        "swoboda1337"
+      ],
+      "approvers": [
+        "swoboda1337"
+      ],
+      "reviewerProfiles": [
+        {
+          "login": "swoboda1337",
+          "name": "Jonathan Swoboda",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/154711427?v=4",
+          "profileUrl": "https://github.com/swoboda1337"
+        }
+      ],
+      "topics": [
+        "ESPHome"
+      ],
+      "pullRequests": [
+        {
+          "id": "5442829817",
+          "title": "[core] Remove the name-based redaction of config values",
+          "url": "https://github.com/esphome/esphome/pull/23127",
+          "repository": "esphome/esphome"
+        }
+      ],
+      "externalSources": [],
+      "media": []
+    },
+    {
+      "id": "dvla-vehicle-records",
+      "title": "Keep vehicle tax and MOT dates on your dashboard",
+      "dek": "A new DVLA connection checks UK registration records weekly, without a personal API key.",
+      "body": [
+        "A UK vehicle’s registration number is enough to retrieve its official tax status, tax due date and roadworthiness-test status in Home Assistant. The new DVLA integration also exposes the MOT expiry date when the agency supplies it, alongside fuel type and year of manufacture.",
+        "The connection uses an approved shared API key, so setup does not require obtaining a separate one. Checks run once a week, and missing fields remain unknown rather than becoming a guessed date or status."
+      ],
+      "kind": "daily",
+      "placement": "brief",
+      "score": 83,
+      "contributors": [
+        "jampez77"
+      ],
+      "contributorProfiles": [
+        {
+          "login": "jampez77",
+          "name": "Jamie Nandhra-Pezone",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/1823647?v=4",
+          "profileUrl": "https://github.com/jampez77"
+        }
+      ],
+      "reviewers": [
+        "emontnemery",
+        "joostlek"
+      ],
+      "approvers": [
+        "emontnemery"
+      ],
+      "reviewerProfiles": [
+        {
+          "login": "emontnemery",
+          "name": "Erik Montnemery",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/14281572?v=4",
+          "profileUrl": "https://github.com/emontnemery"
+        },
+        {
+          "login": "joostlek",
+          "name": "Joost Lekkerkerker",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/7083755?v=4",
+          "profileUrl": "https://github.com/joostlek"
+        }
+      ],
+      "topics": [
+        "Home Assistant"
+      ],
+      "pullRequests": [
+        {
+          "id": "4024361614",
+          "title": "Add DVLA Vehicle Enquiry Service integration",
+          "url": "https://github.com/home-assistant/core/pull/176149",
+          "repository": "home-assistant/core"
+        }
+      ],
+      "externalSources": [],
+      "media": []
+    },
+    {
+      "id": "zigbee-waking-remote-single-press",
+      "title": "One waking button press should run an automation once",
+      "dek": "A returning remote can avoid triggering the same routine twice while its controls are refreshed.",
+      "body": [
+        "A sleepy remote could wake with a button press while its existing controls were being rediscovered. During that short overlap, a single press emitted two events and an automation could run twice; a toggle could even undo itself.",
+        "The ZHA library stops activating duplicate copies of controls that are already registered. The correction covers returning devices and startup refreshes, while the separate duplicate-event window during initial pairing remains outside its scope."
+      ],
+      "kind": "daily",
+      "placement": "brief",
+      "score": 81,
+      "contributors": [],
+      "contributorProfiles": [],
+      "reviewers": [
+        "TheJulianJES"
+      ],
+      "approvers": [
+        "TheJulianJES"
+      ],
+      "reviewerProfiles": [
+        {
+          "login": "TheJulianJES",
+          "name": "TheJulianJES",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/6409465?v=4",
+          "profileUrl": "https://github.com/TheJulianJES"
+        }
+      ],
+      "topics": [
+        "Zigpy"
+      ],
+      "pullRequests": [
+        {
+          "id": "4906358880",
+          "title": "Do not activate copies of live entities when re-initializing a device",
+          "url": "https://github.com/zigpy/zha/pull/952",
+          "repository": "zigpy/zha"
+        }
+      ],
+      "externalSources": [],
+      "media": []
+    },
+    {
+      "id": "mqtt-tracker-location-migration",
+      "title": "Custom location trackers need a new message format",
+      "dek": "The old MQTT state-topic method is scheduled to disappear in July 2027.",
+      "body": [
+        "A tracker that reports “home” or “away” through an MQTT state topic needs to move its location data to the JSON attributes topic. It can send latitude and longitude, or the new in_zones list containing zone identifiers such as zone.home.",
+        "The state_topic setting and its related home, away, reset and template options are deprecated, with removal planned for Home Assistant 2027.7.0. Manually configured trackers receive a repair notice; discovered trackers log a warning identifying the entity and discovery topic.",
+        "Coordinates take precedence when both forms are supplied. An empty zone list means the tracked item is away."
+      ],
+      "kind": "daily",
+      "placement": "brief",
+      "score": 80,
+      "contributors": [
+        "jbouwh"
+      ],
+      "contributorProfiles": [
+        {
+          "login": "jbouwh",
+          "name": "Jan Bouwhuis",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/7188918?v=4",
+          "profileUrl": "https://github.com/jbouwh"
+        }
+      ],
+      "reviewers": [
+        "emontnemery"
+      ],
+      "approvers": [
+        "emontnemery"
+      ],
+      "reviewerProfiles": [
+        {
+          "login": "emontnemery",
+          "name": "Erik Montnemery",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/14281572?v=4",
+          "profileUrl": "https://github.com/emontnemery"
+        }
+      ],
+      "topics": [
+        "Home Assistant"
+      ],
+      "pullRequests": [
+        {
+          "id": "3776421793",
+          "title": "Deprecate MQTT device tracker state topic and add in_zones support",
+          "url": "https://github.com/home-assistant/core/pull/172660",
+          "repository": "home-assistant/core"
+        }
+      ],
+      "externalSources": [],
+      "media": []
+    },
+    {
+      "id": "fully-kiosk-tablet-motion",
+      "title": "A wall tablet’s camera can trigger motion automations",
+      "dek": "The new sensor requires MQTT to be enabled in Fully Kiosk Browser.",
+      "body": [
+        "Motion detected by a tablet running Fully Kiosk Browser becomes a Home Assistant sensor. Each incoming motion event turns it on, and ten seconds without another event turns it off.",
+        "The sensor is added only when the browser’s MQTT messaging is enabled; its normal device-information request does not provide these events. Jake Frietsch makes a first contribution to Home Assistant Core with the change."
+      ],
+      "kind": "daily",
+      "placement": "brief",
+      "score": 79,
+      "contributors": [
+        "PXLJAKE"
+      ],
+      "contributorProfiles": [
+        {
+          "login": "PXLJAKE",
+          "name": "Jake Frietsch",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/97175599?v=4",
+          "profileUrl": "https://github.com/PXLJAKE"
+        }
+      ],
+      "reviewers": [
+        "frenck"
+      ],
+      "approvers": [
+        "frenck"
+      ],
+      "reviewerProfiles": [
+        {
+          "login": "frenck",
+          "name": "Franck Nijhof",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/195327?v=4",
+          "profileUrl": "https://github.com/frenck"
+        }
+      ],
+      "topics": [
+        "Home Assistant"
+      ],
+      "pullRequests": [
+        {
+          "id": "5543367286",
+          "title": "Add motion binary sensor to Fully Kiosk Browser",
+          "url": "https://github.com/home-assistant/core/pull/195203",
+          "repository": "home-assistant/core"
+        }
+      ],
+      "externalSources": [],
+      "media": []
+    },
+    {
+      "id": "zigbee-slow-firmware-start",
+      "title": "Slow-starting firmware updates get time to begin",
+      "dek": "The initial wait rises from 30 seconds to three minutes for affected Bosch and Schneider devices.",
+      "body": [
+        "Some devices accept an update, then need more than half a minute before requesting its first block. The old 30-second limit aborted the update before that request arrived.",
+        "The Zigpy library allows three minutes for this initial pause. Reported examples include Bosch Thermostat II and Schneider Electric EKO07259 and WDE002497; normal mid-transfer stalls still time out after 30 seconds. A device that accepts an image but never starts consequently takes longer to be declared stuck.",
+        "This is @purfier’s first contribution to Zigpy, the library whose updated behavior can be adopted by Zigbee applications."
+      ],
+      "kind": "daily",
+      "placement": "brief",
+      "score": 79,
+      "contributors": [
+        "purfier"
+      ],
+      "contributorProfiles": [
+        {
+          "login": "purfier",
+          "name": null,
+          "avatarUrl": "https://avatars.githubusercontent.com/u/57285053?v=4",
+          "profileUrl": "https://github.com/purfier"
+        }
+      ],
+      "reviewers": [],
+      "approvers": [],
+      "reviewerProfiles": [],
+      "topics": [
+        "Zigpy"
+      ],
+      "pullRequests": [
+        {
+          "id": "5512811329",
+          "title": "Use a longer timeout while waiting for the first OTA image block",
+          "url": "https://github.com/zigpy/zigpy/pull/2002",
+          "repository": "zigpy/zigpy"
+        }
+      ],
+      "externalSources": [],
+      "media": []
+    },
+    {
+      "id": "android-assist-no-command-replay",
+      "title": "Reconnecting should not repeat a spoken command",
+      "dek": "An interrupted Android conversation ends with an error so you can decide whether to ask again.",
+      "body": [
+        "Losing the connection during an Assist request could make the Android app start the same request again when it reconnected. A command that had already run could therefore execute twice.",
+        "Both spoken and typed requests now end when that connection is lost, instead of being replayed automatically. The app shows an error, leaving another attempt to the person using it."
+      ],
+      "kind": "daily",
+      "placement": "brief",
+      "score": 78,
+      "contributors": [
+        "TimoPtr"
+      ],
+      "contributorProfiles": [
+        {
+          "login": "TimoPtr",
+          "name": "Timothy",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/6560631?v=4",
+          "profileUrl": "https://github.com/TimoPtr"
+        }
+      ],
+      "reviewers": [
+        "ibrahim-iqbal",
+        "jpelgrom"
+      ],
+      "approvers": [
+        "ibrahim-iqbal",
+        "jpelgrom"
+      ],
+      "reviewerProfiles": [
+        {
+          "login": "ibrahim-iqbal",
+          "name": "Mohd. Ibrahim Iqbal",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/41406463?v=4",
+          "profileUrl": "https://github.com/ibrahim-iqbal"
+        },
+        {
+          "login": "jpelgrom",
+          "name": "Joris Pelgröm",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/8148535?v=4",
+          "profileUrl": "https://github.com/jpelgrom"
+        }
+      ],
+      "topics": [
+        "Home Assistant"
+      ],
+      "pullRequests": [
+        {
+          "id": "5492091573",
+          "title": "Complete Assist pipeline on connection lost",
+          "url": "https://github.com/home-assistant/android/pull/7973",
+          "repository": "home-assistant/android"
+        }
+      ],
+      "externalSources": [],
+      "media": []
+    },
+    {
+      "id": "database-startup-retry",
+      "title": "History gets another chance after a database restart",
+      "dek": "A simultaneous MariaDB restart need not leave history and the logbook stopped until another reboot.",
+      "body": [
+        "Restarting MariaDB at the same time as Home Assistant could leave history and the logbook stopped until another Home Assistant restart. A connection succeeded, but a later error while preparing or checking the database ended the recorder’s startup.",
+        "Home Assistant retries connecting, preparing and checking the database together, using a fresh connection. The final activation step remains outside these retries."
+      ],
+      "kind": "daily",
+      "placement": "brief",
+      "score": 77,
+      "contributors": [
+        "raman325"
+      ],
+      "contributorProfiles": [
+        {
+          "login": "raman325",
+          "name": "Raman Gupta",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/7243222?v=4",
+          "profileUrl": "https://github.com/raman325"
+        }
+      ],
+      "reviewers": [
+        "frenck"
+      ],
+      "approvers": [
+        "frenck"
+      ],
+      "reviewerProfiles": [
+        {
+          "login": "frenck",
+          "name": "Franck Nijhof",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/195327?v=4",
+          "profileUrl": "https://github.com/frenck"
+        }
+      ],
+      "topics": [
+        "Home Assistant"
+      ],
+      "pullRequests": [
+        {
+          "id": "5303722798",
+          "title": "Retry recorder startup when schema validation hits a database error",
+          "url": "https://github.com/home-assistant/core/pull/192615",
+          "repository": "home-assistant/core"
+        }
+      ],
+      "externalSources": [],
+      "media": []
+    },
+    {
+      "id": "usb-speaker-volume-recovery",
+      "title": "Changing volume no longer leaves a USB speaker silent",
+      "dek": "The affected playback failure previously required restarting the device.",
+      "body": [
+        "A volume change during playback could leave a USB speaker silent until reboot. The audio buffer counted data before it had actually been stored, and a pause to send the volume command could break that accounting.",
+        "The ESPHome USB speaker component corrects that accounting and also prevents a connected audio mixer from waiting forever after playback stops."
+      ],
+      "kind": "daily",
+      "placement": "brief",
+      "score": 77,
+      "contributors": [
+        "bdraco"
+      ],
+      "contributorProfiles": [
+        {
+          "login": "bdraco",
+          "name": "J. Nick Koston",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/663432?v=4",
+          "profileUrl": "https://github.com/bdraco"
+        }
+      ],
+      "reviewers": [
+        "jesserockz"
+      ],
+      "approvers": [
+        "jesserockz"
+      ],
+      "reviewerProfiles": [
+        {
+          "login": "jesserockz",
+          "name": "Jesse Hills",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/3060199?v=4",
+          "profileUrl": "https://github.com/jesserockz"
+        }
+      ],
+      "topics": [
+        "ESPHome"
+      ],
+      "pullRequests": [
+        {
+          "id": "5518279906",
+          "title": "[usb_audio] Keep the speaker's ring count from wrapping after a volume change",
+          "url": "https://github.com/esphome/esphome/pull/23358",
+          "repository": "esphome/esphome"
+        }
+      ],
+      "externalSources": [],
+      "media": []
+    },
+    {
+      "id": "wear-thermostat-power-button",
+      "title": "Switch the heating off from your watch tile",
+      "dek": "Existing Wear OS tiles need “Show power button” enabled in their settings.",
+      "body": [
+        "The temperature controls on a Wear OS thermostat tile gain an optional power button between minus and plus. It remains available when heating is off, so the tile can turn a compatible thermostat back on as well.",
+        "New tiles show the button by default. Existing tiles keep their current appearance until the setting is enabled, and an always-on thermostat can leave it hidden."
+      ],
+      "kind": "daily",
+      "placement": "brief",
+      "score": 76,
+      "contributors": [
+        "siemon-geeroms"
+      ],
+      "contributorProfiles": [
+        {
+          "login": "siemon-geeroms",
+          "name": "Siemon Geeroms",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/18004207?v=4",
+          "profileUrl": "https://github.com/siemon-geeroms"
+        }
+      ],
+      "reviewers": [
+        "jpelgrom"
+      ],
+      "approvers": [
+        "jpelgrom"
+      ],
+      "reviewerProfiles": [
+        {
+          "login": "jpelgrom",
+          "name": "Joris Pelgröm",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/8148535?v=4",
+          "profileUrl": "https://github.com/jpelgrom"
+        }
+      ],
+      "topics": [
+        "Home Assistant"
+      ],
+      "pullRequests": [
+        {
+          "id": "5292539535",
+          "title": "Add a power button to the Wear OS thermostat tile",
+          "url": "https://github.com/home-assistant/android/pull/7877",
+          "repository": "home-assistant/android"
+        }
+      ],
+      "externalSources": [],
+      "media": []
+    },
+    {
+      "id": "pylontech-pack-readings-return",
+      "title": "Pylontech battery readings return after a November regression",
+      "dek": "The correction covers pack voltage, current, charge and status; individual cell values were unaffected.",
+      "body": [
+        "Owners of affected Pylontech batteries could lose voltage, current, charge level and status readings after ESPHome 2026.11.0. Some batteries pad their replies enough to exceed the shortened receive buffer.",
+        "The Pylontech component restores the previous buffer size and accepts a complete useful prefix of longer replies. It rejects a reply cut off before the required fields instead of publishing a partial set of readings."
+      ],
+      "kind": "daily",
+      "placement": "brief",
+      "score": 75,
+      "contributors": [
+        "bdraco"
+      ],
+      "contributorProfiles": [
+        {
+          "login": "bdraco",
+          "name": "J. Nick Koston",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/663432?v=4",
+          "profileUrl": "https://github.com/bdraco"
+        }
+      ],
+      "reviewers": [
+        "swoboda1337"
+      ],
+      "approvers": [
+        "swoboda1337"
+      ],
+      "reviewerProfiles": [
+        {
+          "login": "swoboda1337",
+          "name": "Jonathan Swoboda",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/154711427?v=4",
+          "profileUrl": "https://github.com/swoboda1337"
+        }
+      ],
+      "topics": [
+        "ESPHome"
+      ],
+      "pullRequests": [
+        {
+          "id": "5574894090",
+          "title": "[pylontech] Parse battery lines over 200 characters again",
+          "url": "https://github.com/esphome/esphome/pull/23592",
+          "repository": "esphome/esphome"
+        }
+      ],
+      "externalSources": [],
+      "media": []
+    },
+    {
+      "id": "directions-from-located-entities",
+      "title": "Get directions from a place’s details",
+      "dek": "Sensors with coordinates gain the shortcut too, including for non-administrator accounts.",
+      "body": [
+        "A pharmacy, bike station or other item with coordinates can offer Directions in its details menu. The action is reachable from any card, extending the map overview’s earlier shortcut beyond people, tracked devices and zones.",
+        "On iOS it opens Apple Maps; Android offers an app chooser, and other platforms use OpenStreetMap directions. A person located within a zone can use the same shortcut."
+      ],
+      "kind": "daily",
+      "placement": "brief",
+      "score": 74,
+      "contributors": [
+        "nachogarcia"
+      ],
+      "contributorProfiles": [
+        {
+          "login": "nachogarcia",
+          "name": "Nacho García",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/9975630?v=4",
+          "profileUrl": "https://github.com/nachogarcia"
+        }
+      ],
+      "reviewers": [
+        "maartenla"
+      ],
+      "approvers": [
+        "maartenla"
+      ],
+      "reviewerProfiles": [
+        {
+          "login": "maartenla",
+          "name": "Maarten Lakerveld",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/1911588?v=4",
+          "profileUrl": "https://github.com/maartenla"
+        }
+      ],
+      "topics": [
+        "Home Assistant"
+      ],
+      "pullRequests": [
+        {
+          "id": "5258776885",
+          "title": "Add directions to the more info menu for entities with a location",
+          "url": "https://github.com/home-assistant/frontend/pull/55858",
+          "repository": "home-assistant/frontend"
+        }
+      ],
+      "externalSources": [],
+      "media": []
+    },
+    {
+      "id": "android-six-final-compatible-version",
+      "title": "Older Android devices can keep their last compatible app",
+      "dek": "Version 2026.11.1 is the final release for Android 6; later updates require Android 7.",
+      "body": [
+        "An Android 6 phone or wall tablet can keep running its installed Companion app after support ends. The official announcement identifies 2026.11.1 as the last compatible version and says that 2026.11.2 raises the minimum to Android 7.",
+        "The final compatible app remains available through Google Play and as an APK installation file on GitHub. It continues to work but will no longer receive updates."
+      ],
+      "kind": "daily",
+      "placement": "brief",
+      "score": 72,
+      "contributors": [],
+      "contributorProfiles": [],
+      "reviewers": [],
+      "approvers": [],
+      "reviewerProfiles": [],
+      "topics": [
+        "Home Assistant"
+      ],
+      "pullRequests": [],
+      "externalSources": [
+        {
+          "id": "home-assistant-blog:c9fac1af386fd4527502aae1",
+          "title": "Companion app: Ending support for Android 6.0",
+          "url": "https://www.home-assistant.io/blog/2026/12/01/companion-app-ending-support-for-android-6/",
+          "publisher": "Home Assistant Blog",
+          "publishedAt": "2026-12-01T00:00:00.000Z",
+          "kind": "official_post"
+        }
+      ],
+      "media": []
+    },
+    {
+      "id": "korean-to-do-voice",
+      "title": "Tick off the to-do list in Korean",
+      "dek": "Spoken commands cover adding, completing and removing named tasks.",
+      "body": [
+        "Adding laundry to a named to-do list, marking it complete and removing it each gain Korean voice commands. The sentences also support completing a shopping-list item, such as milk.",
+        "Both common Korean words for “list” are accepted. These actions previously had no Korean sentences."
+      ],
+      "kind": "daily",
+      "placement": "brief",
+      "score": 72,
+      "contributors": [
+        "saya6k"
+      ],
+      "contributorProfiles": [
+        {
+          "login": "saya6k",
+          "name": null,
+          "avatarUrl": "https://avatars.githubusercontent.com/u/63517312?v=4",
+          "profileUrl": "https://github.com/saya6k"
+        }
+      ],
+      "reviewers": [],
+      "approvers": [],
+      "reviewerProfiles": [],
+      "topics": [
+        "Voice"
+      ],
+      "pullRequests": [
+        {
+          "id": "5374474495",
+          "title": "[ko] To-do lists: add, complete and remove items",
+          "url": "https://github.com/OHF-Voice/intents/pull/4325",
+          "repository": "OHF-Voice/intents"
+        }
+      ],
+      "externalSources": [],
+      "media": []
+    },
+    {
+      "id": "airplay-password-recovery",
+      "title": "A busy speaker should not get stuck asking for a password",
+      "dek": "Reconfiguring a password-free AirPlay receiver also clears credentials left behind by older setups.",
+      "body": [
+        "A temporary refusal during AirPlay pairing could leave an output permanently disabled as though its password were wrong. Music Assistant treats that response as a reason to try again later and clears the old rejection markers during the update.",
+        "Reconfiguring a receiver that advertises no password also removes a stored password that its hidden settings could no longer clear. This addresses affected receivers such as the Aether Cone without resetting every option. A device that really requires a password can still reject the next connection and ask for it again."
+      ],
+      "kind": "daily",
+      "placement": "brief",
+      "score": 71,
+      "contributors": [
+        "MarvinSchenkel"
+      ],
+      "contributorProfiles": [
+        {
+          "login": "MarvinSchenkel",
+          "name": "Marvin Schenkel",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/17671719?v=4",
+          "profileUrl": "https://github.com/MarvinSchenkel"
+        }
+      ],
+      "reviewers": [],
+      "approvers": [],
+      "reviewerProfiles": [],
+      "topics": [
+        "Music Assistant"
+      ],
+      "pullRequests": [
+        {
+          "id": "5569791839",
+          "title": "Fix AirPlay speakers stuck on \"password required\" after a busy pairing attempt",
+          "url": "https://github.com/music-assistant/server/pull/8371",
+          "repository": "music-assistant/server"
+        },
+        {
+          "id": "5585888194",
+          "title": "Clear a leftover AirPlay password when reconfiguring a player",
+          "url": "https://github.com/music-assistant/server/pull/8396",
+          "repository": "music-assistant/server"
+        }
+      ],
+      "externalSources": [],
+      "media": []
+    },
+    {
+      "id": "faster-audiobook-progress",
+      "title": "The progress display keeps pace with faster audiobooks",
+      "dek": "Sendspin receives the actual listening speed instead of assuming every book and podcast plays at normal speed.",
+      "body": [
+        "Listening at 1.5 times normal speed could leave a Sendspin progress display five minutes behind after ten minutes. Music Assistant sends the item’s real playback speed, and a paused item stops advancing.",
+        "The Python Sendspin player uses that speed when calculating the position shown in its terminal interface. This corrects the displayed place in an audiobook or podcast; it does not change the selected listening speed."
+      ],
+      "kind": "daily",
+      "placement": "brief",
+      "score": 68,
+      "contributors": [
+        "maximmaxim345"
+      ],
+      "contributorProfiles": [
+        {
+          "login": "maximmaxim345",
+          "name": "Maxim Raznatovski",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/30021287?v=4",
+          "profileUrl": "https://github.com/maximmaxim345"
+        }
+      ],
+      "reviewers": [],
+      "approvers": [],
+      "reviewerProfiles": [],
+      "topics": [
+        "Music Assistant"
+      ],
+      "pullRequests": [
+        {
+          "id": "5580626643",
+          "title": "Fix the Sendspin position of sped up audiobooks and podcasts",
+          "url": "https://github.com/music-assistant/server/pull/8390",
+          "repository": "music-assistant/server"
+        },
+        {
+          "id": "5588989344",
+          "title": "Show track progress for radio and follow playback speed in the TUI",
+          "url": "https://github.com/Sendspin/sendspin-python-cli/pull/336",
+          "repository": "Sendspin/sendspin-python-cli"
+        }
+      ],
+      "externalSources": [],
+      "media": []
+    },
+    {
+      "id": "nous-carbon-monoxide-status",
+      "title": "A carbon-monoxide detector shares its alarm and health readings",
+      "dek": "The NOUS E12 handler includes concentration, self-test results and end-of-life status.",
+      "body": [
+        "Alongside an alarm, the NOUS E12 can expose its carbon-monoxide concentration and whether the detector reports a fault or the end of its service life. A new ZHA device handler reads those values, plus battery level and self-test information.",
+        "@MixasikM makes a first contribution to the device-handler repository, with normal readings and self-test status checked on real hardware. The handler exposes the detector’s own reports."
+      ],
+      "kind": "daily",
+      "placement": "brief",
+      "score": 68,
+      "contributors": [
+        "MixasikM"
+      ],
+      "contributorProfiles": [
+        {
+          "login": "MixasikM",
+          "name": null,
+          "avatarUrl": "https://avatars.githubusercontent.com/u/16182640?v=4",
+          "profileUrl": "https://github.com/MixasikM"
+        }
+      ],
+      "reviewers": [
+        "TheJulianJES"
+      ],
+      "approvers": [
+        "TheJulianJES"
+      ],
+      "reviewerProfiles": [
+        {
+          "login": "TheJulianJES",
+          "name": "TheJulianJES",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/6409465?v=4",
+          "profileUrl": "https://github.com/TheJulianJES"
+        }
+      ],
+      "topics": [
+        "Zigpy"
+      ],
+      "pullRequests": [
+        {
+          "id": "5404550634",
+          "title": "Add NOUS E12 CO detector (_TZE284_sonkaxrd)",
+          "url": "https://github.com/zigpy/zha-device-handlers/pull/5758",
+          "repository": "zigpy/zha-device-handlers"
+        }
+      ],
+      "externalSources": [],
+      "media": []
+    },
+    {
+      "id": "endless-mix-keeps-queue",
+      "title": "Your chosen tracks stay in an Endless Mix",
+      "dek": "An album selected with Play next keeps its full running order ahead of later additions.",
+      "body": [
+        "Adding music to an Endless Mix no longer discards the tracks already chosen for its upcoming queue. New mix items fit around those selections, and the menu calls the action “Add to the mix.”",
+        "Using Play next for an album, playlist or artist keeps the whole selection together in its own order, ahead of tracks added afterwards."
+      ],
+      "kind": "daily",
+      "placement": "brief",
+      "score": 67,
+      "contributors": [
+        "marcelveldt"
+      ],
+      "contributorProfiles": [
+        {
+          "login": "marcelveldt",
+          "name": "Marcel van der Veldt",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/6389780?v=4",
+          "profileUrl": "https://github.com/marcelveldt"
+        }
+      ],
+      "reviewers": [],
+      "approvers": [],
+      "reviewerProfiles": [],
+      "topics": [
+        "Music Assistant"
+      ],
+      "pullRequests": [
+        {
+          "id": "5593004473",
+          "title": "Keep queued tracks on an Endless Mix, and play a \"Play next\" album as a whole",
+          "url": "https://github.com/music-assistant/server/pull/8404",
+          "repository": "music-assistant/server"
+        },
+        {
+          "id": "5593204146",
+          "title": "Show \"Add to the mix\" when the queue plays a mix",
+          "url": "https://github.com/music-assistant/frontend/pull/3388",
+          "repository": "music-assistant/frontend"
+        }
+      ],
+      "externalSources": [],
+      "media": []
+    },
+    {
+      "id": "sendspin-older-server-connection",
+      "title": "Newer players reconnect to an older server",
+      "dek": "A compatibility correction restores the link to Music Assistant 2.10.13.",
+      "body": [
+        "A newer Sendspin client could disconnect immediately from Music Assistant 2.10.13 because the server used an older format for its group identifier. The Python Sendspin library accepts that format again, restoring the connection without changing the server’s group.",
+        "The correction was tested against the same older library version used by that Music Assistant release. It is a compatibility bridge, with support for the old format marked for eventual removal."
+      ],
+      "kind": "daily",
+      "placement": "brief",
+      "score": 64,
+      "contributors": [
+        "maximmaxim345"
+      ],
+      "contributorProfiles": [
+        {
+          "login": "maximmaxim345",
+          "name": "Maxim Raznatovski",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/30021287?v=4",
+          "profileUrl": "https://github.com/maximmaxim345"
+        }
+      ],
+      "reviewers": [],
+      "approvers": [],
+      "reviewerProfiles": [],
+      "topics": [
+        "Sendspin"
+      ],
+      "pullRequests": [
+        {
+          "id": "5581077617",
+          "title": "Accept the UUID group id sent by aiosendspin 10.x servers",
+          "url": "https://github.com/Sendspin/aiosendspin/pull/654",
+          "repository": "Sendspin/aiosendspin"
+        }
+      ],
+      "externalSources": [],
+      "media": []
+    }
+  ],
+  "roadmapUpdates": [
+    {
+      "id": "radio-reception-complete",
+      "title": "Receiving radio signals marked complete",
+      "summary": "Matthias Kerstner closed the opportunity for Home Assistant to receive radio commands. Its scope covered reception through a reference integration and developer guidance, so compatible remotes and sensors could send information back.",
+      "sources": [
+        {
+          "id": "roadmap:PVTI_lADOCX3lqc4BTbD7zgyABaM",
+          "title": "Radio-frequency (RF) can receive commands",
+          "url": "https://github.com/OpenHomeFoundation/roadmap/issues/224",
+          "publisher": "Open Home Foundation Roadmap",
+          "publishedAt": "2026-07-07T11:47:57Z",
+          "kind": "roadmap",
+          "status": "Done",
+          "observedAt": "2026-12-02T04:57:03.947Z"
+        }
+      ]
+    },
+    {
+      "id": "entity-naming-complete",
+      "title": "Naming migration marked complete",
+      "summary": "The roadmap marks the naming migration Done. Franck Nijhof’s proposal separates device and sensor names so screens can avoid repeating them while retaining compatibility with existing names.",
+      "sources": [
+        {
+          "id": "roadmap:PVTI_lADOCX3lqc4BTbD7zgo6Nac",
+          "title": "Complete the entity naming migration",
+          "url": "https://github.com/OpenHomeFoundation/roadmap/issues/73",
+          "publisher": "Open Home Foundation Roadmap",
+          "publishedAt": "2026-03-16T10:46:05Z",
+          "kind": "roadmap",
+          "status": "Done",
+          "observedAt": "2026-12-02T04:57:03.947Z"
+        }
+      ]
+    },
+    {
+      "id": "local-ai-model-evaluation",
+      "title": "Considering clearer tests for local AI",
+      "summary": "Niels proposes regular tests showing which local models can handle Home Assistant tasks and on what hardware. The proposal would support Allen Porter’s existing evaluation project; funding, ownership and the testing hardware remain open.",
+      "sources": [
+        {
+          "id": "roadmap:PVTI_lADOCX3lqc4BTbD7zhNVnBc",
+          "title": "Test local AI models on Home Assistant tasks so people can choose which one to run",
+          "url": "https://github.com/OpenHomeFoundation/roadmap/issues/267",
+          "publisher": "Open Home Foundation Roadmap",
+          "publishedAt": "2026-12-01T08:09:55Z",
+          "kind": "roadmap",
+          "status": "Considering",
+          "observedAt": "2026-12-02T04:57:03.947Z"
+        }
+      ]
+    }
+  ]
+}
