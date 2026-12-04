@@ -1,0 +1,2758 @@
+{
+  "date": "2026-12-04",
+  "generatedAt": "2026-12-04T05:07:05.351Z",
+  "windowStart": "2026-12-03T05:02:12.523Z",
+  "windowEnd": "2026-12-04T05:02:12.523Z",
+  "timezone": "Europe/Amsterdam",
+  "stats": {
+    "mergedPullRequests": 615,
+    "repositories": 59,
+    "contributors": 122,
+    "dependencyUpdates": 42,
+    "hacsNewIntegrations": 0
+  },
+  "lead": {
+    "id": "5541881632",
+    "title": "[mqtt][mqtt_subscribe] Queue each received message in one allocation and pass it as StringRef",
+    "summary": "What does this implement/fix? Bench testing found that a large MQTT burst can run an ESP8266 out of heap.",
+    "url": "https://github.com/esphome/esphome/pull/23444",
+    "repository": "esphome/esphome",
+    "organization": "ESPHome",
+    "author": "bdraco",
+    "mergedAt": "2026-12-03T17:00:18Z",
+    "labels": [
+      "breaking-change",
+      "component: mqtt",
+      "component: mqtt_subscribe",
+      "has-tests",
+      "bugfix",
+      "developer-breaking-change",
+      "stacked-pr"
+    ],
+    "kind": "platform",
+    "score": 77.9,
+    "additions": 698,
+    "deletions": 248,
+    "changedFiles": 28
+  },
+  "highlights": [
+    {
+      "id": "5609744006",
+      "title": "Guest accounts can no longer control players and queues",
+      "summary": "[!IMPORTANT] Breaking change: an account with the Guest role can no longer control players or queues.",
+      "url": "https://github.com/music-assistant/server/pull/8437",
+      "repository": "music-assistant/server",
+      "organization": "Music Assistant",
+      "author": "MarvinSchenkel",
+      "mergedAt": "2026-12-03T20:00:52Z",
+      "labels": [
+        "breaking-change"
+      ],
+      "kind": "platform",
+      "score": 72.1,
+      "additions": 311,
+      "deletions": 59,
+      "changedFiles": 17
+    },
+    {
+      "id": "5635720759",
+      "title": "Announcements play over the music in Sendspin groups with AirPlay speakers",
+      "summary": "What does this implement/fix? An announcement on a Sendspin group with AirPlay speakers stopped the music, played the clip and started the music again.",
+      "url": "https://github.com/music-assistant/server/pull/8507",
+      "repository": "music-assistant/server",
+      "organization": "Music Assistant",
+      "author": "marcelveldt",
+      "mergedAt": "2026-12-04T01:19:54Z",
+      "labels": [
+        "enhancement"
+      ],
+      "kind": "platform",
+      "score": 68.5,
+      "additions": 2069,
+      "deletions": 147,
+      "changedFiles": 22
+    },
+    {
+      "id": "5221929993",
+      "title": "Add MQTT explorer structure and details websocket commands",
+      "summary": "Adds two admin only websocket commands for an MQTT visualization in the frontend, like the Zigbee network visualization.",
+      "unlocks": "Unlocks: Add MQTT explorer structure and details websocket commands.",
+      "url": "https://github.com/home-assistant/core/pull/191535",
+      "repository": "home-assistant/core",
+      "organization": "Home Assistant",
+      "author": "jbouwh",
+      "mergedAt": "2026-12-03T08:25:15Z",
+      "labels": [
+        "integration: mqtt",
+        "new-feature",
+        "has-tests",
+        "by-code-owner",
+        "noteworthy",
+        "quality scale: platinum",
+        "top 200",
+        "top 50",
+        "top 100",
+        "hackathon"
+      ],
+      "kind": "feature",
+      "score": 68.4,
+      "additions": 1998,
+      "deletions": 30,
+      "changedFiles": 9
+    },
+    {
+      "id": "5628566026",
+      "title": "Play track by track on every player that can",
+      "summary": "What does this implement/fix? The playback method \"Track by track, started by Music Assistant\" can now be picked on every player that can play that way, instead of only on a few.",
+      "url": "https://github.com/music-assistant/server/pull/8490",
+      "repository": "music-assistant/server",
+      "organization": "Music Assistant",
+      "author": "marcelveldt",
+      "mergedAt": "2026-12-03T19:54:23Z",
+      "labels": [
+        "enhancement"
+      ],
+      "kind": "platform",
+      "score": 67.9,
+      "additions": 827,
+      "deletions": 91,
+      "changedFiles": 34
+    }
+  ],
+  "briefs": [
+    {
+      "id": "5634638606",
+      "title": "Sonos: lossless FLAC that can pause, seek and play gapless",
+      "summary": "What does this implement/fix? FLAC sent to a Sonos speaker as one continuous stream has no length, so the speaker can not pause, resume or seek in it, and a group can not hand it over to another speaker.",
+      "url": "https://github.com/music-assistant/server/pull/8504",
+      "repository": "music-assistant/server",
+      "organization": "Music Assistant",
+      "author": "marcelveldt",
+      "mergedAt": "2026-12-03T23:10:37Z",
+      "labels": [
+        "enhancement"
+      ],
+      "kind": "platform",
+      "score": 66.1,
+      "additions": 4549,
+      "deletions": 398,
+      "changedFiles": 41
+    },
+    {
+      "id": "5631578017",
+      "title": "Start playback sooner and keep the volume steady with Automatic volume normalization",
+      "summary": "What does this implement/fix? Dynamic volume normalization made playback start about 3 seconds late and made the level go up and down within a track.",
+      "url": "https://github.com/music-assistant/server/pull/8496",
+      "repository": "music-assistant/server",
+      "organization": "Music Assistant",
+      "author": "marcelveldt",
+      "mergedAt": "2026-12-03T23:14:21Z",
+      "labels": [
+        "enhancement"
+      ],
+      "kind": "platform",
+      "score": 64.2,
+      "additions": 787,
+      "deletions": 359,
+      "changedFiles": 20
+    },
+    {
+      "id": "4822493352",
+      "title": "Add PTZ preset buttons to TP-Link",
+      "summary": "Since python kasa 0.11.0.1 (bumped in #184235) the smartcam PanTilt module has a new ptz preset feature.",
+      "unlocks": "Unlocks: Add PTZ preset buttons to TP-Link.",
+      "url": "https://github.com/home-assistant/core/pull/185884",
+      "repository": "home-assistant/core",
+      "organization": "Home Assistant",
+      "author": "mrwogu",
+      "mergedAt": "2026-12-03T21:27:29Z",
+      "labels": [
+        "new-feature",
+        "integration: tplink",
+        "has-tests",
+        "quality scale: platinum",
+        "code-owner-approved",
+        "top 200",
+        "top 100"
+      ],
+      "kind": "feature",
+      "score": 60.5,
+      "additions": 508,
+      "deletions": 7,
+      "changedFiles": 6
+    },
+    {
+      "id": "5627771500",
+      "title": "Seeking on Sonos, DLNA and WiiM speakers no longer restarts the track",
+      "summary": "What does this implement/fix? A seek from Music Assistant always started a new playback of the track.",
+      "url": "https://github.com/music-assistant/server/pull/8483",
+      "repository": "music-assistant/server",
+      "organization": "Music Assistant",
+      "author": "marcelveldt",
+      "mergedAt": "2026-12-03T21:13:59Z",
+      "labels": [
+        "enhancement"
+      ],
+      "kind": "platform",
+      "score": 60.2,
+      "additions": 396,
+      "deletions": 32,
+      "changedFiles": 14
+    },
+    {
+      "id": "5221953277",
+      "title": "Add MQTT network visualization",
+      "summary": "Adds a map of the MQTT setup to the MQTT config panel, comparable to the Zigbee network visualization.",
+      "unlocks": "Unlocks: Add MQTT network visualization.",
+      "url": "https://github.com/home-assistant/frontend/pull/55786",
+      "repository": "home-assistant/frontend",
+      "organization": "Home Assistant",
+      "author": "jbouwh",
+      "mergedAt": "2026-12-03T08:25:23Z",
+      "labels": [
+        "backend change required",
+        "noteworthy",
+        "tests: unit",
+        "integrations",
+        "connectivity",
+        "hackathon"
+      ],
+      "kind": "feature",
+      "score": 57.3,
+      "additions": 3600,
+      "deletions": 2,
+      "changedFiles": 12
+    },
+    {
+      "id": "5622598904",
+      "title": "[ethernet] Add on_link_detected trigger for a disabled W5500",
+      "summary": "What does this implement/fix? Adds an on link detected trigger to ethernet: for a W5500 on ESP32.",
+      "unlocks": "Unlocks: [ethernet] Add on_link_detected trigger for a disabled W5500.",
+      "url": "https://github.com/esphome/esphome/pull/23771",
+      "repository": "esphome/esphome",
+      "organization": "ESPHome",
+      "author": "kbx81",
+      "mergedAt": "2026-12-04T01:47:57Z",
+      "labels": [
+        "new-feature",
+        "component: ethernet",
+        "has-tests",
+        "core"
+      ],
+      "kind": "feature",
+      "score": 56.6,
+      "additions": 223,
+      "deletions": 0,
+      "changedFiles": 8
+    },
+    {
+      "id": "5635550772",
+      "title": "Let Samsung WAM speakers play track by track",
+      "summary": "What does this implement/fix? Samsung WAM speakers can now be set to \"Track by track, started by Music Assistant\" under Playback method.",
+      "url": "https://github.com/music-assistant/server/pull/8506",
+      "repository": "music-assistant/server",
+      "organization": "Music Assistant",
+      "author": "marcelveldt",
+      "mergedAt": "2026-12-03T23:29:37Z",
+      "labels": [
+        "enhancement"
+      ],
+      "kind": "platform",
+      "score": 56.5,
+      "additions": 74,
+      "deletions": 19,
+      "changedFiles": 13
+    },
+    {
+      "id": "5628724828",
+      "title": "Gate dynamic pairing on a pairing window and hold server-driven output",
+      "summary": "Closes #290. Sendspin/spec#361 extends the pairing window to the Dynamic Pairing Code Flow (pairing.md \"Pairing Window\", \"Rounds\", \"Forged emission\").",
+      "url": "https://github.com/Sendspin/sendspin-cpp/pull/316",
+      "repository": "Sendspin/sendspin-cpp",
+      "organization": "Sendspin",
+      "author": "kahrendt",
+      "mergedAt": "2026-12-03T16:52:02Z",
+      "labels": [
+        "breaking change",
+        "bugfix"
+      ],
+      "kind": "platform",
+      "score": 55,
+      "additions": 805,
+      "deletions": 343,
+      "changedFiles": 22
+    },
+    {
+      "id": "5635082257",
+      "title": "Show long player names as far as they fit",
+      "summary": "What does this implement/fix? Player names were cut at a fixed number of characters (26 or 36) in the search players section, the fullscreen player button and the volume and group panels,…",
+      "url": "https://github.com/music-assistant/frontend/pull/3486",
+      "repository": "music-assistant/frontend",
+      "organization": "Music Assistant",
+      "author": "stvncode",
+      "mergedAt": "2026-12-03T22:05:31Z",
+      "labels": [
+        "enhancement"
+      ],
+      "kind": "platform",
+      "score": 54.9,
+      "additions": 37,
+      "deletions": 18,
+      "changedFiles": 6,
+      "image": "https://gist.githubusercontent.com/stvncode/50d12bdfceed07d28ef7c9e3c6f75cd7/raw/9c6bb1bc8abd8a76adc22a8eee544fdc64ad1d45/names-before.png"
+    },
+    {
+      "id": "5576059512",
+      "title": "Add button platform to Bambu Lab",
+      "summary": "Add a button platform to the Bambu Lab integration, with buttons to pause, resume, and stop the print.",
+      "unlocks": "Unlocks: Add button platform to Bambu Lab.",
+      "url": "https://github.com/home-assistant/core/pull/195704",
+      "repository": "home-assistant/core",
+      "organization": "Home Assistant",
+      "author": "joostlek",
+      "mergedAt": "2026-12-03T22:52:46Z",
+      "labels": [
+        "new-platform",
+        "new-feature",
+        "has-tests",
+        "by-code-owner",
+        "quality scale: bronze",
+        "integration: bambu_lab"
+      ],
+      "kind": "feature",
+      "score": 52.8,
+      "additions": 432,
+      "deletions": 1,
+      "changedFiles": 6
+    },
+    {
+      "id": "5564270240",
+      "title": "Add WPA3-Personal (SAE) wifi authentication support",
+      "summary": "Add a WPA3/SAE wifi authentication method.",
+      "unlocks": "Unlocks: Add WPA3-Personal (SAE) wifi authentication support.",
+      "url": "https://github.com/home-assistant/supervisor/pull/7555",
+      "repository": "home-assistant/supervisor",
+      "organization": "Home Assistant",
+      "author": "javitonino",
+      "mergedAt": "2026-12-03T22:04:40Z",
+      "labels": [
+        "new-feature"
+      ],
+      "kind": "feature",
+      "score": 52.6,
+      "additions": 335,
+      "deletions": 19,
+      "changedFiles": 9
+    },
+    {
+      "id": "5632302623",
+      "title": "Use the media_player enums in more tests (part 4)",
+      "summary": "Breaking change Proposed change Use the media player enums for the actions and action fields in the tests of 18 integrations, where the earlier async call changes did not reach (actions…",
+      "url": "https://github.com/home-assistant/core/pull/196468",
+      "repository": "home-assistant/core",
+      "organization": "Home Assistant",
+      "author": "epenet",
+      "mergedAt": "2026-12-03T19:02:36Z",
+      "labels": [
+        "core",
+        "small-pr",
+        "has-tests",
+        "code-quality"
+      ],
+      "kind": "platform",
+      "score": 52.2,
+      "additions": 560,
+      "deletions": 471,
+      "changedFiles": 20
+    },
+    {
+      "id": "5638186996",
+      "title": "Google Cast: lossless FLAC that can pause and seek",
+      "summary": "What does this implement/fix? FLAC sent to a Cast player as one continuous stream has no length, so the receiver can not pause, resume or seek in it by itself, and the Samsung Music Frame's buffer overflows on it.",
+      "url": "https://github.com/music-assistant/server/pull/8519",
+      "repository": "music-assistant/server",
+      "organization": "Music Assistant",
+      "author": "marcelveldt",
+      "mergedAt": "2026-12-04T01:50:23Z",
+      "labels": [
+        "enhancement"
+      ],
+      "kind": "platform",
+      "score": 51.4,
+      "additions": 249,
+      "deletions": 13,
+      "changedFiles": 8
+    },
+    {
+      "id": "5632310781",
+      "title": "Use the media_player enums in more tests (part 1)",
+      "summary": "Breaking change Proposed change Use the media player enums for the actions and action fields in the tests of 19 integrations, where the earlier async call changes did not reach (actions…",
+      "url": "https://github.com/home-assistant/core/pull/196470",
+      "repository": "home-assistant/core",
+      "organization": "Home Assistant",
+      "author": "epenet",
+      "mergedAt": "2026-12-03T19:30:45Z",
+      "labels": [
+        "core",
+        "small-pr",
+        "has-tests",
+        "code-quality"
+      ],
+      "kind": "platform",
+      "score": 51.3,
+      "additions": 460,
+      "deletions": 423,
+      "changedFiles": 19
+    },
+    {
+      "id": "5633641465",
+      "title": "Use the warning colour for warning messages",
+      "summary": "What does this implement/fix? Warning messages, such as the new device banner on Discover and the warnings in settings forms, were yellow while warning buttons and tags use the orange warning colour of the app.",
+      "url": "https://github.com/music-assistant/frontend/pull/3477",
+      "repository": "music-assistant/frontend",
+      "organization": "Music Assistant",
+      "author": "stvncode",
+      "mergedAt": "2026-12-03T20:41:54Z",
+      "labels": [
+        "enhancement"
+      ],
+      "kind": "platform",
+      "score": 49.2,
+      "additions": 5,
+      "deletions": 4,
+      "changedFiles": 4,
+      "image": "https://gist.githubusercontent.com/stvncode/f3a8ebdabd2dffbd4c2832b039157614/raw/ab4c559b50d6968085e5d058da85c9d8d0d00c15/before-discover.png"
+    },
+    {
+      "id": "5630516375",
+      "title": "Use the entity state names from home-assistant-js-websocket",
+      "summary": "home assistant js websocket 9.9.0 renamed the state types and helpers so they don't get confused with the entity registry.",
+      "url": "https://github.com/home-assistant/frontend/pull/56442",
+      "repository": "home-assistant/frontend",
+      "organization": "Home Assistant",
+      "author": "maartenla",
+      "mergedAt": "2026-12-03T18:38:40Z",
+      "labels": [
+        "supervisor",
+        "automations",
+        "history",
+        "energy",
+        "demo",
+        "design",
+        "tests: unit",
+        "agents",
+        "dashboards",
+        "integrations",
+        "devices",
+        "voice",
+        "activity",
+        "system",
+        "areas",
+        "zones",
+        "to-do",
+        "calendar",
+        "connectivity",
+        "marketplace",
+        "media",
+        "people",
+        "tools",
+        "entities",
+        "helpers",
+        "notifications",
+        "ai"
+      ],
+      "kind": "platform",
+      "score": 49.2,
+      "additions": 1645,
+      "deletions": 1440,
+      "changedFiles": 453
+    },
+    {
+      "id": "5635502806",
+      "title": "Seeking on Bluesound players no longer restarts the track",
+      "summary": "What does this implement/fix? A seek from Music Assistant on a Bluesound player started the track again at the new position.",
+      "url": "https://github.com/music-assistant/server/pull/8505",
+      "repository": "music-assistant/server",
+      "organization": "Music Assistant",
+      "author": "marcelveldt",
+      "mergedAt": "2026-12-03T21:57:09Z",
+      "labels": [
+        "enhancement"
+      ],
+      "kind": "platform",
+      "score": 49.1,
+      "additions": 23,
+      "deletions": 4,
+      "changedFiles": 4
+    },
+    {
+      "id": "5340385178",
+      "title": "Research page",
+      "summary": "Research page",
+      "url": "https://github.com/OpenHomeFoundation/openhomefoundation.org/pull/171",
+      "repository": "OpenHomeFoundation/openhomefoundation.org",
+      "organization": "Open Home Foundation",
+      "author": "dan-long-dev",
+      "mergedAt": "2026-12-03T10:33:31Z",
+      "labels": [],
+      "kind": "platform",
+      "score": 48.8,
+      "additions": 9134,
+      "deletions": 63,
+      "changedFiles": 56
+    }
+  ],
+  "dependencies": [
+    {
+      "title": "Bump googlewifiapi to 0.1.4",
+      "url": "https://github.com/home-assistant/core/pull/196459",
+      "repository": "home-assistant/core",
+      "author": "EReaso"
+    },
+    {
+      "title": "Update dependency marked to v18.4.0",
+      "url": "https://github.com/home-assistant/frontend/pull/56445",
+      "repository": "home-assistant/frontend",
+      "author": "renovate[bot]"
+    },
+    {
+      "title": "Update dependency tar to v8.0.4",
+      "url": "https://github.com/home-assistant/frontend/pull/56444",
+      "repository": "home-assistant/frontend",
+      "author": "renovate[bot]"
+    },
+    {
+      "title": "Bump aioproxmox to 0.2.1",
+      "url": "https://github.com/home-assistant/core/pull/196350",
+      "repository": "home-assistant/core",
+      "author": "CoMPaTech"
+    },
+    {
+      "title": "Bump motion_blinds to 0.6.32",
+      "url": "https://github.com/home-assistant/core/pull/196367",
+      "repository": "home-assistant/core",
+      "author": "starkillerOG"
+    },
+    {
+      "title": "Update ruby/setup-ruby action to v1.346.0",
+      "url": "https://github.com/home-assistant/android/pull/8025",
+      "repository": "home-assistant/android",
+      "author": "renovate[bot]"
+    },
+    {
+      "title": "Bump aiohue to 4.9.3",
+      "url": "https://github.com/home-assistant/core/pull/196233",
+      "repository": "home-assistant/core",
+      "author": "marcelveldt"
+    },
+    {
+      "title": "Update ruby/setup-ruby action to v1.346.0",
+      "url": "https://github.com/home-assistant/home-assistant.io/pull/51462",
+      "repository": "home-assistant/home-assistant.io",
+      "author": "renovate[bot]"
+    },
+    {
+      "title": "chore(deps-dev): bump cross-spawn from 7.0.6 to 7.1.2",
+      "url": "https://github.com/home-assistant/zwa2-toolbox/pull/104",
+      "repository": "home-assistant/zwa2-toolbox",
+      "author": "dependabot[bot]"
+    },
+    {
+      "title": "Update dependency satori to ^0.64.0",
+      "url": "https://github.com/home-assistant/contributors.home-assistant.io/pull/283",
+      "repository": "home-assistant/contributors.home-assistant.io",
+      "author": "renovate[bot]"
+    },
+    {
+      "title": "Bump pydelijn to 2.1.0",
+      "url": "https://github.com/home-assistant/core/pull/196156",
+      "repository": "home-assistant/core",
+      "author": "bollewolle"
+    },
+    {
+      "title": "Bump aioairzone-cloud to 0.7.5",
+      "url": "https://github.com/home-assistant/core/pull/196125",
+      "repository": "home-assistant/core",
+      "author": "Noltari"
+    },
+    {
+      "title": "Bump aioairzone to 1.1.3",
+      "url": "https://github.com/home-assistant/core/pull/196124",
+      "repository": "home-assistant/core",
+      "author": "Noltari"
+    },
+    {
+      "title": "chore(deps): bump tar and @tailwindcss/postcss",
+      "url": "https://github.com/home-assistant/zwa2-toolbox/pull/103",
+      "repository": "home-assistant/zwa2-toolbox",
+      "author": "dependabot[bot]"
+    },
+    {
+      "title": "Update pnpm to v12.25.1",
+      "url": "https://github.com/home-assistant/contributors.home-assistant.io/pull/281",
+      "repository": "home-assistant/contributors.home-assistant.io",
+      "author": "renovate[bot]"
+    },
+    {
+      "title": "Update sigstore/cosign-installer action to v4.1.4",
+      "url": "https://github.com/home-assistant/core/pull/195906",
+      "repository": "home-assistant/core",
+      "author": "renovate[bot]"
+    },
+    {
+      "title": "Update dependency dev.detekt to v2.0.0-alpha.7",
+      "url": "https://github.com/home-assistant/android/pull/8022",
+      "repository": "home-assistant/android",
+      "author": "renovate[bot]"
+    },
+    {
+      "title": "Update dependency pylint to v4.1.5",
+      "url": "https://github.com/home-assistant/supervisor/pull/7566",
+      "repository": "home-assistant/supervisor",
+      "author": "renovate[bot]"
+    },
+    {
+      "title": "Update dependency coverage to v7.18.0",
+      "url": "https://github.com/home-assistant/supervisor/pull/7567",
+      "repository": "home-assistant/supervisor",
+      "author": "renovate[bot]"
+    },
+    {
+      "title": "Update dependency tar to v8.0.3",
+      "url": "https://github.com/home-assistant/frontend/pull/56393",
+      "repository": "home-assistant/frontend",
+      "author": "renovate[bot]"
+    },
+    {
+      "title": "chore(deps): update all non-major dependencies",
+      "url": "https://github.com/home-assistant/installer/pull/753",
+      "repository": "home-assistant/installer",
+      "author": "renovate[bot]"
+    },
+    {
+      "title": "Update Node.js to v24.23.0",
+      "url": "https://github.com/home-assistant/frontend/pull/56391",
+      "repository": "home-assistant/frontend",
+      "author": "renovate[bot]"
+    },
+    {
+      "title": "Update dependency glob to v15",
+      "url": "https://github.com/home-assistant/frontend/pull/56392",
+      "repository": "home-assistant/frontend",
+      "author": "renovate[bot]"
+    },
+    {
+      "title": "Update astral-sh/setup-uv action to v10.4.2",
+      "url": "https://github.com/home-assistant-libs/infrared-protocols/pull/224",
+      "repository": "home-assistant-libs/infrared-protocols",
+      "author": "renovate[bot]"
+    },
+    {
+      "title": "⬆️ Update dependency ty to v1.1.0",
+      "url": "https://github.com/home-assistant-libs/tuya-device-handlers/pull/851",
+      "repository": "home-assistant-libs/tuya-device-handlers",
+      "author": "renovate[bot]"
+    },
+    {
+      "title": "⬆️ Update astral-sh/setup-uv action to v10.4.2",
+      "url": "https://github.com/home-assistant-libs/tuya-device-handlers/pull/850",
+      "repository": "home-assistant-libs/tuya-device-handlers",
+      "author": "renovate[bot]"
+    },
+    {
+      "title": "Bump pylint from 4.1.4 to 4.1.5",
+      "url": "https://github.com/home-assistant-libs/pytradfri/pull/1254",
+      "repository": "home-assistant-libs/pytradfri",
+      "author": "dependabot[bot]"
+    },
+    {
+      "title": "Bump coverage from 7.17.5 to 7.18.0",
+      "url": "https://github.com/home-assistant-libs/python-supervisor-client/pull/478",
+      "repository": "home-assistant-libs/python-supervisor-client",
+      "author": "dependabot[bot]"
+    },
+    {
+      "title": "⬆️ Update astral-sh/setup-uv action to v10.4.2",
+      "url": "https://github.com/home-assistant-libs/python-go2rtc-client/pull/440",
+      "repository": "home-assistant-libs/python-go2rtc-client",
+      "author": "renovate[bot]"
+    },
+    {
+      "title": "⬆️ Update dependency prettier to v3.10.2",
+      "url": "https://github.com/home-assistant-libs/tuya-device-handlers/pull/849",
+      "repository": "home-assistant-libs/tuya-device-handlers",
+      "author": "renovate[bot]"
+    },
+    {
+      "title": "Bump clang-tidy + clang-format from 23.1.4 to 23.1.6",
+      "url": "https://github.com/esphome/esphome/pull/23797",
+      "repository": "esphome/esphome",
+      "author": "dependabot[bot]"
+    },
+    {
+      "title": "Bump esphome/build-action from 8.1.0 to 8.2.0",
+      "url": "https://github.com/esphome/workflows/pull/208",
+      "repository": "esphome/workflows",
+      "author": "jesserockz"
+    },
+    {
+      "title": "Bump release-drafter/release-drafter from 7.10.0 to 7.11.0",
+      "url": "https://github.com/esphome/build-action/pull/121",
+      "repository": "esphome/build-action",
+      "author": "dependabot[bot]"
+    },
+    {
+      "title": "Bump esptool-js from 0.7.0 to 0.7.1",
+      "url": "https://github.com/esphome/esp-web-tools/pull/777",
+      "repository": "esphome/esp-web-tools",
+      "author": "dependabot[bot]"
+    },
+    {
+      "title": "Bump release-drafter/release-drafter from 7.10.0 to 7.11.0",
+      "url": "https://github.com/esphome/esp-web-tools/pull/779",
+      "repository": "esphome/esp-web-tools",
+      "author": "dependabot[bot]"
+    },
+    {
+      "title": "Bump actions/create-github-app-token from 3.3.0 to 3.4.0",
+      "url": "https://github.com/esphome/esp-web-tools/pull/780",
+      "repository": "esphome/esp-web-tools",
+      "author": "dependabot[bot]"
+    },
+    {
+      "title": "Bump actions/create-github-app-token from 3.3.0 to 3.4.0",
+      "url": "https://github.com/esphome/workflows/pull/206",
+      "repository": "esphome/workflows",
+      "author": "dependabot[bot]"
+    },
+    {
+      "title": "Bump frenck/action-addon-linter from 2.21.2 to 2.21.3",
+      "url": "https://github.com/music-assistant/local-audio-addon/pull/70",
+      "repository": "music-assistant/local-audio-addon",
+      "author": "dependabot[bot]"
+    },
+    {
+      "title": "chore(deps): update dependency @types/node to v26.6.11",
+      "url": "https://github.com/OpenHomeFoundation/web-api/pull/173",
+      "repository": "OpenHomeFoundation/web-api",
+      "author": "renovate[bot]"
+    },
+    {
+      "title": "chore(deps): update nestjs to v11.2.12",
+      "url": "https://github.com/OpenHomeFoundation/web-api/pull/174",
+      "repository": "OpenHomeFoundation/web-api",
+      "author": "renovate[bot]"
+    },
+    {
+      "title": "chore(deps): update dependencies and relock",
+      "url": "https://github.com/matter-js/matter.js/pull/5099",
+      "repository": "matter-js/matter.js",
+      "author": "Apollon77"
+    },
+    {
+      "title": "chore(deps): bump cross-spawn from 7.0.6 to 7.1.2",
+      "url": "https://github.com/matter-js/matterjs-server/pull/1355",
+      "repository": "matter-js/matterjs-server",
+      "author": "dependabot[bot]"
+    }
+  ],
+  "pulse": [
+    {
+      "product": "Home Assistant",
+      "today": 307,
+      "thisWeek": 1702,
+      "sinceRelease": 653,
+      "lastReleaseDate": "2026-12-02"
+    },
+    {
+      "product": "Music Assistant",
+      "today": 159,
+      "thisWeek": 509,
+      "sinceRelease": 209,
+      "lastReleaseDate": "2026-12-02"
+    },
+    {
+      "product": "ESPHome",
+      "today": 48,
+      "thisWeek": 525,
+      "sinceRelease": 1151,
+      "lastReleaseDate": "2026-11-18"
+    }
+  ],
+  "landedReleases": [],
+  "publishedPosts": [
+    {
+      "id": "home-assistant-contributors-blog:25c896aff44fcbe3c3354661",
+      "title": "Filter the Marketplace on connectivity",
+      "url": "https://contributors.home-assistant.io/blog/2026/12/03/marketplace-connectivity/",
+      "publisher": "Home Assistant Contributors Blog",
+      "publishedAt": "2026-12-03T00:00:00.000Z",
+      "kind": "Blog post"
+    },
+    {
+      "id": "open-home-foundation-blog:c687a3cf5643946d4a72dfd8",
+      "title": "A new home for OpenDisplay",
+      "url": "https://www.openhomefoundation.org/blog/a-new-home-for-opendisplay/",
+      "publisher": "Open Home Foundation Blog",
+      "publishedAt": "2026-12-03T00:00:00.000Z",
+      "kind": "Blog post"
+    }
+  ],
+  "releases": [
+    {
+      "product": "ESPHome",
+      "kind": "Release",
+      "accent": "green",
+      "date": "2026-12-16",
+      "sourceId": "ical:7u7o4m2jef4edchfokh3h3rvv6@google.com/2026-12-16",
+      "version": "2026.12"
+    },
+    {
+      "product": "Music Assistant",
+      "kind": "Release",
+      "accent": "rust",
+      "date": "2026-12-16",
+      "version": "2.11",
+      "sourceId": "ical:2nvc60navbuake679tll25tpub@google.com/2026-12-16"
+    },
+    {
+      "product": "Home Assistant",
+      "kind": "Beta",
+      "accent": "blue",
+      "date": "2026-12-30",
+      "sourceId": "ical:4do8chta4eh6rs73jj2u1t6l9g@google.com/2026-12-30",
+      "version": "2027.1"
+    },
+    {
+      "product": "ESPHome",
+      "kind": "Beta",
+      "accent": "green",
+      "date": "2027-01-06",
+      "sourceId": "ical:6erh1r5tmkkcv34m6e3a2c5sbc@google.com/2027-01-06",
+      "version": "2027.1"
+    },
+    {
+      "product": "Home Assistant",
+      "kind": "Release",
+      "accent": "blue",
+      "date": "2027-01-06",
+      "sourceId": "ical:5b4ns7pc5lojtu3a643ts8a9pv@google.com/2027-01-06",
+      "version": "2027.1"
+    }
+  ],
+  "communityMeetups": [
+    {
+      "id": "evt-JrQQIH3uBJV4C3A@events.lu.ma",
+      "title": "Home Assistant Meetup - Carpi",
+      "url": "https://luma.com/yjfnms6a",
+      "startAt": "2026-12-12T08:30:00.000Z",
+      "endAt": "2026-12-12T11:30:00.000Z",
+      "allDay": false,
+      "date": "2026-12-12",
+      "endDate": "2026-12-12",
+      "location": "TERMINAL - Terre d’Argine Innovation Lab, Piazzale Allende Salvador, 5, 41012 Carpi MO, Italy",
+      "calendarUrls": [
+        "https://luma.com/homeassistant"
+      ]
+    },
+    {
+      "id": "evt-yC5ywiM6Gj5NPUq@events.lu.ma",
+      "title": "Home Assistant Community Meetup Peshawar",
+      "url": "https://luma.com/mtmgcsec",
+      "startAt": "2027-01-02T09:00:00.000Z",
+      "endAt": "2027-01-02T12:00:00.000Z",
+      "allDay": false,
+      "date": "2027-01-02",
+      "endDate": "2027-01-02",
+      "location": "Peshawar, Pakistan",
+      "calendarUrls": [
+        "https://luma.com/homeassistant"
+      ]
+    },
+    {
+      "id": "evt-3GIz2yYPGSZ8Gnw@events.lu.ma",
+      "title": "Orlando Home Assistant Meetup: Get-Together & Gear Swap",
+      "url": "https://luma.com/qpe49nll",
+      "startAt": "2027-01-09T14:00:00.000Z",
+      "endAt": "2027-01-09T17:00:00.000Z",
+      "allDay": false,
+      "date": "2027-01-09",
+      "endDate": "2027-01-09",
+      "location": "Stardust Video & Coffee, 1842 Winter Park Rd, Orlando, FL 32803, USA",
+      "calendarUrls": [
+        "https://luma.com/homeassistant"
+      ]
+    },
+    {
+      "id": "evt-9d75XRFz6VpfCfI@events.lu.ma",
+      "title": "Home Assistant Community Meetup - Tauranga",
+      "url": "https://luma.com/0nai7yth",
+      "startAt": "2027-01-26T04:30:00.000Z",
+      "endAt": "2027-01-26T05:30:00.000Z",
+      "allDay": false,
+      "date": "2027-01-26",
+      "endDate": "2027-01-26",
+      "location": "148 Durham Street, Tauranga 3110, New Zealand",
+      "calendarUrls": [
+        "https://luma.com/homeassistant"
+      ]
+    },
+    {
+      "id": "evt-zfZsqQCBUVECrED@events.lu.ma",
+      "title": "Utrecht Ecosystem Hackathon 2027",
+      "url": "https://luma.com/dyn4h76l",
+      "startAt": "2027-02-17T08:00:00.000Z",
+      "endAt": "2027-02-18T17:00:00.000Z",
+      "allDay": false,
+      "date": "2027-02-17",
+      "endDate": "2027-02-18",
+      "location": "Space to Create, Stationsplein 90, 3511 ED Utrecht, Netherlands",
+      "calendarUrls": [
+        "https://luma.com/homeassistant"
+      ]
+    }
+  ],
+  "notes": [],
+  "articles": [
+    {
+      "id": "opendisplay-foundation-stewardship",
+      "title": "An open future for the screens around your home",
+      "dek": "Jonas Niesner and Gabriel Lackermeier donate OpenDisplay to the foundation and stay on to lead the project.",
+      "body": [
+        "An e-paper display should not depend on one company keeping its service alive. OpenDisplay, the open standard for connecting these low-power screens, moves under the Open Home Foundation after its creators donate the project.",
+        "Jonas Niesner and Gabriel Lackermeier remain its leaders as volunteer staff. The foundation takes on the day-to-day running of the project, giving them more time for features, performance and device support. Their collaboration with the foundation began in May; the donation makes its long-term stewardship part of the foundation itself.",
+        "The project combines a Bluetooth specification, browser tools and a reference implementation so compatible displays and apps can work together. The foundation says its stewardship keeps that shared standard open and prevents it being bought and closed off. Manufacturers still need to implement the standard in their displays."
+      ],
+      "kind": "daily",
+      "placement": "lead",
+      "score": 99,
+      "contributors": [
+        "balloob"
+      ],
+      "contributorProfiles": [
+        {
+          "login": "balloob",
+          "name": "Paulus Schoutsen",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/1444314?v=4",
+          "profileUrl": "https://github.com/balloob"
+        }
+      ],
+      "reviewers": [],
+      "approvers": [],
+      "reviewerProfiles": [],
+      "topics": [
+        "OpenDisplay"
+      ],
+      "pullRequests": [],
+      "externalSources": [
+        {
+          "id": "open-home-foundation-blog:c687a3cf5643946d4a72dfd8",
+          "title": "A new home for OpenDisplay",
+          "url": "https://www.openhomefoundation.org/blog/a-new-home-for-opendisplay/",
+          "publisher": "Open Home Foundation Blog",
+          "publishedAt": "2026-12-03T00:00:00.000Z",
+          "kind": "official_post"
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/2026-12-04/opendisplay-foundation-stewardship-4e5f19394d9d-1200w.webp",
+          "alt": "OpenDisplay and Open Home Foundation announcement artwork",
+          "width": 1200,
+          "height": 630,
+          "variants": [
+            {
+              "url": "/media/2026-12-04/opendisplay-foundation-stewardship-4e5f19394d9d-480w.webp",
+              "width": 480,
+              "height": 252,
+              "bytes": 6924,
+              "type": "image/webp"
+            },
+            {
+              "url": "/media/2026-12-04/opendisplay-foundation-stewardship-4e5f19394d9d-960w.webp",
+              "width": 960,
+              "height": 504,
+              "bytes": 18278,
+              "type": "image/webp"
+            },
+            {
+              "url": "/media/2026-12-04/opendisplay-foundation-stewardship-4e5f19394d9d-1200w.webp",
+              "width": 1200,
+              "height": 630,
+              "bytes": 38026,
+              "type": "image/webp"
+            }
+          ],
+          "bytes": 63228
+        }
+      ]
+    },
+    {
+      "id": "mqtt-device-message-map",
+      "title": "Follow a device’s messages through an MQTT map",
+      "dek": "Inspect a sensor’s configuration and incoming readings without leaving the troubleshooting view.",
+      "body": [
+        "A sensor that stops updating can be traced from its device to the message channel carrying its readings. The map follows MQTT, the messaging system used by many smart-home devices, from its server through configured devices and entities to their message channels, called topics.",
+        "Choose Show map in Home Assistant’s MQTT settings, then select a device or topic. The view shows saved configuration, recent messages and new messages as they arrive, highlighting which values change between structured messages. Search and source filters narrow a large installation; a left-to-right tree offers another way to follow the relationships.",
+        "The map uses Home Assistant’s existing configuration and message records; it does not scan the broker for every possible topic. Configuration and payloads appear without redaction. Jan Bouwhuis builds the view with topic-display work credited to Erwin Douna."
+      ],
+      "kind": "daily",
+      "placement": "feature",
+      "score": 96,
+      "contributors": [
+        "jbouwh",
+        "erwindouna"
+      ],
+      "contributorProfiles": [
+        {
+          "login": "jbouwh",
+          "name": "Jan Bouwhuis",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/7188918?v=4",
+          "profileUrl": "https://github.com/jbouwh"
+        },
+        {
+          "login": "erwindouna",
+          "name": "Erwin Douna",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/5011203?v=4",
+          "profileUrl": "https://github.com/erwindouna",
+          "fetchedAt": "2026-08-31T08:25:20.609Z"
+        }
+      ],
+      "reviewers": [
+        "emontnemery",
+        "bramkragten",
+        "MindFreeze",
+        "NoRi2909"
+      ],
+      "approvers": [
+        "emontnemery",
+        "MindFreeze"
+      ],
+      "reviewerProfiles": [
+        {
+          "login": "emontnemery",
+          "name": "Erik Montnemery",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/14281572?v=4",
+          "profileUrl": "https://github.com/emontnemery"
+        },
+        {
+          "login": "bramkragten",
+          "name": "Bram Kragten",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/5662298?v=4",
+          "profileUrl": "https://github.com/bramkragten"
+        },
+        {
+          "login": "MindFreeze",
+          "name": "Petar Petrov",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/5219205?v=4",
+          "profileUrl": "https://github.com/MindFreeze"
+        },
+        {
+          "login": "NoRi2909",
+          "name": "Norbert Rittel",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/179329902?v=4",
+          "profileUrl": "https://github.com/NoRi2909"
+        }
+      ],
+      "topics": [
+        "Home Assistant"
+      ],
+      "pullRequests": [
+        {
+          "id": "5221929993",
+          "title": "Add MQTT explorer structure and details websocket commands",
+          "url": "https://github.com/home-assistant/core/pull/191535",
+          "repository": "home-assistant/core"
+        },
+        {
+          "id": "5221953277",
+          "title": "Add MQTT network visualization",
+          "url": "https://github.com/home-assistant/frontend/pull/55786",
+          "repository": "home-assistant/frontend"
+        },
+        {
+          "id": "5242914894",
+          "title": "Document the MQTT map",
+          "url": "https://github.com/home-assistant/home-assistant.io/pull/50445",
+          "repository": "home-assistant/home-assistant.io"
+        },
+        {
+          "id": "5584133986",
+          "title": "Add a left-to-right tree layout to the network graph",
+          "url": "https://github.com/home-assistant/frontend/pull/56313",
+          "repository": "home-assistant/frontend"
+        }
+      ],
+      "externalSources": [],
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/2026-12-04/mqtt-device-message-map-042e28b06b66-1548w.webp",
+          "alt": "MQTT map linking the broker, devices and topics, with a selected item’s configuration beside it.",
+          "caption": "The map connects configured devices with the topics carrying their messages.",
+          "width": 1548,
+          "height": 848,
+          "variants": [
+            {
+              "url": "/media/2026-12-04/mqtt-device-message-map-042e28b06b66-480w.webp",
+              "width": 480,
+              "height": 263,
+              "bytes": 10042,
+              "type": "image/webp"
+            },
+            {
+              "url": "/media/2026-12-04/mqtt-device-message-map-042e28b06b66-960w.webp",
+              "width": 960,
+              "height": 526,
+              "bytes": 34242,
+              "type": "image/webp"
+            },
+            {
+              "url": "/media/2026-12-04/mqtt-device-message-map-042e28b06b66-1548w.webp",
+              "width": 1548,
+              "height": 848,
+              "bytes": 68074,
+              "type": "image/webp"
+            }
+          ],
+          "bytes": 112358
+        }
+      ]
+    },
+    {
+      "id": "music-assistant-guest-listening-role",
+      "title": "Guest accounts give up the remote control",
+      "dek": "Household listeners who need to change playback must use a User account or an appropriate custom role.",
+      "body": [
+        "An account used by a family member to choose songs may need a permissions change. Music Assistant’s Guest role becomes a listening and browsing role: it cannot start or stop a player, change volume, build groups or edit queues.",
+        "Guests can still see what is playing, browse the library and use the supported participation features in parties and quizzes. A join-code dashboard no longer offers seeking controls that the role cannot use.",
+        "For a family member who needs to control speakers, the migration is to change the account to User in Settings → Users, or assign a custom role with the required permissions. Player filters can keep that access limited to selected speakers."
+      ],
+      "kind": "daily",
+      "placement": "feature",
+      "score": 94,
+      "contributors": [
+        "MarvinSchenkel",
+        "marcelveldt"
+      ],
+      "contributorProfiles": [
+        {
+          "login": "MarvinSchenkel",
+          "name": "Marvin Schenkel",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/17671719?v=4",
+          "profileUrl": "https://github.com/MarvinSchenkel"
+        },
+        {
+          "login": "marcelveldt",
+          "name": "Marcel van der Veldt",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/6389780?v=4",
+          "profileUrl": "https://github.com/marcelveldt"
+        }
+      ],
+      "reviewers": [
+        "marcelveldt"
+      ],
+      "approvers": [
+        "marcelveldt"
+      ],
+      "reviewerProfiles": [
+        {
+          "login": "marcelveldt",
+          "name": "Marcel van der Veldt",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/6389780?v=4",
+          "profileUrl": "https://github.com/marcelveldt"
+        }
+      ],
+      "topics": [
+        "Music Assistant"
+      ],
+      "pullRequests": [
+        {
+          "id": "5609744006",
+          "title": "Guest accounts can no longer control players and queues",
+          "url": "https://github.com/music-assistant/server/pull/8437",
+          "repository": "music-assistant/server"
+        },
+        {
+          "id": "5633187836",
+          "title": "Guest role details and dashboards no longer offer what a guest can't do",
+          "url": "https://github.com/music-assistant/frontend/pull/3475",
+          "repository": "music-assistant/frontend"
+        }
+      ],
+      "externalSources": [],
+      "media": []
+    },
+    {
+      "id": "home-assistant-optional-household-ai",
+      "title": "A home assistant with a clearer off switch",
+      "dek": "A new proposal explores simpler AI setup and a conversation panel; it remains in Shaping.",
+      "body": [
+        "Choosing an AI integration and a model could be the only required steps to configure one assistant for the whole home. Niels’s new Home Assistant proposal puts that assistant in a panel beside the page, with shared instructions and an explicit switch that stays off until someone enables it.",
+        "A proposed top-level AI settings page would separate the assistant from other AI features, each with its own switch. The integration picker would identify local and cloud options. Existing AI-task choices would be preserved, while new installations would start with AI features switched off.",
+        "This is a design being shaped, not an announced release. Removing the existing Assist dialog would take away typed home control for people without an AI integration, a risk the proposal explicitly identifies. Voice setups are outside the change; remembering conversations across page loads and understanding the page being viewed remain separate work."
+      ],
+      "kind": "daily",
+      "placement": "feature",
+      "score": 92,
+      "contributors": [
+        "nielsrowinbik"
+      ],
+      "contributorProfiles": [
+        {
+          "login": "nielsrowinbik",
+          "name": "Niels",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/12068506?v=4",
+          "profileUrl": "https://github.com/nielsrowinbik"
+        }
+      ],
+      "reviewers": [],
+      "approvers": [],
+      "reviewerProfiles": [],
+      "topics": [
+        "Home Assistant"
+      ],
+      "pullRequests": [],
+      "externalSources": [
+        {
+          "id": "roadmap:PVTI_lADOCX3lqc4BTbD7zhOKTVk",
+          "title": "Give every home an assistant that's easy to set up, talk to, and turn off",
+          "url": "https://github.com/OpenHomeFoundation/roadmap/issues/269",
+          "publisher": "Open Home Foundation Roadmap",
+          "publishedAt": "2026-12-03T15:47:42Z",
+          "kind": "roadmap",
+          "status": "Shaping",
+          "observedAt": "2026-12-04T05:02:27.809Z"
+        }
+      ],
+      "media": []
+    },
+    {
+      "id": "music-assistant-automatic-normalization",
+      "title": "Steadier listening without the wait before a song",
+      "dek": "Automatic volume normalization starts from known loudness or a quick estimate, then keeps adjustments gentle.",
+      "body": [
+        "The pause before an unfamiliar track can come from measuring how loud it is. A new Automatic normalization mode replaces that long opening analysis with known loudness data or a starting estimate drawn from related audio, helping playback begin sooner.",
+        "That starting level carries through seeking, pausing and resuming. If a later measurement shows it needs correction, the player makes at most one gradual adjustment rather than repeatedly chasing changes in the recording.",
+        "A quiet introduction does not trigger an early volume boost in music. Radio, podcasts and audiobooks can be adjusted up or down sooner, while a complete measurement can correct either kind of recording. Automatic replaces the Dynamic option and becomes the default in the current implementation, with matching settings in the interface."
+      ],
+      "kind": "daily",
+      "placement": "feature",
+      "score": 91,
+      "contributors": [
+        "marcelveldt"
+      ],
+      "contributorProfiles": [
+        {
+          "login": "marcelveldt",
+          "name": "Marcel van der Veldt",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/6389780?v=4",
+          "profileUrl": "https://github.com/marcelveldt"
+        }
+      ],
+      "reviewers": [],
+      "approvers": [],
+      "reviewerProfiles": [],
+      "topics": [
+        "Music Assistant"
+      ],
+      "pullRequests": [
+        {
+          "id": "5630711553",
+          "title": "Remember related audio for a better starting volume level",
+          "url": "https://github.com/music-assistant/server/pull/8495",
+          "repository": "music-assistant/server"
+        },
+        {
+          "id": "5631578017",
+          "title": "Start playback sooner and keep the volume steady with Automatic volume normalization",
+          "url": "https://github.com/music-assistant/server/pull/8496",
+          "repository": "music-assistant/server"
+        },
+        {
+          "id": "5631774517",
+          "title": "Correct the volume level once while an item plays with Automatic normalization",
+          "url": "https://github.com/music-assistant/server/pull/8497",
+          "repository": "music-assistant/server"
+        },
+        {
+          "id": "5632155515",
+          "title": "Faster starting volume estimate on large libraries",
+          "url": "https://github.com/music-assistant/server/pull/8498",
+          "repository": "music-assistant/server"
+        },
+        {
+          "id": "5637325423",
+          "title": "Show the automatic volume normalization by its new name",
+          "url": "https://github.com/music-assistant/frontend/pull/3490",
+          "repository": "music-assistant/frontend"
+        }
+      ],
+      "externalSources": [],
+      "media": []
+    },
+    {
+      "id": "voice-local-recognition-language-routing",
+      "title": "Quicker local recognition for ten spoken languages",
+      "dek": "The automatic choice needs larger downloads and gives up Whisper’s household-name hints.",
+      "body": [
+        "Short commands in German, Spanish, Hungarian, Italian, Dutch, Polish, Portuguese and Romanian use the Parakeet speech-recognition model when the standalone Wyoming service is set to choose automatically. Bulgarian and Slovak use Canary with at least 5 GiB of memory available, and Parakeet otherwise.",
+        "Michael Hansen’s comparison used real short commands from 13 speakers across ten languages. It supports trying these models for quicker local recognition, but the sample is small in each language and does not establish the same results on every home’s hardware.",
+        "These models need larger downloads and do not use the household-name hints supported by Whisper. Choosing Whisper explicitly preserves those hints. Home Assistant’s packaged app needs a separate version update to receive the new defaults."
+      ],
+      "kind": "daily",
+      "placement": "feature",
+      "score": 90,
+      "contributors": [
+        "synesthesiam"
+      ],
+      "contributorProfiles": [
+        {
+          "login": "synesthesiam",
+          "name": "Michael Hansen",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/2743976?v=4",
+          "profileUrl": "https://github.com/synesthesiam"
+        }
+      ],
+      "reviewers": [],
+      "approvers": [],
+      "reviewerProfiles": [],
+      "topics": [
+        "Voice"
+      ],
+      "pullRequests": [
+        {
+          "id": "5633780298",
+          "title": "Route non-English languages to Parakeet v3, or Canary with enough memory",
+          "url": "https://github.com/OHF-Voice/wyoming-faster-whisper/pull/161",
+          "repository": "OHF-Voice/wyoming-faster-whisper"
+        }
+      ],
+      "externalSources": [],
+      "media": []
+    },
+    {
+      "id": "zendure-local-battery-monitoring",
+      "title": "Read a home battery without a cloud account",
+      "dek": "SolarFlow 2400 AC+ and 5000 Max Pro were checked on hardware; this first connection monitors rather than controls.",
+      "body": [
+        "A Zendure battery’s local network address is enough to connect its available readings to Home Assistant. The new integration uses the device’s local interface, with no Zendure account or access token, and checks it every fifteen seconds.",
+        "Power, battery level, battery state and diagnostic readings appear only when the device supplies them. The integration is wenlong’s first contribution to Home Assistant Core, verified on SolarFlow 2400 AC+ and SolarFlow 5000 Max Pro units. Automatic discovery, changing an existing connection’s address, separate battery-pack devices and control functions remain outside this first addition."
+      ],
+      "kind": "daily",
+      "placement": "feature",
+      "score": 88,
+      "contributors": [
+        "shinecodes-lala"
+      ],
+      "contributorProfiles": [
+        {
+          "login": "shinecodes-lala",
+          "name": "wenlong",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/222985651?v=4",
+          "profileUrl": "https://github.com/shinecodes-lala"
+        }
+      ],
+      "reviewers": [
+        "joostlek",
+        "maziarzamani"
+      ],
+      "approvers": [
+        "joostlek"
+      ],
+      "reviewerProfiles": [
+        {
+          "login": "joostlek",
+          "name": "Joost Lekkerkerker",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/7083755?v=4",
+          "profileUrl": "https://github.com/joostlek"
+        },
+        {
+          "login": "maziarzamani",
+          "name": "Maziar Zamani",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/1084199?v=4",
+          "profileUrl": "https://github.com/maziarzamani"
+        }
+      ],
+      "topics": [
+        "Home Assistant"
+      ],
+      "pullRequests": [
+        {
+          "id": "5164758188",
+          "title": "Add Zendure integration",
+          "url": "https://github.com/home-assistant/core/pull/190503",
+          "repository": "home-assistant/core"
+        }
+      ],
+      "externalSources": [],
+      "media": []
+    },
+    {
+      "id": "live-markdown-diagrams",
+      "title": "Turn a dashboard’s text into a live diagram",
+      "dek": "Mermaid drawings also render in Marketplace guides, release notes and app documentation.",
+      "body": [
+        "A dashboard can draw a flowchart whose labels change with the lights, sensors or other entities it describes. Home Assistant’s Markdown cards render Mermaid, a text-based way to describe diagrams, instead of showing those instructions as a code block.",
+        "Drawings follow the card’s theme and dark mode. The same rendering reaches Marketplace guides, release notes and app documentation; an invalid diagram shows its error. Diagram click actions are disabled, and the hexagon notation conflicts with Markdown-card templates, so another shape is needed there."
+      ],
+      "kind": "daily",
+      "placement": "feature",
+      "score": 82,
+      "contributors": [
+        "timmo001"
+      ],
+      "contributorProfiles": [
+        {
+          "login": "timmo001",
+          "name": "Aidan Timson",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/28114703?v=4",
+          "profileUrl": "https://github.com/timmo001"
+        }
+      ],
+      "reviewers": [
+        "MindFreeze"
+      ],
+      "approvers": [
+        "MindFreeze"
+      ],
+      "reviewerProfiles": [
+        {
+          "login": "MindFreeze",
+          "name": "Petar Petrov",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/5219205?v=4",
+          "profileUrl": "https://github.com/MindFreeze"
+        }
+      ],
+      "topics": [
+        "Home Assistant"
+      ],
+      "pullRequests": [
+        {
+          "id": "5589168203",
+          "title": "Render mermaid diagrams in markdown",
+          "url": "https://github.com/home-assistant/frontend/pull/56333",
+          "repository": "home-assistant/frontend"
+        }
+      ],
+      "externalSources": [],
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/2026-12-04/live-markdown-diagrams-e18057675384-1560w.webp",
+          "alt": "Home Assistant Markdown cards displaying a network flowchart, a door sequence, the sun’s state and a diagram syntax warning.",
+          "caption": "Text descriptions become diagrams; an invalid example shows a syntax warning.",
+          "width": 1560,
+          "height": 745,
+          "variants": [
+            {
+              "url": "/media/2026-12-04/live-markdown-diagrams-e18057675384-480w.webp",
+              "width": 480,
+              "height": 229,
+              "bytes": 7346,
+              "type": "image/webp"
+            },
+            {
+              "url": "/media/2026-12-04/live-markdown-diagrams-e18057675384-960w.webp",
+              "width": 960,
+              "height": 458,
+              "bytes": 18524,
+              "type": "image/webp"
+            },
+            {
+              "url": "/media/2026-12-04/live-markdown-diagrams-e18057675384-1560w.webp",
+              "width": 1560,
+              "height": 745,
+              "bytes": 33520,
+              "type": "image/webp"
+            }
+          ],
+          "bytes": 59390
+        }
+      ]
+    },
+    {
+      "id": "dashboard-toggle-cover-stop",
+      "title": "A second tap can stop a moving blind",
+      "dek": "Cards configured with Toggle follow the device’s own action, including single-button gates.",
+      "body": [
+        "A dashboard button can do more than guess whether to send open or close. Home Assistant cards call the device type’s Toggle action, allowing a moving cover or valve to stop when it supports stopping, or otherwise reverse direction.",
+        "A partly open cover or valve moves opposite its last direction. ESPHome covers with a custom toggle action can receive that action from cards too, with Core support identified for 2027.1. Valve tiles use Toggle by default; covers change only where that action is selected.",
+        "Controls that explicitly set a state are unchanged. An action configured manually for a device that only supports one direction can fail rather than act as a one-way button; the visual editor does not offer Toggle for those devices."
+      ],
+      "kind": "daily",
+      "placement": "feature",
+      "score": 88,
+      "contributors": [
+        "felipecrs"
+      ],
+      "contributorProfiles": [
+        {
+          "login": "felipecrs",
+          "name": "Felipe Santos",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/29582865?v=4",
+          "profileUrl": "https://github.com/felipecrs"
+        }
+      ],
+      "reviewers": [
+        "piitaya"
+      ],
+      "approvers": [
+        "piitaya"
+      ],
+      "reviewerProfiles": [
+        {
+          "login": "piitaya",
+          "name": "Paul Bottein",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/5878303?v=4",
+          "profileUrl": "https://github.com/piitaya"
+        }
+      ],
+      "topics": [
+        "Home Assistant"
+      ],
+      "pullRequests": [
+        {
+          "id": "5612748733",
+          "title": "Call each domain's own toggle action from dashboard cards",
+          "url": "https://github.com/home-assistant/frontend/pull/56381",
+          "repository": "home-assistant/frontend"
+        }
+      ],
+      "externalSources": [],
+      "media": []
+    },
+    {
+      "id": "find-unassigned-items",
+      "title": "Find the devices and automations you have not labelled",
+      "dek": "New “No …” filters identify missing categories, device links and voice exposure.",
+      "body": [
+        "A long list can hide the few items that still need organising. Home Assistant’s overview filters gain choices for entries with no label, category, device, device class, voice assistant or blueprint, where those fields apply.",
+        "For example, the Entities page can show readings without a linked device, while Automations and Scripts can show items without a category or blueprint. These choices can be combined with ordinary filter values and remain in saved links. Finding automations, scripts or scenes with no related device is separate work and is not included."
+      ],
+      "kind": "daily",
+      "placement": "brief",
+      "score": 87,
+      "contributors": [
+        "lexpostma"
+      ],
+      "contributorProfiles": [
+        {
+          "login": "lexpostma",
+          "name": "Lex Postma",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/7419685?v=4",
+          "profileUrl": "https://github.com/lexpostma"
+        }
+      ],
+      "reviewers": [
+        "wendevlin",
+        "frenck"
+      ],
+      "approvers": [
+        "wendevlin",
+        "frenck"
+      ],
+      "reviewerProfiles": [
+        {
+          "login": "wendevlin",
+          "name": "Wendelin",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/12148533?v=4",
+          "profileUrl": "https://github.com/wendevlin"
+        },
+        {
+          "login": "frenck",
+          "name": "Franck Nijhof",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/195327?v=4",
+          "profileUrl": "https://github.com/frenck"
+        }
+      ],
+      "topics": [
+        "Home Assistant"
+      ],
+      "pullRequests": [
+        {
+          "id": "5397949955",
+          "title": "Add \"No …\" options to filters",
+          "url": "https://github.com/home-assistant/frontend/pull/56026",
+          "repository": "home-assistant/frontend"
+        },
+        {
+          "id": "5410531369",
+          "title": "Document the No … options in the filters",
+          "url": "https://github.com/home-assistant/home-assistant.io/pull/50909",
+          "repository": "home-assistant/home-assistant.io"
+        }
+      ],
+      "externalSources": [],
+      "media": []
+    },
+    {
+      "id": "music-assistant-unavailable-song-fallback",
+      "title": "A missing song can play from another connected service",
+      "dek": "Playlist and album playback can look for a matching copy when the original catalogue will not play it.",
+      "body": [
+        "A track may remain in a playlist even after its service blocks it in your country or account tier. Instead of dropping that entry immediately, playback can keep it queued when a copy might exist in the library or another connected music service.",
+        "When its turn arrives, the player tries the library first, then a strict match on another service. A successful match is remembered without adding the song to the library. The same approach covers playing an album directly.",
+        "This is a fallback for catalogue availability, not a promise to route around temporary service outages. It also does not apply to every way of expanding a large artist, genre or folder selection."
+      ],
+      "kind": "daily",
+      "placement": "brief",
+      "score": 87,
+      "contributors": [
+        "marcelveldt"
+      ],
+      "contributorProfiles": [
+        {
+          "login": "marcelveldt",
+          "name": "Marcel van der Veldt",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/6389780?v=4",
+          "profileUrl": "https://github.com/marcelveldt"
+        }
+      ],
+      "reviewers": [],
+      "approvers": [],
+      "reviewerProfiles": [],
+      "topics": [
+        "Music Assistant"
+      ],
+      "pullRequests": [
+        {
+          "id": "5625215426",
+          "title": "Play playlist songs from your other music services when their own service cannot play them",
+          "url": "https://github.com/music-assistant/server/pull/8475",
+          "repository": "music-assistant/server"
+        },
+        {
+          "id": "5625217451",
+          "title": "Play an album from your other music services when its own service cannot play it",
+          "url": "https://github.com/music-assistant/server/pull/8476",
+          "repository": "music-assistant/server"
+        }
+      ],
+      "externalSources": [],
+      "media": []
+    },
+    {
+      "id": "time-settings-on-dashboard-tiles",
+      "title": "Set an alarm time directly on its dashboard tile",
+      "dek": "The hour and minute controls preserve an existing date and follow your preferred clock format.",
+      "body": [
+        "Changing a scheduled time need not open an entity’s details dialog. A Set time feature adds hour and minute choices to a Home Assistant tile, with AM and PM where a twelve-hour clock is used.",
+        "The feature supports time entities and date-and-time helpers. When a date is present, changing the clock time leaves it alone. The card normally follows the user’s preferred format, but its editor can choose twelve or twenty-four hours; unavailable or unknown values disable the control."
+      ],
+      "kind": "daily",
+      "placement": "brief",
+      "score": 84,
+      "contributors": [
+        "timmo001"
+      ],
+      "contributorProfiles": [
+        {
+          "login": "timmo001",
+          "name": "Aidan Timson",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/28114703?v=4",
+          "profileUrl": "https://github.com/timmo001"
+        }
+      ],
+      "reviewers": [
+        "MindFreeze",
+        "frenck"
+      ],
+      "approvers": [
+        "MindFreeze",
+        "frenck"
+      ],
+      "reviewerProfiles": [
+        {
+          "login": "MindFreeze",
+          "name": "Petar Petrov",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/5219205?v=4",
+          "profileUrl": "https://github.com/MindFreeze"
+        },
+        {
+          "login": "frenck",
+          "name": "Franck Nijhof",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/195327?v=4",
+          "profileUrl": "https://github.com/frenck"
+        }
+      ],
+      "topics": [
+        "Home Assistant"
+      ],
+      "pullRequests": [
+        {
+          "id": "5587532265",
+          "title": "Add time card feature",
+          "url": "https://github.com/home-assistant/frontend/pull/56316",
+          "repository": "home-assistant/frontend"
+        },
+        {
+          "id": "5587568759",
+          "title": "Add time card feature",
+          "url": "https://github.com/home-assistant/home-assistant.io/pull/51401",
+          "repository": "home-assistant/home-assistant.io"
+        },
+        {
+          "id": "5587744171",
+          "title": "Add a shared 12 or 24 hour time format selector",
+          "url": "https://github.com/home-assistant/frontend/pull/56320",
+          "repository": "home-assistant/frontend"
+        }
+      ],
+      "externalSources": [],
+      "media": []
+    },
+    {
+      "id": "voice-timer-ringing-switch",
+      "title": "Silence a ringing timer from Home Assistant",
+      "dek": "Voice Preview Edition exposes the alarm as a switch that can also start ringing.",
+      "body": [
+        "A timer sounding in another room can be stopped from Home Assistant. Voice Preview Edition exposes a Timer ringing switch linked to the same state as the device’s stop command and centre button; turning it on starts the sound even if no countdown has finished.",
+        "Each new ring also gets its own 15-minute automatic stop. Previously, stopping one alarm and starting another could leave the first alarm’s timeout running, cutting the second one short. Michael Hansen tested the change on a Voice Preview Edition."
+      ],
+      "kind": "daily",
+      "placement": "feature",
+      "score": 84,
+      "contributors": [
+        "synesthesiam"
+      ],
+      "contributorProfiles": [
+        {
+          "login": "synesthesiam",
+          "name": "Michael Hansen",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/2743976?v=4",
+          "profileUrl": "https://github.com/synesthesiam"
+        }
+      ],
+      "reviewers": [
+        "kahrendt"
+      ],
+      "approvers": [
+        "kahrendt"
+      ],
+      "reviewerProfiles": [
+        {
+          "login": "kahrendt",
+          "name": "Kevin Ahrendt",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/1688493?v=4",
+          "profileUrl": "https://github.com/kahrendt"
+        }
+      ],
+      "topics": [
+        "Voice"
+      ],
+      "pullRequests": [
+        {
+          "id": "5610999209",
+          "title": "Expose the timer ringing switch to Home Assistant",
+          "url": "https://github.com/esphome/home-assistant-voice-pe/pull/677",
+          "repository": "esphome/home-assistant-voice-pe"
+        }
+      ],
+      "externalSources": [],
+      "media": []
+    },
+    {
+      "id": "music-assistant-compressed-lossless-controls",
+      "title": "Lossless playback needs less bandwidth without losing the controls",
+      "dek": "Sonos adopts compressed audio by default for unsaved quality settings; Cast keeps its existing choice.",
+      "body": [
+        "Keeping all the sound information while shrinking the stream no longer means giving up the speaker’s own pause and seek buttons. Music Assistant sends FLAC, a compressed lossless format, in short segments to Sonos and Cast receivers. Sonos also retains smooth track changes and group-leader handover.",
+        "Sonos uses this option when no quality preference was saved. Cast keeps its compressed MP3 default; its lossless compressed option is limited to 16-bit, 48 kHz sound. Higher-resolution output still uses uncompressed WAV. Sonos live sources keep WAV by default, because the compressed option adds delay; mixed groups containing Sonos also retain WAV."
+      ],
+      "kind": "daily",
+      "placement": "brief",
+      "score": 84,
+      "contributors": [
+        "marcelveldt"
+      ],
+      "contributorProfiles": [
+        {
+          "login": "marcelveldt",
+          "name": "Marcel van der Veldt",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/6389780?v=4",
+          "profileUrl": "https://github.com/marcelveldt"
+        }
+      ],
+      "reviewers": [],
+      "approvers": [],
+      "reviewerProfiles": [],
+      "topics": [
+        "Music Assistant"
+      ],
+      "pullRequests": [
+        {
+          "id": "5634638606",
+          "title": "Sonos: lossless FLAC that can pause, seek and play gapless",
+          "url": "https://github.com/music-assistant/server/pull/8504",
+          "repository": "music-assistant/server"
+        },
+        {
+          "id": "5638186996",
+          "title": "Google Cast: lossless FLAC that can pause and seek",
+          "url": "https://github.com/music-assistant/server/pull/8519",
+          "repository": "music-assistant/server"
+        }
+      ],
+      "externalSources": [],
+      "media": []
+    },
+    {
+      "id": "music-assistant-sendspin-portable-speaker-sets",
+      "title": "Keep a stereo pair together when its server changes",
+      "dek": "Compatible speakers remember their set name and channel, and another server can recognize the arrangement.",
+      "body": [
+        "A left speaker, right speaker and optional subwoofer no longer have to be a relationship known only to one server. Sendspin sets can write their name and channel assignments to speakers that support the feature.",
+        "Another Music Assistant server can recognize those saved assignments and present the set as one player. A missing partner can operate alone, and a returning subwoofer can join the matching set. Removing a speaker clears its saved assignment, including when it next reconnects.",
+        "The behavior depends on speaker support. Unknown channel layouts are not guessed into a new set, and safeguards keep two servers from continually overwriting each other’s configuration."
+      ],
+      "kind": "daily",
+      "placement": "brief",
+      "score": 83,
+      "contributors": [
+        "marcelveldt"
+      ],
+      "contributorProfiles": [
+        {
+          "login": "marcelveldt",
+          "name": "Marcel van der Veldt",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/6389780?v=4",
+          "profileUrl": "https://github.com/marcelveldt"
+        }
+      ],
+      "reviewers": [],
+      "approvers": [],
+      "reviewerProfiles": [],
+      "topics": [
+        "Music Assistant"
+      ],
+      "pullRequests": [
+        {
+          "id": "5616028356",
+          "title": "Sendspin speakers remember the set they belong to",
+          "url": "https://github.com/music-assistant/server/pull/8457",
+          "repository": "music-assistant/server"
+        },
+        {
+          "id": "5616028978",
+          "title": "Sendspin sets that were made elsewhere appear as one player",
+          "url": "https://github.com/music-assistant/server/pull/8458",
+          "repository": "music-assistant/server"
+        }
+      ],
+      "externalSources": [],
+      "media": []
+    },
+    {
+      "id": "lutron-invalid-trigger-isolation",
+      "title": "One malformed keypad trigger need not stop every automation",
+      "dek": "Lutron Caséta reports the missing field while accepting valid button names supplied by the bridge.",
+      "body": [
+        "A Lutron Caséta device trigger missing its button subtype could prevent the whole automation integration from starting. The corrected validation rejects the affected automation with a normal missing-field message instead of stopping all automations.",
+        "Keypad buttons are also checked against the bridge’s actual button names rather than a fixed list for Pico remotes. This lets valid keypad triggers pass while still rejecting buttons that do not belong to the device."
+      ],
+      "kind": "daily",
+      "placement": "brief",
+      "score": 82,
+      "contributors": [
+        "emontnemery"
+      ],
+      "contributorProfiles": [
+        {
+          "login": "emontnemery",
+          "name": "Erik Montnemery",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/14281572?v=4",
+          "profileUrl": "https://github.com/emontnemery"
+        }
+      ],
+      "reviewers": [
+        "abmantis"
+      ],
+      "approvers": [
+        "abmantis"
+      ],
+      "reviewerProfiles": [
+        {
+          "login": "abmantis",
+          "name": "Abílio Costa",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/974569?v=4",
+          "profileUrl": "https://github.com/abmantis"
+        }
+      ],
+      "topics": [
+        "Home Assistant"
+      ],
+      "pullRequests": [
+        {
+          "id": "5613707054",
+          "title": "Fix validation of Lutron Caseta device triggers",
+          "url": "https://github.com/home-assistant/core/pull/196165",
+          "repository": "home-assistant/core"
+        }
+      ],
+      "externalSources": [],
+      "media": []
+    },
+    {
+      "id": "mac-locked-screen-sleep",
+      "title": "A locked Mac can go to sleep again",
+      "dek": "The companion app no longer holds an unnecessary background activity open.",
+      "body": [
+        "Locking the screen could leave a Mac unable to sleep automatically while the Home Assistant app was running. A database operation held an activity that macOS did not expire until the screen was unlocked.",
+        "That protection is needed for iPhone app suspension, but not on the Mac. Skipping it on macOS removes this cause of blocked idle sleep."
+      ],
+      "kind": "daily",
+      "placement": "brief",
+      "score": 82,
+      "contributors": [
+        "bgoncal"
+      ],
+      "contributorProfiles": [
+        {
+          "login": "bgoncal",
+          "name": "Bruno Pantaleão Gonçalves",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/5808343?v=4",
+          "profileUrl": "https://github.com/bgoncal"
+        }
+      ],
+      "reviewers": [],
+      "approvers": [],
+      "reviewerProfiles": [],
+      "topics": [
+        "Home Assistant"
+      ],
+      "pullRequests": [
+        {
+          "id": "5625902580",
+          "title": "Fix Mac not sleeping while the screen is locked",
+          "url": "https://github.com/home-assistant/iOS/pull/6362",
+          "repository": "home-assistant/iOS"
+        }
+      ],
+      "externalSources": [],
+      "media": []
+    },
+    {
+      "id": "dialog-keyboard-focus-return",
+      "title": "Close a dialog without losing your place",
+      "dek": "Keyboard and screen-reader navigation returns to the opening control, including after linked setup dialogs.",
+      "body": [
+        "Closing a dialog could leave keyboard focus on the page itself, forcing someone using a keyboard or screen reader to find their place again. Home Assistant returns focus to the control that opened it.",
+        "The return path also follows dialogs that open other dialogs. For example, an integration setup followed by an error can return to Add integration instead of losing the starting point. A failed follow-up dialog no longer prevents that return."
+      ],
+      "kind": "daily",
+      "placement": "brief",
+      "score": 82,
+      "contributors": [
+        "wendevlin"
+      ],
+      "contributorProfiles": [
+        {
+          "login": "wendevlin",
+          "name": "Wendelin",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/12148533?v=4",
+          "profileUrl": "https://github.com/wendevlin"
+        }
+      ],
+      "reviewers": [
+        "MindFreeze"
+      ],
+      "approvers": [
+        "MindFreeze"
+      ],
+      "reviewerProfiles": [
+        {
+          "login": "MindFreeze",
+          "name": "Petar Petrov",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/5219205?v=4",
+          "profileUrl": "https://github.com/MindFreeze"
+        }
+      ],
+      "topics": [
+        "Home Assistant"
+      ],
+      "pullRequests": [
+        {
+          "id": "5627590458",
+          "title": "Return the focus to the opener after a dialog closes",
+          "url": "https://github.com/home-assistant/frontend/pull/56426",
+          "repository": "home-assistant/frontend"
+        }
+      ],
+      "externalSources": [],
+      "media": []
+    },
+    {
+      "id": "mqtt-burst-memory-cap",
+      "title": "A rush of messages should not restart a small device",
+      "dek": "ESP8266 and LibreTiny boards discard excess traffic before it exhausts their memory.",
+      "body": [
+        "A burst of MQTT commands can make a small device run out of working memory and restart. ESPHome reduces the memory needed for each incoming message and limits how many can wait on ESP8266 and LibreTiny boards; MQTT is the messaging system used to carry readings and commands.",
+        "At most 31 messages can be in progress at once. Traffic above that limit is dropped and counted in a warning, so this protects the device without guaranteeing every command arrives. Subscriptions are paced to make room for saved messages delivered when a connection starts.",
+        "Configurations allowing individual messages larger than 65,535 bytes must lower that limit. The normal defaults are unchanged. Bench testing had exposed repeated memory-related resets under extreme message bursts, rather than ordinary traffic."
+      ],
+      "kind": "daily",
+      "placement": "brief",
+      "score": 82,
+      "contributors": [
+        "bdraco"
+      ],
+      "contributorProfiles": [
+        {
+          "login": "bdraco",
+          "name": "J. Nick Koston",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/663432?v=4",
+          "profileUrl": "https://github.com/bdraco"
+        }
+      ],
+      "reviewers": [
+        "swoboda1337"
+      ],
+      "approvers": [
+        "swoboda1337"
+      ],
+      "reviewerProfiles": [
+        {
+          "login": "swoboda1337",
+          "name": "Jonathan Swoboda",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/154711427?v=4",
+          "profileUrl": "https://github.com/swoboda1337"
+        }
+      ],
+      "topics": [
+        "ESPHome"
+      ],
+      "pullRequests": [
+        {
+          "id": "5541881632",
+          "title": "[mqtt][mqtt_subscribe] Queue each received message in one allocation and pass it as StringRef",
+          "url": "https://github.com/esphome/esphome/pull/23444",
+          "repository": "esphome/esphome"
+        }
+      ],
+      "externalSources": [],
+      "media": []
+    },
+    {
+      "id": "bambu-print-control-buttons",
+      "title": "Pause a print from Home Assistant",
+      "dek": "Recent Bambu Lab firmware needs developer mode before these controls appear.",
+      "body": [
+        "A printer paused mid-job can be resumed without reaching for its own controls. Home Assistant adds pause, resume and stop buttons to Bambu Lab’s local connection, enabled only when the printer can perform the requested action.",
+        "The printer must accept commands, which recent firmware requires developer mode for. Enabling it later needs an integration reload before the buttons appear. The implementation was checked with a simulated client, not a physical printer."
+      ],
+      "kind": "daily",
+      "placement": "brief",
+      "score": 81,
+      "contributors": [
+        "joostlek"
+      ],
+      "contributorProfiles": [
+        {
+          "login": "joostlek",
+          "name": "Joost Lekkerkerker",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/7083755?v=4",
+          "profileUrl": "https://github.com/joostlek"
+        }
+      ],
+      "reviewers": [
+        "piitaya"
+      ],
+      "approvers": [
+        "piitaya"
+      ],
+      "reviewerProfiles": [
+        {
+          "login": "piitaya",
+          "name": "Paul Bottein",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/5878303?v=4",
+          "profileUrl": "https://github.com/piitaya"
+        }
+      ],
+      "topics": [
+        "Home Assistant"
+      ],
+      "pullRequests": [
+        {
+          "id": "5576059512",
+          "title": "Add button platform to Bambu Lab",
+          "url": "https://github.com/home-assistant/core/pull/195704",
+          "repository": "home-assistant/core"
+        }
+      ],
+      "externalSources": [],
+      "media": []
+    },
+    {
+      "id": "telldus-local-setup-restored",
+      "title": "Choose a local Telldus connection during setup",
+      "dek": "An optional host field restores a route lost in the November release.",
+      "body": [
+        "A new Telldus Live connection can use the device’s local interface again. Setup adds an optional host field after the earlier discovery and configuration-import paths disappeared.",
+        "Without those paths, every new connection since Home Assistant 2026.11.0 used the cloud interface. The field restores the choice when setting up a local connection."
+      ],
+      "kind": "daily",
+      "placement": "brief",
+      "score": 81,
+      "contributors": [
+        "gjohansson-ST"
+      ],
+      "contributorProfiles": [
+        {
+          "login": "gjohansson-ST",
+          "name": "G Johansson",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/62932417?v=4",
+          "profileUrl": "https://github.com/gjohansson-ST"
+        }
+      ],
+      "reviewers": [],
+      "approvers": [],
+      "reviewerProfiles": [],
+      "topics": [
+        "Home Assistant"
+      ],
+      "pullRequests": [
+        {
+          "id": "5634632541",
+          "title": "Allow setting up the Telldus Live local API again",
+          "url": "https://github.com/home-assistant/core/pull/196491",
+          "repository": "home-assistant/core"
+        }
+      ],
+      "externalSources": [],
+      "media": []
+    },
+    {
+      "id": "matter-command-response-secret-logs",
+      "title": "Troubleshooting replies stop exposing network passwords",
+      "dek": "The server and its TypeScript client hide sensitive fields, with other debug paths still outside the fix.",
+      "body": [
+        "A command response copied into a debug log can include a Wi-Fi password, a Thread network key or a device PIN. Matter.js Server and its TypeScript client hide fields marked secret in these responses, extending protection to a logging path outside the library’s earlier ordinary-log correction.",
+        "This does not make every log safe to share. Secret device settings and the Python client’s verbose messages remain outside this change. Non-secret lock identifiers and public keys remain visible for troubleshooting."
+      ],
+      "kind": "daily",
+      "placement": "brief",
+      "score": 81,
+      "contributors": [
+        "Apollon77"
+      ],
+      "contributorProfiles": [
+        {
+          "login": "Apollon77",
+          "name": "Ingo Fischer",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/11976694?v=4",
+          "profileUrl": "https://github.com/Apollon77"
+        }
+      ],
+      "reviewers": [],
+      "approvers": [],
+      "reviewerProfiles": [],
+      "topics": [
+        "Matter.js"
+      ],
+      "pullRequests": [
+        {
+          "id": "5632728337",
+          "title": "fix: mask secrets in command responses in the debug logs",
+          "url": "https://github.com/matter-js/matterjs-server/pull/1360",
+          "repository": "matter-js/matterjs-server"
+        }
+      ],
+      "externalSources": [],
+      "media": []
+    },
+    {
+      "id": "selected-music-player-group-routing",
+      "title": "Playing to one speaker can leave its group behind",
+      "dek": "The player’s override setting applies to Play Media; queue additions still belong to the group.",
+      "body": [
+        "Sending music to a particular Music Assistant player from Home Assistant could replace the whole group’s playback even when that player was set to override its group. The integration identifies the selected speaker so the server can respect that setting.",
+        "With the setting enabled, playing or replacing music addresses that player alone, while Add and Play next still affect the group’s queue. This needs the server support identified for Music Assistant 2.11; older servers keep the existing routing."
+      ],
+      "kind": "daily",
+      "placement": "brief",
+      "score": 80,
+      "contributors": [
+        "marcelveldt"
+      ],
+      "contributorProfiles": [
+        {
+          "login": "marcelveldt",
+          "name": "Marcel van der Veldt",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/6389780?v=4",
+          "profileUrl": "https://github.com/marcelveldt"
+        }
+      ],
+      "reviewers": [],
+      "approvers": [],
+      "reviewerProfiles": [],
+      "topics": [
+        "Music Assistant",
+        "Home Assistant"
+      ],
+      "pullRequests": [
+        {
+          "id": "5255881123",
+          "title": "Play media on the selected Music Assistant player when it is in a group",
+          "url": "https://github.com/home-assistant/core/pull/192013",
+          "repository": "home-assistant/core"
+        }
+      ],
+      "externalSources": [],
+      "media": []
+    },
+    {
+      "id": "bluetooth-discovery-missing-controls",
+      "title": "More Bluetooth functions make it through discovery",
+      "dek": "A warning identifies devices that still exceed the ESP32’s expanded discovery allowance.",
+      "body": [
+        "A Bluetooth device can connect successfully while some of its controls or notifications remain missing. ESPHome’s ESP32 discovery could silently drop those functions when a device exposed more entries than its temporary list could hold.",
+        "The discovery allowance rises from 40 entries to 50, covering the reported device that needed 43. Makers can raise max_discovered_characteristics, the limit on functions found during setup, if a warning reports missing entries. The change applies to ESP32 Bluetooth proxies and devices connecting directly; the extra memory is needed only while discovering their functions."
+      ],
+      "kind": "daily",
+      "placement": "brief",
+      "score": 80,
+      "contributors": [
+        "bdraco"
+      ],
+      "contributorProfiles": [
+        {
+          "login": "bdraco",
+          "name": "J. Nick Koston",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/663432?v=4",
+          "profileUrl": "https://github.com/bdraco"
+        }
+      ],
+      "reviewers": [
+        "swoboda1337"
+      ],
+      "approvers": [
+        "swoboda1337"
+      ],
+      "reviewerProfiles": [
+        {
+          "login": "swoboda1337",
+          "name": "Jonathan Swoboda",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/154711427?v=4",
+          "profileUrl": "https://github.com/swoboda1337"
+        }
+      ],
+      "topics": [
+        "ESPHome"
+      ],
+      "pullRequests": [
+        {
+          "id": "5617347980",
+          "title": "[esp32_ble][bluetooth_connection][esp32_ble_client] Raise the discovery characteristic limit and warn when characteristics are dropped",
+          "url": "https://github.com/esphome/esphome/pull/23742",
+          "repository": "esphome/esphome"
+        },
+        {
+          "id": "5617380999",
+          "title": "[esp32_ble] Document max_discovered_characteristics",
+          "url": "https://github.com/esphome/esphome.io/pull/8345",
+          "repository": "esphome/esphome.io"
+        }
+      ],
+      "externalSources": [],
+      "media": []
+    },
+    {
+      "id": "tapo-camera-preset-buttons",
+      "title": "Point a camera at a saved view with one button",
+      "dek": "Tapo presets added later appear automatically; renaming one still needs a reload.",
+      "body": [
+        "A saved camera position such as Door gets its own Go to preset button in Home Assistant. Pressing it moves a supported TP-Link camera to the position already stored in the Tapo app.",
+        "New presets gain buttons without reloading the integration. Deleting a preset makes its button unavailable, while a changed name is picked up after a reload. Cameras without pan-and-tilt support or saved presets receive no buttons.",
+        "Wojciech Guziak accompanies the controls with a first contribution to Home Assistant’s documentation repository."
+      ],
+      "kind": "daily",
+      "placement": "brief",
+      "score": 79,
+      "contributors": [
+        "mrwogu"
+      ],
+      "contributorProfiles": [
+        {
+          "login": "mrwogu",
+          "name": "Wojciech Guziak",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/2917861?v=4",
+          "profileUrl": "https://github.com/mrwogu"
+        }
+      ],
+      "reviewers": [
+        "joostlek",
+        "rytilahti"
+      ],
+      "approvers": [
+        "joostlek",
+        "rytilahti"
+      ],
+      "reviewerProfiles": [
+        {
+          "login": "joostlek",
+          "name": "Joost Lekkerkerker",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/7083755?v=4",
+          "profileUrl": "https://github.com/joostlek"
+        },
+        {
+          "login": "rytilahti",
+          "name": "Teemu R.",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/3705853?v=4",
+          "profileUrl": "https://github.com/rytilahti"
+        }
+      ],
+      "topics": [
+        "Home Assistant"
+      ],
+      "pullRequests": [
+        {
+          "id": "4822493352",
+          "title": "Add PTZ preset buttons to TP-Link",
+          "url": "https://github.com/home-assistant/core/pull/185884",
+          "repository": "home-assistant/core"
+        },
+        {
+          "id": "4822778269",
+          "title": "Document PTZ preset buttons for TP-Link",
+          "url": "https://github.com/home-assistant/home-assistant.io/pull/49089",
+          "repository": "home-assistant/home-assistant.io"
+        }
+      ],
+      "externalSources": [],
+      "media": []
+    },
+    {
+      "id": "android-biometric-retry",
+      "title": "A missed fingerprint need not close the app",
+      "dek": "Retryable scans stay open in the app, settings and widget authentication.",
+      "body": [
+        "A fingerprint or face scan that fails once should allow another attempt. The Android companion app distinguishes that retryable result from a fatal authentication error, keeping the screen open instead of exiting.",
+        "The change also applies when opening settings or authenticating a widget action. Cancellation and hard authentication errors keep their previous behaviour."
+      ],
+      "kind": "daily",
+      "placement": "brief",
+      "score": 78,
+      "contributors": [
+        "chesh-ire"
+      ],
+      "contributorProfiles": [
+        {
+          "login": "chesh-ire",
+          "name": "Shaarvari",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/126002367?v=4",
+          "profileUrl": "https://github.com/chesh-ire"
+        }
+      ],
+      "reviewers": [
+        "jpelgrom",
+        "TimoPtr"
+      ],
+      "approvers": [
+        "jpelgrom",
+        "TimoPtr"
+      ],
+      "reviewerProfiles": [
+        {
+          "login": "jpelgrom",
+          "name": "Joris Pelgröm",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/8148535?v=4",
+          "profileUrl": "https://github.com/jpelgrom"
+        },
+        {
+          "login": "TimoPtr",
+          "name": "Timothy",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/6560631?v=4",
+          "profileUrl": "https://github.com/TimoPtr"
+        }
+      ],
+      "topics": [
+        "Home Assistant"
+      ],
+      "pullRequests": [
+        {
+          "id": "5505439724",
+          "title": "Don't close app on a failed biometric authentication attempt",
+          "url": "https://github.com/home-assistant/android/pull/7981",
+          "repository": "home-assistant/android"
+        }
+      ],
+      "externalSources": [],
+      "media": []
+    },
+    {
+      "id": "music-assistant-airplay-device-identity",
+      "title": "Identical network names should not send music to the wrong speaker",
+      "dek": "An identity check protects the saved AirPlay destination when several devices answer the same hostname.",
+      "body": [
+        "Two speakers can announce the same generic network name. A later reply then risks changing the saved address to the wrong device, sending audio elsewhere or producing a misleading password request.",
+        "Before replacing an AirPlay address, the player now checks the device identity. A mismatched reply cannot displace the known speaker. Devices that do not disclose this identity retain the previous fallback behavior."
+      ],
+      "kind": "daily",
+      "placement": "brief",
+      "score": 78,
+      "contributors": [
+        "marcelveldt"
+      ],
+      "contributorProfiles": [
+        {
+          "login": "marcelveldt",
+          "name": "Marcel van der Veldt",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/6389780?v=4",
+          "profileUrl": "https://github.com/marcelveldt"
+        }
+      ],
+      "reviewers": [],
+      "approvers": [],
+      "reviewerProfiles": [],
+      "topics": [
+        "Music Assistant"
+      ],
+      "pullRequests": [
+        {
+          "id": "5632798871",
+          "title": "Fix AirPlay audio going to the wrong speaker when two devices share a network name",
+          "url": "https://github.com/music-assistant/server/pull/8501",
+          "repository": "music-assistant/server"
+        }
+      ],
+      "externalSources": [],
+      "media": []
+    },
+    {
+      "id": "withings-older-measurements",
+      "title": "An old weigh-in survives a restart",
+      "dek": "Previously configured sensors can recover readings beyond the usual fourteen-day window.",
+      "body": [
+        "Going more than two weeks without weighing yourself could leave Withings measurements unknown every time Home Assistant restarted, even though the account still held them. Setup makes an extra request for enabled, previously registered measurement sensors that remain empty after the normal refresh.",
+        "That request covers the year before the usual fourteen-day window and keeps the newest reading for each missing measurement. It does not run when no values are missing. If it fails or no reading exists in that period, setup continues and the affected sensor remains unknown. Andreas makes a first contribution to Home Assistant Core with the correction, checked against an account whose seven scale readings returned after a restart."
+      ],
+      "kind": "daily",
+      "placement": "brief",
+      "score": 77,
+      "contributors": [
+        "somansch"
+      ],
+      "contributorProfiles": [
+        {
+          "login": "somansch",
+          "name": "Andreas",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/47367267?v=4",
+          "profileUrl": "https://github.com/somansch"
+        }
+      ],
+      "reviewers": [
+        "frenck"
+      ],
+      "approvers": [
+        "frenck"
+      ],
+      "reviewerProfiles": [
+        {
+          "login": "frenck",
+          "name": "Franck Nijhof",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/195327?v=4",
+          "profileUrl": "https://github.com/frenck"
+        }
+      ],
+      "topics": [
+        "Home Assistant"
+      ],
+      "pullRequests": [
+        {
+          "id": "5615194223",
+          "title": "Fetch older Withings readings for sensors without a value",
+          "url": "https://github.com/home-assistant/core/pull/196207",
+          "repository": "home-assistant/core"
+        }
+      ],
+      "externalSources": [],
+      "media": []
+    },
+    {
+      "id": "matter-light-scene-colour-timing",
+      "title": "A lighting scene recovers its colours at the intended pace",
+      "dek": "The correction affects products built with Matter.js; ordinary hue-only restoration remains limited.",
+      "body": [
+        "A saved scene could report success without changing a colour-temperature or certain colour lights. Where it did change the colour, a two-second transition could take 200 seconds. Matter.js restores the stored colour mode and corrects the transition units.",
+        "Recalling a scene also stops a colour movement that should no longer run. Unsupported scene modes still cannot be applied, and ordinary hue-and-saturation scenes still restore saturation without restoring hue. Products using the library need to adopt the correction."
+      ],
+      "kind": "daily",
+      "placement": "brief",
+      "score": 77,
+      "contributors": [
+        "Apollon77"
+      ],
+      "contributorProfiles": [
+        {
+          "login": "Apollon77",
+          "name": "Ingo Fischer",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/11976694?v=4",
+          "profileUrl": "https://github.com/Apollon77"
+        }
+      ],
+      "reviewers": [],
+      "approvers": [],
+      "reviewerProfiles": [],
+      "topics": [
+        "Matter.js"
+      ],
+      "pullRequests": [
+        {
+          "id": "5625317407",
+          "title": "fix(node): recall the color of a scene on every color light",
+          "url": "https://github.com/matter-js/matter.js/pull/5094",
+          "repository": "matter-js/matter.js"
+        }
+      ],
+      "externalSources": [],
+      "media": []
+    },
+    {
+      "id": "sunricher-panel-button-events",
+      "title": "Wall panels can distinguish a double press from a hold",
+      "dek": "Supported Sunricher DALI-2 models expose each physical button separately.",
+      "body": [
+        "A wall-panel button can trigger different automations for a single press, double press, the start of a hold and its release. Home Assistant adds button events for supported Sunricher DALI-2 panels with two, four, six or eight keys.",
+        "Rapid consecutive presses and hold-and-release pairs are recorded in order. The addition covers push-button panels, not the rotary-knob model."
+      ],
+      "kind": "daily",
+      "placement": "brief",
+      "score": 76,
+      "contributors": [
+        "niracler"
+      ],
+      "contributorProfiles": [
+        {
+          "login": "niracler",
+          "name": "Niracler",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/24842631?v=4",
+          "profileUrl": "https://github.com/niracler"
+        }
+      ],
+      "reviewers": [
+        "joostlek",
+        "frenck"
+      ],
+      "approvers": [
+        "joostlek",
+        "frenck"
+      ],
+      "reviewerProfiles": [
+        {
+          "login": "joostlek",
+          "name": "Joost Lekkerkerker",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/7083755?v=4",
+          "profileUrl": "https://github.com/joostlek"
+        },
+        {
+          "login": "frenck",
+          "name": "Franck Nijhof",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/195327?v=4",
+          "profileUrl": "https://github.com/frenck"
+        }
+      ],
+      "topics": [
+        "Home Assistant"
+      ],
+      "pullRequests": [
+        {
+          "id": "5563750814",
+          "title": "Add event platform for push-button panels to Sunricher DALI",
+          "url": "https://github.com/home-assistant/core/pull/195505",
+          "repository": "home-assistant/core"
+        },
+        {
+          "id": "5564427391",
+          "title": "Add push-button panel event documentation to sunricher_dali",
+          "url": "https://github.com/home-assistant/home-assistant.io/pull/51343",
+          "repository": "home-assistant/home-assistant.io"
+        }
+      ],
+      "externalSources": [],
+      "media": []
+    },
+    {
+      "id": "voice-repeat-last-response",
+      "title": "Missed the answer? Ask to hear it again",
+      "dek": "The experimental Voice Incubator remembers the last response separately for each satellite.",
+      "body": [
+        "“Repeat that” can replay the most recent answer, announcement or timer message on the satellite where you ask. The experimental Voice Incubator keeps that memory per device for the current app session.",
+        "Whole phrases such as “say that again” trigger the replay; a bare “repeat” keeps its music meaning. This does not interrupt a conversation while it is waiting for a yes-or-no answer. Translations beyond English still need native-speaker checking."
+      ],
+      "kind": "daily",
+      "placement": "brief",
+      "score": 76,
+      "contributors": [
+        "synesthesiam"
+      ],
+      "contributorProfiles": [
+        {
+          "login": "synesthesiam",
+          "name": "Michael Hansen",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/2743976?v=4",
+          "profileUrl": "https://github.com/synesthesiam"
+        }
+      ],
+      "reviewers": [],
+      "approvers": [],
+      "reviewerProfiles": [],
+      "topics": [
+        "Voice"
+      ],
+      "pullRequests": [
+        {
+          "id": "5634435863",
+          "title": "\"Repeat that\": the satellite says again what it said last (#45)",
+          "url": "https://github.com/OHF-Voice/voice-incubator/pull/51",
+          "repository": "OHF-Voice/voice-incubator"
+        }
+      ],
+      "externalSources": [],
+      "media": []
+    },
+    {
+      "id": "eufy-power-commands-restored",
+      "title": "Eufy lights respond to on and off again",
+      "dek": "A type mismatch introduced with the October release also affected switch commands.",
+      "body": [
+        "An on or off request could fail before reaching an Eufy light because the connection supplied a true-or-false value where the updated message library required a number. Home Assistant sends the expected values for light and switch power commands.",
+        "@jlclarkrx makes a first contribution to Home Assistant Core with the correction, verified on Eufy T1013 bulbs. Switch commands follow the same requirement, but no separate switch hardware test is reported."
+      ],
+      "kind": "daily",
+      "placement": "brief",
+      "score": 75,
+      "contributors": [
+        "jlclarkrx"
+      ],
+      "contributorProfiles": [
+        {
+          "login": "jlclarkrx",
+          "name": null,
+          "avatarUrl": "https://avatars.githubusercontent.com/u/57043958?v=4",
+          "profileUrl": "https://github.com/jlclarkrx"
+        }
+      ],
+      "reviewers": [
+        "joostlek"
+      ],
+      "approvers": [
+        "joostlek"
+      ],
+      "reviewerProfiles": [
+        {
+          "login": "joostlek",
+          "name": "Joost Lekkerkerker",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/7083755?v=4",
+          "profileUrl": "https://github.com/joostlek"
+        }
+      ],
+      "topics": [
+        "Home Assistant"
+      ],
+      "pullRequests": [
+        {
+          "id": "5616649911",
+          "title": "Fix eufy light and switch power state type for protobuf v7",
+          "url": "https://github.com/home-assistant/core/pull/196231",
+          "repository": "home-assistant/core"
+        }
+      ],
+      "externalSources": [],
+      "media": []
+    },
+    {
+      "id": "music-assistant-universal-group-stalled-member",
+      "title": "One stalled speaker no longer holds the whole group",
+      "dek": "A mixed-speaker group can continue after a member stops consuming audio, then bring it back to the live position.",
+      "body": [
+        "Pausing one Chromecast or DLNA member could eventually block every speaker in a universal group. A disconnected member could cause the same stall immediately, and stopping the group could hang too.",
+        "Music Assistant waits at most five seconds for a speaker that stops accepting audio, then lets the rest of its universal group play on. A returning speaker skips what it missed and rejoins the current position. If every member has stopped accepting audio, the group still waits so a paused session can resume where it was."
+      ],
+      "kind": "daily",
+      "placement": "brief",
+      "score": 73,
+      "contributors": [
+        "marcelveldt"
+      ],
+      "contributorProfiles": [
+        {
+          "login": "marcelveldt",
+          "name": "Marcel van der Veldt",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/6389780?v=4",
+          "profileUrl": "https://github.com/marcelveldt"
+        }
+      ],
+      "reviewers": [],
+      "approvers": [],
+      "reviewerProfiles": [],
+      "topics": [
+        "Music Assistant"
+      ],
+      "pullRequests": [
+        {
+          "id": "5628253164",
+          "title": "Keep a universal group playing when a speaker in it is paused on the device or goes offline",
+          "url": "https://github.com/music-assistant/server/pull/8487",
+          "repository": "music-assistant/server"
+        }
+      ],
+      "externalSources": [],
+      "media": []
+    }
+  ],
+  "roadmapUpdates": [
+    {
+      "id": "infrared-radio-first-device-guidance",
+      "title": "A clearer next step for infrared remotes",
+      "summary": "Niels is shaping setup guidance that would show an ESPHome proxy’s infrared and radio capabilities and lead owners to compatible integrations. New device support is outside the proposal, and a fallback for unsupported remotes remains an open question.",
+      "sources": [
+        {
+          "id": "roadmap:PVTI_lADOCX3lqc4BTbD7zhOIW7c",
+          "title": "Guide people from plugging in an infrared and radio frequency proxy to controlling their first device",
+          "url": "https://github.com/OpenHomeFoundation/roadmap/issues/268",
+          "publisher": "Open Home Foundation Roadmap",
+          "publishedAt": "2026-12-03T14:08:06Z",
+          "kind": "roadmap",
+          "status": "Shaping",
+          "observedAt": "2026-12-04T05:02:27.809Z"
+        }
+      ]
+    },
+    {
+      "id": "device-database-public-launch-approved",
+      "title": "A plan to leave Preview is approved",
+      "summary": "The Device Database’s public-launch plan moves from Considering to Approved. Contributions, design and branding, and legal terms remain launch conditions; its Q1 2027 target is not a confirmed date.",
+      "sources": [
+        {
+          "id": "roadmap:PVTI_lADOCX3lqc4BTbD7zg_FAys",
+          "title": "Launch public version of the Device Database",
+          "url": "https://github.com/OpenHomeFoundation/roadmap/issues/256",
+          "publisher": "Open Home Foundation Roadmap",
+          "publishedAt": "2026-10-07T07:49:44Z",
+          "kind": "roadmap",
+          "status": "Approved",
+          "observedAt": "2026-12-04T05:02:27.809Z"
+        }
+      ]
+    },
+    {
+      "id": "matter17-server-after-spec-publication",
+      "title": "Server support follows the final Matter 1.7 specification",
+      "summary": "Ingo Fischer says a Matter server version with 1.7.0 support will be prepared after the specification is officially published. The opportunity remains in Building, without an announced software release date.",
+      "sources": [
+        {
+          "id": "roadmap:PVTI_lADOCX3lqc4BTbD7zgw04L4",
+          "title": "The Matter server implements the Matter 1.7 specification for the in-scope features",
+          "url": "https://github.com/OpenHomeFoundation/roadmap/issues/217",
+          "publisher": "Open Home Foundation Roadmap",
+          "publishedAt": "2026-06-25T12:12:21Z",
+          "kind": "roadmap",
+          "status": "Building",
+          "observedAt": "2026-12-04T05:02:27.809Z"
+        }
+      ]
+    }
+  ]
+}
