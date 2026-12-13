@@ -1,0 +1,1904 @@
+{
+  "date": "2026-12-13",
+  "generatedAt": "2026-12-13T05:07:18.924Z",
+  "windowStart": "2026-12-12T05:04:01.076Z",
+  "windowEnd": "2026-12-13T05:04:01.076Z",
+  "timezone": "Europe/Amsterdam",
+  "stats": {
+    "mergedPullRequests": 133,
+    "repositories": 26,
+    "contributors": 50,
+    "dependencyUpdates": 30,
+    "hacsNewIntegrations": 0
+  },
+  "lead": {
+    "id": "5792785819",
+    "title": "[espnow][esp32_wifi] Add long_range and data_rate options for Espressif Long Range",
+    "summary": "What does this implement/fix? Adds long range and data rate to espnow , so a device can send and receive Espressif Long Range (LR) frames, a slower radio mode with more range, without a lambda.",
+    "unlocks": "Unlocks: [espnow][esp32_wifi] Add long_range and data_rate options for Espressif Long Range.",
+    "url": "https://github.com/esphome/esphome/pull/24220",
+    "repository": "esphome/esphome",
+    "organization": "ESPHome",
+    "author": "Styx85",
+    "mergedAt": "2026-12-12T18:00:54Z",
+    "labels": [
+      "new-component",
+      "new-feature",
+      "component: wifi",
+      "has-tests",
+      "core",
+      "component: espnow",
+      "component: esp32_wifi"
+    ],
+    "kind": "feature",
+    "score": 69,
+    "additions": 460,
+    "deletions": 2,
+    "changedFiles": 20
+  },
+  "highlights": [
+    {
+      "id": "5786212367",
+      "title": "Add Live voice agent support to Google Assistant SDK",
+      "summary": "Add Live voice agent support ( ConversationEntityFeature.AUDIO INPUT ConversationEntityFeature.AUDIO OUTPUT ) to the Google Assistant SDK conversation entity using gassist text==0.2.1 's new…",
+      "unlocks": "Unlocks: Add Live voice agent support to Google Assistant SDK.",
+      "url": "https://github.com/home-assistant/core/pull/197949",
+      "repository": "home-assistant/core",
+      "organization": "Home Assistant",
+      "author": "tronikos",
+      "mergedAt": "2026-12-12T21:26:32Z",
+      "labels": [
+        "new-feature",
+        "has-tests",
+        "by-code-owner",
+        "quality scale: platinum",
+        "integration: google_assistant_sdk",
+        "top 200"
+      ],
+      "kind": "feature",
+      "score": 66.5,
+      "additions": 2187,
+      "deletions": 177,
+      "changedFiles": 6
+    },
+    {
+      "id": "5793283589",
+      "title": "Show Autoplay tracks in their own section below the queue",
+      "summary": "What does this implement/fix? Autoplay tracks now get their own section below your queue, the way other music apps show them.",
+      "url": "https://github.com/music-assistant/frontend/pull/3621",
+      "repository": "music-assistant/frontend",
+      "organization": "Music Assistant",
+      "author": "marcelveldt",
+      "mergedAt": "2026-12-12T16:48:49Z",
+      "labels": [
+        "enhancement"
+      ],
+      "kind": "platform",
+      "score": 62.4,
+      "additions": 716,
+      "deletions": 468,
+      "changedFiles": 16
+    },
+    {
+      "id": "5720694671",
+      "title": "[hdmi_cec] Add message decode feature",
+      "summary": "What does this implement/fix? Adds an optional decoder that prints each HDMI CEC message in plain words after its hex bytes in the debug log, which makes the protocol much easier to follow while setting a device up.",
+      "unlocks": "Unlocks: [hdmi_cec] Add message decode feature.",
+      "url": "https://github.com/esphome/esphome/pull/24033",
+      "repository": "esphome/esphome",
+      "organization": "ESPHome",
+      "author": "JosVanEijndhoven",
+      "mergedAt": "2026-12-12T20:59:13Z",
+      "labels": [
+        "new-feature",
+        "has-tests",
+        "core",
+        "by-code-owner",
+        "component: hdmi_cec"
+      ],
+      "kind": "feature",
+      "score": 62.2,
+      "additions": 917,
+      "deletions": 22,
+      "changedFiles": 9
+    },
+    {
+      "id": "5793059910",
+      "title": "Play the tracks you add before the Autoplay tracks",
+      "summary": "What does this implement/fix? With Autoplay on, a track you added landed behind the tracks Autoplay had already lined up (up to 25), so it could take an hour or more before it played.",
+      "unlocks": "Unlocks: Play the tracks you add before the Autoplay tracks.",
+      "url": "https://github.com/music-assistant/server/pull/8929",
+      "repository": "music-assistant/server",
+      "organization": "Music Assistant",
+      "author": "marcelveldt",
+      "mergedAt": "2026-12-12T16:36:46Z",
+      "labels": [
+        "enhancement",
+        "dependencies-reviewed"
+      ],
+      "kind": "feature",
+      "score": 61.2,
+      "additions": 709,
+      "deletions": 71,
+      "changedFiles": 15
+    }
+  ],
+  "briefs": [
+    {
+      "id": "5785218501",
+      "title": "Show fewer recommendation rows on the home screen by default",
+      "summary": "What does this implement/fix? Every recommendation row a provider offers showed up on everyone's home screen.",
+      "url": "https://github.com/music-assistant/server/pull/8918",
+      "repository": "music-assistant/server",
+      "organization": "Music Assistant",
+      "author": "marcelveldt",
+      "mergedAt": "2026-12-12T14:38:30Z",
+      "labels": [
+        "enhancement"
+      ],
+      "kind": "platform",
+      "score": 60.7,
+      "additions": 354,
+      "deletions": 18,
+      "changedFiles": 61
+    },
+    {
+      "id": "5783895689",
+      "title": "Remove import flow from `smtp` integration",
+      "summary": "Breaking change The SMTP integration can no longer be set up through YAML.",
+      "unlocks": "Unlocks: Remove import flow from `smtp` integration.",
+      "url": "https://github.com/home-assistant/core/pull/197932",
+      "repository": "home-assistant/core",
+      "organization": "Home Assistant",
+      "author": "tr4nt0r",
+      "mergedAt": "2026-12-12T09:58:39Z",
+      "labels": [
+        "breaking-change",
+        "integration: smtp",
+        "has-tests",
+        "by-code-owner",
+        "quality scale: platinum",
+        "top 200"
+      ],
+      "kind": "feature",
+      "score": 59.6,
+      "additions": 7,
+      "deletions": 348,
+      "changedFiles": 6
+    },
+    {
+      "id": "5800197000",
+      "title": "Add a virtual Google Cast receiver",
+      "summary": "The lab had no virtual player for the Cast provider, so a Cast change and the live source release of music assistant/server#8677 could only be checked on real speakers.",
+      "unlocks": "Unlocks: Add a virtual Google Cast receiver.",
+      "url": "https://github.com/music-assistant/end-to-end-test-lab/pull/64",
+      "repository": "music-assistant/end-to-end-test-lab",
+      "organization": "Music Assistant",
+      "author": "marcelveldt",
+      "mergedAt": "2026-12-13T04:17:01Z",
+      "labels": [
+        "enhancement"
+      ],
+      "kind": "feature",
+      "score": 58.8,
+      "additions": 1262,
+      "deletions": 164,
+      "changedFiles": 19
+    },
+    {
+      "id": "5782411749",
+      "title": "Fix inverted UniFi client Blocked switch",
+      "summary": "Breaking change The \"Blocked\" switch of UniFi clients was inverted: it was on while the client had network access and off while it was blocked.",
+      "unlocks": "Improves reliability around fix inverted UniFi client Blocked switch.",
+      "url": "https://github.com/home-assistant/core/pull/197923",
+      "repository": "home-assistant/core",
+      "organization": "Home Assistant",
+      "author": "giuliodali",
+      "mergedAt": "2026-12-12T14:42:46Z",
+      "labels": [
+        "breaking-change",
+        "small-pr",
+        "integration: unifi",
+        "has-tests",
+        "quality scale: silver",
+        "top 200",
+        "top 100"
+      ],
+      "kind": "fix",
+      "score": 55.5,
+      "additions": 17,
+      "deletions": 15,
+      "changedFiles": 4
+    },
+    {
+      "id": "4857035507",
+      "title": "[core] Drop unused return values from FINAL_VALIDATE_SCHEMA validators",
+      "summary": "What does this implement/fix? Validators assigned directly to FINAL VALIDATE SCHEMA now return nothing, since esphome/config.py ignores their return value, and a new CI check keeps new ones from returning config again.",
+      "url": "https://github.com/esphome/esphome/pull/20741",
+      "repository": "esphome/esphome",
+      "organization": "ESPHome",
+      "author": "jesserockz",
+      "mergedAt": "2026-12-12T21:44:20Z",
+      "labels": [
+        "has-tests",
+        "code-quality",
+        "by-code-owner",
+        "mega-pr"
+      ],
+      "kind": "platform",
+      "score": 54.6,
+      "additions": 203,
+      "deletions": 151,
+      "changedFiles": 61
+    },
+    {
+      "id": "5783689179",
+      "title": "[spi] Add the nRF52840 spi3 interface",
+      "summary": "What does this implement/fix? Add spi3 (SPIM3) as a second hardware SPI interface on the nRF52840.",
+      "unlocks": "Unlocks: [spi] Add the nRF52840 spi3 interface.",
+      "url": "https://github.com/esphome/esphome/pull/24204",
+      "repository": "esphome/esphome",
+      "organization": "ESPHome",
+      "author": "clydebarrow",
+      "mergedAt": "2026-12-12T19:04:40Z",
+      "labels": [
+        "new-feature",
+        "component: spi",
+        "has-tests",
+        "core",
+        "by-code-owner"
+      ],
+      "kind": "feature",
+      "score": 53.5,
+      "additions": 377,
+      "deletions": 30,
+      "changedFiles": 6
+    },
+    {
+      "id": "5555728583",
+      "title": "Add Axis virtual input switches",
+      "summary": "Adds a switch for each virtual input on an Axis device, using the virtual input API added to the axis library in v75 (Kane610/axis#884).",
+      "unlocks": "Unlocks: Add Axis virtual input switches.",
+      "url": "https://github.com/home-assistant/core/pull/195400",
+      "repository": "home-assistant/core",
+      "organization": "Home Assistant",
+      "author": "genestealer",
+      "mergedAt": "2026-12-12T16:56:16Z",
+      "labels": [
+        "integration: axis",
+        "small-pr",
+        "new-feature",
+        "has-tests",
+        "quality scale: no score"
+      ],
+      "kind": "feature",
+      "score": 53.5,
+      "additions": 131,
+      "deletions": 15,
+      "changedFiles": 4
+    },
+    {
+      "id": "5790734887",
+      "title": "[file] Write the log file from its own interval, with a sync_interval option",
+      "summary": "What does this implement/fix? The log file wrote each line to the file from inside the log callback, and synced the file every second.",
+      "unlocks": "Unlocks: [file] Write the log file from its own interval, with a sync_interval option.",
+      "url": "https://github.com/esphome/esphome/pull/24216",
+      "repository": "esphome/esphome",
+      "organization": "ESPHome",
+      "author": "clydebarrow",
+      "mergedAt": "2026-12-12T23:40:14Z",
+      "labels": [
+        "new-feature",
+        "has-tests",
+        "bugfix",
+        "component: file"
+      ],
+      "kind": "feature",
+      "score": 52.8,
+      "additions": 189,
+      "deletions": 77,
+      "changedFiles": 5
+    },
+    {
+      "id": "5792912522",
+      "title": "Confirm at the device that a power cycle switched its power",
+      "summary": "lab hw power cycle could report a device as back on while its socket never switched.",
+      "unlocks": "Unlocks: Confirm at the device that a power cycle switched its power.",
+      "url": "https://github.com/music-assistant/end-to-end-test-lab/pull/61",
+      "repository": "music-assistant/end-to-end-test-lab",
+      "organization": "Music Assistant",
+      "author": "marcelveldt",
+      "mergedAt": "2026-12-12T14:43:07Z",
+      "labels": [
+        "enhancement"
+      ],
+      "kind": "feature",
+      "score": 50,
+      "additions": 370,
+      "deletions": 25,
+      "changedFiles": 11
+    },
+    {
+      "id": "5799216614",
+      "title": "Check that a stop releases a live source and the Spotify Connect device",
+      "summary": "music assistant/server#8677 made a stop end the live HLS stream of a source, so Spotify Connect and other live sources are released at once on a speaker that gets its audio as HLS.",
+      "unlocks": "Unlocks: Check that a stop releases a live source and the Spotify Connect device.",
+      "url": "https://github.com/music-assistant/end-to-end-test-lab/pull/63",
+      "repository": "music-assistant/end-to-end-test-lab",
+      "organization": "Music Assistant",
+      "author": "marcelveldt",
+      "mergedAt": "2026-12-13T01:19:44Z",
+      "labels": [
+        "enhancement"
+      ],
+      "kind": "feature",
+      "score": 49.5,
+      "additions": 282,
+      "deletions": 57,
+      "changedFiles": 12
+    },
+    {
+      "id": "5785174746",
+      "title": "Turn Autoplay on by default",
+      "summary": "What does this implement/fix? Autoplay keeps the music going with similar tracks when the queue runs out, as most music apps do.",
+      "url": "https://github.com/music-assistant/server/pull/8917",
+      "repository": "music-assistant/server",
+      "organization": "Music Assistant",
+      "author": "marcelveldt",
+      "mergedAt": "2026-12-12T16:52:34Z",
+      "labels": [
+        "enhancement"
+      ],
+      "kind": "platform",
+      "score": 46.9,
+      "additions": 25,
+      "deletions": 4,
+      "changedFiles": 5
+    },
+    {
+      "id": "5725327299",
+      "title": "[bmi270] Add the legacy config file and choose the file in code generation [Part 1]",
+      "summary": "What does this implement/fix? Adds Bosch's second BMI270 config file (the \"legacy\" one, which has the tap features) and lets code generation choose the file per sensor, so the features added…",
+      "unlocks": "Unlocks: [bmi270] Add the legacy config file and choose the file in code generation [Part 1].",
+      "url": "https://github.com/esphome/esphome/pull/24037",
+      "repository": "esphome/esphome",
+      "organization": "ESPHome",
+      "author": "catthetech",
+      "mergedAt": "2026-12-12T16:24:54Z",
+      "labels": [
+        "has-tests",
+        "core",
+        "code-quality",
+        "component: bmi270"
+      ],
+      "kind": "feature",
+      "score": 46.9,
+      "additions": 553,
+      "deletions": 18,
+      "changedFiles": 8
+    },
+    {
+      "id": "5773034818",
+      "title": "Add missing player information to ListenBrainz scrobble reports",
+      "summary": "What does this implement/fix? Added additional info to the ListenBrainz scrobble events to identify the source of listening.",
+      "unlocks": "Unlocks: Add missing player information to ListenBrainz scrobble reports.",
+      "url": "https://github.com/music-assistant/server/pull/8899",
+      "repository": "music-assistant/server",
+      "organization": "Music Assistant",
+      "author": "Tommatheussen",
+      "mergedAt": "2026-12-12T19:08:04Z",
+      "labels": [
+        "enhancement"
+      ],
+      "kind": "feature",
+      "score": 46.8,
+      "additions": 26,
+      "deletions": 3,
+      "changedFiles": 2
+    },
+    {
+      "id": "5798539829",
+      "title": "Don't run commands from Snapcast, Sonos, Samsung WAM and MPD players as the user who connected them",
+      "summary": "What does this implement/fix? For four providers, the connection that carries a speaker's own commands could be started inside a user's command and keep that user for as long as it lived.",
+      "url": "https://github.com/music-assistant/server/pull/8952",
+      "repository": "music-assistant/server",
+      "organization": "Music Assistant",
+      "author": "marcelveldt",
+      "mergedAt": "2026-12-13T02:43:19Z",
+      "labels": [
+        "maintenance"
+      ],
+      "kind": "platform",
+      "score": 46.4,
+      "additions": 167,
+      "deletions": 13,
+      "changedFiles": 8
+    },
+    {
+      "id": "5795564479",
+      "title": "Start an Endless Mix right away while a music service is rate limited",
+      "summary": "What does this implement/fix? While Spotify rate limits Music Assistant's shared Spotify app, an Endless Mix of a track took 3 to 5 minutes to start.",
+      "url": "https://github.com/music-assistant/server/pull/8938",
+      "repository": "music-assistant/server",
+      "organization": "Music Assistant",
+      "author": "marcelveldt",
+      "mergedAt": "2026-12-12T19:24:36Z",
+      "labels": [
+        "bugfix"
+      ],
+      "kind": "platform",
+      "score": 43.8,
+      "additions": 392,
+      "deletions": 6,
+      "changedFiles": 5
+    },
+    {
+      "id": "5795091489",
+      "title": "Show album and track versions even when one music service fails",
+      "summary": "What does this implement/fix? Opening the versions of an album failed with an error when any one connected music service failed to search, for example QQ Music after it changed its search response.",
+      "url": "https://github.com/music-assistant/server/pull/8935",
+      "repository": "music-assistant/server",
+      "organization": "Music Assistant",
+      "author": "marcelveldt",
+      "mergedAt": "2026-12-12T18:30:26Z",
+      "labels": [
+        "bugfix"
+      ],
+      "kind": "platform",
+      "score": 41.2,
+      "additions": 159,
+      "deletions": 70,
+      "changedFiles": 8
+    },
+    {
+      "id": "5795505428",
+      "title": "fix(node): keep behavior state available until disposal is complete",
+      "summary": "When an endpoint closed, its behaviors lost access to their state before [Symbol.asyncDispose] ran.",
+      "unlocks": "Improves reliability around keep behavior state available until disposal is complete.",
+      "url": "https://github.com/matter-js/matter.js/pull/5153",
+      "repository": "matter-js/matter.js",
+      "organization": "Matter.js",
+      "author": "Apollon77",
+      "mergedAt": "2026-12-12T22:58:17Z",
+      "labels": [],
+      "kind": "fix",
+      "score": 41.1,
+      "additions": 673,
+      "deletions": 198,
+      "changedFiles": 13
+    },
+    {
+      "id": "5798538754",
+      "title": "Don't run background work as the user who triggered it",
+      "summary": "What does this implement/fix? Work the server starts by itself kept the identity of the user whose action happened to start it.",
+      "url": "https://github.com/music-assistant/server/pull/8951",
+      "repository": "music-assistant/server",
+      "organization": "Music Assistant",
+      "author": "marcelveldt",
+      "mergedAt": "2026-12-13T01:42:34Z",
+      "labels": [
+        "maintenance"
+      ],
+      "kind": "platform",
+      "score": 40.9,
+      "additions": 306,
+      "deletions": 28,
+      "changedFiles": 9
+    }
+  ],
+  "dependencies": [
+    {
+      "title": "Hold Terraform and HashiCorp updates in Renovate",
+      "url": "https://github.com/home-assistant/deployments/pull/153",
+      "repository": "home-assistant/deployments",
+      "author": "djwmarcx"
+    },
+    {
+      "title": "Bump yeelight to 0.7.17",
+      "url": "https://github.com/home-assistant/core/pull/198038",
+      "repository": "home-assistant/core",
+      "author": "dbuezas"
+    },
+    {
+      "title": "Bump voip-utils to 0.7.0",
+      "url": "https://github.com/home-assistant/core/pull/198021",
+      "repository": "home-assistant/core",
+      "author": "balloob"
+    },
+    {
+      "title": "Update emulator-wtf/actions action to v1.2.7",
+      "url": "https://github.com/home-assistant/android/pull/8099",
+      "repository": "home-assistant/android",
+      "author": "renovate[bot]"
+    },
+    {
+      "title": "Update github/codeql-action action to v4.39.6",
+      "url": "https://github.com/home-assistant/android/pull/8100",
+      "repository": "home-assistant/android",
+      "author": "renovate[bot]"
+    },
+    {
+      "title": "Bump volvocarsapi to v0.7.0",
+      "url": "https://github.com/home-assistant/core/pull/198010",
+      "repository": "home-assistant/core",
+      "author": "thomasddn"
+    },
+    {
+      "title": "Bump meteoalarmapi to 0.11.0",
+      "url": "https://github.com/home-assistant/core/pull/197941",
+      "repository": "home-assistant/core",
+      "author": "mastermc0"
+    },
+    {
+      "title": "Bump aiotractive to 2.1.2",
+      "url": "https://github.com/home-assistant/core/pull/197993",
+      "repository": "home-assistant/core",
+      "author": "bieniu"
+    },
+    {
+      "title": "Bump imgw-pib to 3.0.0",
+      "url": "https://github.com/home-assistant/core/pull/197992",
+      "repository": "home-assistant/core",
+      "author": "bieniu"
+    },
+    {
+      "title": "Bump gassist-text to 0.2.1",
+      "url": "https://github.com/home-assistant/core/pull/197957",
+      "repository": "home-assistant/core",
+      "author": "tronikos"
+    },
+    {
+      "title": "Bump aioipp to 0.22.2",
+      "url": "https://github.com/home-assistant/core/pull/197987",
+      "repository": "home-assistant/core",
+      "author": "brianegge"
+    },
+    {
+      "title": "Bump sofar-modbus to 0.33.0",
+      "url": "https://github.com/home-assistant/core/pull/197994",
+      "repository": "home-assistant/core",
+      "author": "darkrain-nl"
+    },
+    {
+      "title": "Bump pybalboa to 1.3.0",
+      "url": "https://github.com/home-assistant/core/pull/197916",
+      "repository": "home-assistant/core",
+      "author": "natekspencer"
+    },
+    {
+      "title": "Update zwave-js-ui to v11.28.0",
+      "url": "https://github.com/home-assistant/app-zwave-js/pull/21",
+      "repository": "home-assistant/app-zwave-js",
+      "author": "renovate[bot]"
+    },
+    {
+      "title": "Update dependency @rslib/core to v1.1.2",
+      "url": "https://github.com/home-assistant/frontend/pull/56814",
+      "repository": "home-assistant/frontend",
+      "author": "renovate[bot]"
+    },
+    {
+      "title": "Update dependency sass-embedded to v1.109.0",
+      "url": "https://github.com/home-assistant/home-assistant.io/pull/51867",
+      "repository": "home-assistant/home-assistant.io",
+      "author": "renovate[bot]"
+    },
+    {
+      "title": "Update dependency sass to v1.109.0",
+      "url": "https://github.com/home-assistant/home-assistant.io/pull/51866",
+      "repository": "home-assistant/home-assistant.io",
+      "author": "renovate[bot]"
+    },
+    {
+      "title": "Update dependency textlint to v16",
+      "url": "https://github.com/home-assistant/home-assistant.io/pull/50830",
+      "repository": "home-assistant/home-assistant.io",
+      "author": "renovate[bot]"
+    },
+    {
+      "title": "Update dependency astro to v7.4.14",
+      "url": "https://github.com/home-assistant/home-assistant.io/pull/51657",
+      "repository": "home-assistant/home-assistant.io",
+      "author": "renovate[bot]"
+    },
+    {
+      "title": "Update actions/setup-node action to v7.2.0",
+      "url": "https://github.com/home-assistant/home-assistant.io/pull/51662",
+      "repository": "home-assistant/home-assistant.io",
+      "author": "renovate[bot]"
+    },
+    {
+      "title": "Update dependency pnpm to v12.28.0",
+      "url": "https://github.com/home-assistant/home-assistant.io/pull/51663",
+      "repository": "home-assistant/home-assistant.io",
+      "author": "renovate[bot]"
+    },
+    {
+      "title": "Update ruby/setup-ruby action to v1.349.0",
+      "url": "https://github.com/home-assistant/home-assistant.io/pull/51736",
+      "repository": "home-assistant/home-assistant.io",
+      "author": "renovate[bot]"
+    },
+    {
+      "title": "Update ruby/setup-ruby action to v1.349.0",
+      "url": "https://github.com/home-assistant/android/pull/8095",
+      "repository": "home-assistant/android",
+      "author": "renovate[bot]"
+    },
+    {
+      "title": "Update dependency glob to v15.0.3",
+      "url": "https://github.com/home-assistant/frontend/pull/56808",
+      "repository": "home-assistant/frontend",
+      "author": "renovate[bot]"
+    },
+    {
+      "title": "Update dependency @babel/plugin-transform-runtime to v8.1.6",
+      "url": "https://github.com/home-assistant/frontend/pull/56807",
+      "repository": "home-assistant/frontend",
+      "author": "renovate[bot]"
+    },
+    {
+      "title": "Update dependency hls.js to v1.7.5",
+      "url": "https://github.com/home-assistant/frontend/pull/56811",
+      "repository": "home-assistant/frontend",
+      "author": "renovate[bot]"
+    },
+    {
+      "title": "⬆️ Update dependency astral-sh/uv to v0.13.15",
+      "url": "https://github.com/home-assistant-libs/tuya-device-handlers/pull/890",
+      "repository": "home-assistant-libs/tuya-device-handlers",
+      "author": "renovate[bot]"
+    },
+    {
+      "title": "Bump anthropic from 2.16.0 to 2.19.0",
+      "url": "https://github.com/music-assistant/community-catalog/pull/167",
+      "repository": "music-assistant/community-catalog",
+      "author": "dependabot[bot]"
+    },
+    {
+      "title": "chore(deps): update pnpm to v12.27.0",
+      "url": "https://github.com/OpenHomeFoundation/web-api/pull/184",
+      "repository": "OpenHomeFoundation/web-api",
+      "author": "renovate[bot]"
+    },
+    {
+      "title": "chore(deps): bump bleak from 3.0.2 to 3.1.0",
+      "url": "https://github.com/Bluetooth-Devices/habluetooth/pull/658",
+      "repository": "Bluetooth-Devices/habluetooth",
+      "author": "dependabot[bot]"
+    }
+  ],
+  "pulse": [
+    {
+      "product": "Home Assistant",
+      "today": 42,
+      "thisWeek": 1161,
+      "sinceRelease": 2152,
+      "lastReleaseDate": "2026-12-02"
+    },
+    {
+      "product": "Music Assistant",
+      "today": 48,
+      "thisWeek": 474,
+      "sinceRelease": 103,
+      "lastReleaseDate": "2026-12-10"
+    },
+    {
+      "product": "ESPHome",
+      "today": 14,
+      "thisWeek": 250,
+      "sinceRelease": 1431,
+      "lastReleaseDate": "2026-11-18"
+    }
+  ],
+  "landedReleases": [],
+  "publishedPosts": [],
+  "releases": [
+    {
+      "product": "ESPHome",
+      "kind": "Release",
+      "accent": "green",
+      "date": "2026-12-16",
+      "sourceId": "ical:7u7o4m2jef4edchfokh3h3rvv6@google.com/2026-12-16",
+      "version": "2026.12"
+    },
+    {
+      "product": "Music Assistant",
+      "kind": "Release",
+      "accent": "rust",
+      "date": "2026-12-16",
+      "version": "2.11",
+      "sourceId": "ical:2nvc60navbuake679tll25tpub@google.com/2026-12-16"
+    },
+    {
+      "product": "Home Assistant",
+      "kind": "Beta",
+      "accent": "blue",
+      "date": "2026-12-30",
+      "sourceId": "ical:4do8chta4eh6rs73jj2u1t6l9g@google.com/2026-12-30",
+      "version": "2027.1"
+    },
+    {
+      "product": "ESPHome",
+      "kind": "Beta",
+      "accent": "green",
+      "date": "2027-01-06",
+      "sourceId": "ical:6erh1r5tmkkcv34m6e3a2c5sbc@google.com/2027-01-06",
+      "version": "2027.1"
+    },
+    {
+      "product": "Home Assistant",
+      "kind": "Release",
+      "accent": "blue",
+      "date": "2027-01-06",
+      "sourceId": "ical:5b4ns7pc5lojtu3a643ts8a9pv@google.com/2027-01-06",
+      "version": "2027.1"
+    },
+    {
+      "product": "ESPHome",
+      "kind": "Release",
+      "accent": "green",
+      "date": "2027-01-20",
+      "sourceId": "ical:7u7o4m2jef4edchfokh3h3rvv6@google.com/2027-01-20",
+      "version": "2027.1"
+    },
+    {
+      "product": "Home Assistant",
+      "kind": "Beta",
+      "accent": "blue",
+      "date": "2027-01-27",
+      "sourceId": "ical:4do8chta4eh6rs73jj2u1t6l9g@google.com/2027-01-27",
+      "version": "2027.2"
+    }
+  ],
+  "communityMeetups": [
+    {
+      "id": "evt-yC5ywiM6Gj5NPUq@events.lu.ma",
+      "title": "Home Assistant Community Meetup Peshawar",
+      "url": "https://luma.com/mtmgcsec",
+      "startAt": "2027-01-02T09:00:00.000Z",
+      "endAt": "2027-01-02T12:00:00.000Z",
+      "allDay": false,
+      "date": "2027-01-02",
+      "endDate": "2027-01-02",
+      "location": "Peshawar, Pakistan",
+      "calendarUrls": [
+        "https://luma.com/homeassistant"
+      ]
+    },
+    {
+      "id": "evt-oGZWw1picgblka5@events.lu.ma",
+      "title": "Meet the Home Assistant team | CES Las Vegas 2027",
+      "url": "https://luma.com/bm6twcfq",
+      "startAt": "2027-01-07T04:00:00.000Z",
+      "endAt": "2027-01-07T07:00:00.000Z",
+      "allDay": false,
+      "date": "2027-01-07",
+      "endDate": "2027-01-07",
+      "location": "Rockhouse, 3355 Las Vegas Blvd S, Suite 3200, Las Vegas, NV 89109 (inside Grand Canal Shoppes at The Venetian)",
+      "calendarUrls": [
+        "https://luma.com/homeassistant"
+      ]
+    },
+    {
+      "id": "evt-3GIz2yYPGSZ8Gnw@events.lu.ma",
+      "title": "Orlando Home Assistant Meetup: Get-Together & Gear Swap",
+      "url": "https://luma.com/qpe49nll",
+      "startAt": "2027-01-09T14:00:00.000Z",
+      "endAt": "2027-01-09T17:00:00.000Z",
+      "allDay": false,
+      "date": "2027-01-09",
+      "endDate": "2027-01-09",
+      "location": "Stardust Video & Coffee, 1842 Winter Park Rd, Orlando, FL 32803, USA",
+      "calendarUrls": [
+        "https://luma.com/homeassistant"
+      ]
+    },
+    {
+      "id": "evt-9d75XRFz6VpfCfI@events.lu.ma",
+      "title": "Home Assistant Community Meetup - Tauranga",
+      "url": "https://luma.com/0nai7yth",
+      "startAt": "2027-01-26T04:30:00.000Z",
+      "endAt": "2027-01-26T05:30:00.000Z",
+      "allDay": false,
+      "date": "2027-01-26",
+      "endDate": "2027-01-26",
+      "location": "148 Durham Street, Tauranga 3110, New Zealand",
+      "calendarUrls": [
+        "https://luma.com/homeassistant"
+      ]
+    },
+    {
+      "id": "evt-zfZsqQCBUVECrED@events.lu.ma",
+      "title": "Utrecht Ecosystem Hackathon 2027",
+      "url": "https://luma.com/dyn4h76l",
+      "startAt": "2027-02-17T08:00:00.000Z",
+      "endAt": "2027-02-18T17:00:00.000Z",
+      "allDay": false,
+      "date": "2027-02-17",
+      "endDate": "2027-02-18",
+      "location": "Space to Create, Stationsplein 90, 3511 ED Utrecht, Netherlands",
+      "calendarUrls": [
+        "https://luma.com/homeassistant"
+      ]
+    },
+    {
+      "id": "evt-SuD40ADUkQusU15@events.lu.ma",
+      "title": "Home Assistant Meetup Köln",
+      "url": "https://luma.com/zwaacbp1",
+      "startAt": "2027-02-18T17:00:00.000Z",
+      "endAt": "2027-02-18T21:00:00.000Z",
+      "allDay": false,
+      "date": "2027-02-18",
+      "endDate": "2027-02-18",
+      "location": "REWE Digital GmbH, Schanzenstraße 6-20, 51063 Köln, Germany",
+      "calendarUrls": [
+        "https://luma.com/homeassistant"
+      ]
+    }
+  ],
+  "notes": [],
+  "articles": [
+    {
+      "id": "autoplay-default-personal-queue",
+      "title": "Your chosen songs play before the automatic suggestions",
+      "dek": "Autoplay becomes the default for players without their own choice, with its tracks shown separately.",
+      "body": [
+        "Adding a song could leave it waiting behind as many as 25 automatically selected tracks—an hour or more of listening. Music Assistant puts the songs you choose ahead of Autoplay’s suggestions, even when shuffle is on, and shows the suggestions in a separate Next: Autoplay section.",
+        "Autoplay also becomes the default for players without a saved choice, continuing with similar music when the queue runs out. A player’s own switch takes priority, and Playback settings can turn the default off for all players. Turning Autoplay off or Repeat on removes suggestions still waiting to play.",
+        "Short audio links used for doorbells and notifications count as sound effects even when their files contain music tags, preventing a chime from starting an automatic listening session. Radio streams and audio links saved in the library or a playlist keep their existing treatment."
+      ],
+      "kind": "daily",
+      "placement": "lead",
+      "score": 94,
+      "contributors": [
+        "marcelveldt"
+      ],
+      "contributorProfiles": [
+        {
+          "login": "marcelveldt",
+          "name": "Marcel van der Veldt",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/6389780?v=4",
+          "profileUrl": "https://github.com/marcelveldt"
+        }
+      ],
+      "reviewers": [],
+      "approvers": [],
+      "reviewerProfiles": [],
+      "topics": [
+        "Music Assistant"
+      ],
+      "pullRequests": [
+        {
+          "id": "5785174746",
+          "title": "Turn Autoplay on by default",
+          "url": "https://github.com/music-assistant/server/pull/8917",
+          "repository": "music-assistant/server"
+        },
+        {
+          "id": "5793059910",
+          "title": "Play the tracks you add before the Autoplay tracks",
+          "url": "https://github.com/music-assistant/server/pull/8929",
+          "repository": "music-assistant/server"
+        },
+        {
+          "id": "5792745790",
+          "title": "Mark queue items that Autoplay added",
+          "url": "https://github.com/music-assistant/models/pull/516",
+          "repository": "music-assistant/models"
+        },
+        {
+          "id": "5793283589",
+          "title": "Show Autoplay tracks in their own section below the queue",
+          "url": "https://github.com/music-assistant/frontend/pull/3621",
+          "repository": "music-assistant/frontend"
+        },
+        {
+          "id": "5793786758",
+          "title": "Recognise more doorbell and notification clips as sound effects",
+          "url": "https://github.com/music-assistant/server/pull/8933",
+          "repository": "music-assistant/server"
+        }
+      ],
+      "externalSources": [],
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/2026-12-13/autoplay-default-personal-queue-998a4678d39c-1280w.webp",
+          "alt": "Music Assistant queue with a separate Next: Autoplay section below the selected tracks.",
+          "caption": "Contributor demonstration of the separate Autoplay section.",
+          "width": 1280,
+          "height": 800,
+          "variants": [
+            {
+              "url": "/media/2026-12-13/autoplay-default-personal-queue-998a4678d39c-480w.webp",
+              "width": 480,
+              "height": 300,
+              "bytes": 9742,
+              "type": "image/webp"
+            },
+            {
+              "url": "/media/2026-12-13/autoplay-default-personal-queue-998a4678d39c-960w.webp",
+              "width": 960,
+              "height": 600,
+              "bytes": 28440,
+              "type": "image/webp"
+            },
+            {
+              "url": "/media/2026-12-13/autoplay-default-personal-queue-998a4678d39c-1280w.webp",
+              "width": 1280,
+              "height": 800,
+              "bytes": 42254,
+              "type": "image/webp"
+            }
+          ],
+          "bytes": 80436
+        }
+      ]
+    },
+    {
+      "id": "vinyl-recognizer-local-memory",
+      "title": "The record on your turntable gains a title and cover",
+      "dek": "A new beta provider remembers identified tracks locally and uses online recognition for unfamiliar music.",
+      "body": [
+        "A turntable connected to a live audio input can supply song details as well as sound. Vinyl Recognizer identifies the recording and sends its title, artist, album, artwork and position to Music Assistant’s player display. It learns fingerprints on the server so familiar recordings can be recognized locally.",
+        "The first 0.1.0 release is a beta. It needs Music Assistant 2.11 beta or Nightly, the community catalog enabled, and a live input that permits audio analysis. An optional Discogs connection or manually entered record list helps identify the pressing and anticipate its next track.",
+        "Unfamiliar music needs an online lookup. Shazam receives a fingerprint rather than recorded sound; the provider’s documentation warns that its unofficial connection is against Shazam’s terms and can stop working. The optional paid AudD service receives a twelve-second audio sample. Checks of predicted tracks or missing timing information can also contact those services. Recognition adds details to the live player, not recordings to the music library."
+      ],
+      "kind": "daily",
+      "placement": "feature",
+      "score": 88,
+      "contributors": [
+        "ChrisMisker"
+      ],
+      "contributorProfiles": [
+        {
+          "login": "ChrisMisker",
+          "name": null,
+          "avatarUrl": "https://avatars.githubusercontent.com/u/37826263?v=4",
+          "profileUrl": "https://github.com/ChrisMisker"
+        }
+      ],
+      "reviewers": [
+        "marcelveldt"
+      ],
+      "approvers": [
+        "marcelveldt"
+      ],
+      "reviewerProfiles": [
+        {
+          "login": "marcelveldt",
+          "name": "Marcel van der Veldt",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/6389780?v=4",
+          "profileUrl": "https://github.com/marcelveldt"
+        }
+      ],
+      "topics": [
+        "Music Assistant"
+      ],
+      "pullRequests": [
+        {
+          "id": "5775557420",
+          "title": "Admit vinyl_recognizer",
+          "url": "https://github.com/music-assistant/community-catalog/pull/164",
+          "repository": "music-assistant/community-catalog"
+        }
+      ],
+      "externalSources": [],
+      "media": []
+    },
+    {
+      "id": "bluetooth-returning-temperature-readings",
+      "title": "Thermometers stop getting stuck on an earlier reading",
+      "dek": "The shared Bluetooth library restores returning values from ThermoPro, Inkbird and SensorPush devices on supported scanning paths.",
+      "body": [
+        "A thermometer rising from 21.2 to 21.3 °C and returning to 21.2 could leave the home displaying 21.3 for minutes or hours. The Bluetooth library remembered the earlier value and discarded its return as unchanged.",
+        "J. Nick Koston’s correction keeps the newest reading identifiable and limits the saved history. Tests with the existing ThermoPro TP357S, Inkbird IBS-TH and SensorPush HT.w decoders restored the returning value when the scanner supplied the original broadcast bytes.",
+        "Linux adapters need their low-level scanning access for this path. The fallback through BlueZ alone still misses repeated values, and some decoders remain affected when a remote scanner omits the original broadcast bytes. This is a library correction for applications to adopt."
+      ],
+      "kind": "daily",
+      "placement": "feature",
+      "score": 87,
+      "contributors": [
+        "bdraco"
+      ],
+      "contributorProfiles": [
+        {
+          "login": "bdraco",
+          "name": "J. Nick Koston",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/663432?v=4",
+          "profileUrl": "https://github.com/bdraco"
+        }
+      ],
+      "reviewers": [],
+      "approvers": [],
+      "reviewerProfiles": [],
+      "topics": [
+        "Bluetooth Devices"
+      ],
+      "pullRequests": [
+        {
+          "id": "5744929146",
+          "title": "fix!: keep merged manufacturer data newest last and bounded",
+          "url": "https://github.com/Bluetooth-Devices/habluetooth/pull/669",
+          "repository": "Bluetooth-Devices/habluetooth"
+        }
+      ],
+      "externalSources": [],
+      "media": []
+    },
+    {
+      "id": "axis-virtual-input-actions",
+      "title": "An automation can trigger the camera’s own action rules",
+      "dek": "Axis virtual inputs gain switches, disabled by default, with state updates from the device.",
+      "body": [
+        "Starting a recording, sounding an alarm or switching an output can be part of an Axis device’s own action rule. Home Assistant exposes switches for the virtual inputs that trigger those rules, giving household automations a way to activate and deactivate them.",
+        "Enable only the inputs you need: devices can expose many of them, including 64 on the tested P3265-LV camera. Changes made outside Home Assistant also update the switches. The rules themselves remain configured on the Axis device."
+      ],
+      "kind": "daily",
+      "placement": "feature",
+      "score": 83,
+      "contributors": [
+        "genestealer"
+      ],
+      "contributorProfiles": [
+        {
+          "login": "genestealer",
+          "name": "Richard Huish",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/5207490?v=4",
+          "profileUrl": "https://github.com/genestealer"
+        }
+      ],
+      "reviewers": [
+        "Kane610",
+        "Mo3he"
+      ],
+      "approvers": [
+        "Kane610"
+      ],
+      "reviewerProfiles": [
+        {
+          "login": "Kane610",
+          "name": "Robert Svensson",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/24575746?v=4",
+          "profileUrl": "https://github.com/Kane610"
+        },
+        {
+          "login": "Mo3he",
+          "name": "Weston Blieden",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/111699155?v=4",
+          "profileUrl": "https://github.com/Mo3he"
+        }
+      ],
+      "topics": [
+        "Home Assistant"
+      ],
+      "pullRequests": [
+        {
+          "id": "5555728583",
+          "title": "Add Axis virtual input switches",
+          "url": "https://github.com/home-assistant/core/pull/195400",
+          "repository": "home-assistant/core"
+        },
+        {
+          "id": "5555815591",
+          "title": "Document Axis virtual input switches",
+          "url": "https://github.com/home-assistant/home-assistant.io/pull/51329",
+          "repository": "home-assistant/home-assistant.io"
+        }
+      ],
+      "externalSources": [],
+      "media": []
+    },
+    {
+      "id": "espnow-long-range-configuration",
+      "title": "Choose longer-range links for homemade wireless devices",
+      "dek": "ESP-NOW gains configuration options for a slower radio mode on supported ESP32 boards.",
+      "body": [
+        "A remote-controlled car prompted Christoph Berliner to try Espressif’s slower Long Range radio mode, which he reports worked more reliably for his family. His first contribution to ESPHome makes that mode configurable without writing custom startup code.",
+        "ESP-NOW, the direct wireless connection between boards, gains long_range for reception and data_rate for transmission. The mode is prepared before Wi-Fi starts, avoiding the failed first connection seen when it was changed during startup.",
+        "The addition covers ESP32, S2, S3, C3, C5 and C6 variants; hardware testing used two C3 boards, with the others checked by compilation. A dual-band C5 using Wi-Fi must select 2.4 GHz."
+      ],
+      "kind": "daily",
+      "placement": "feature",
+      "score": 82,
+      "contributors": [
+        "Styx85"
+      ],
+      "contributorProfiles": [
+        {
+          "login": "Styx85",
+          "name": "Christoph Berliner",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/32103696?v=4",
+          "profileUrl": "https://github.com/Styx85"
+        }
+      ],
+      "reviewers": [
+        "bdraco"
+      ],
+      "approvers": [
+        "bdraco"
+      ],
+      "reviewerProfiles": [
+        {
+          "login": "bdraco",
+          "name": "J. Nick Koston",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/663432?v=4",
+          "profileUrl": "https://github.com/bdraco"
+        }
+      ],
+      "topics": [
+        "ESPHome"
+      ],
+      "pullRequests": [
+        {
+          "id": "5792785819",
+          "title": "[espnow][esp32_wifi] Add long_range and data_rate options for Espressif Long Range",
+          "url": "https://github.com/esphome/esphome/pull/24220",
+          "repository": "esphome/esphome"
+        }
+      ],
+      "externalSources": [],
+      "media": []
+    },
+    {
+      "id": "new-playlists-household-default",
+      "title": "New playlists are shared so voice requests can reach them",
+      "dek": "Owners can make a list personal; existing lists retain their access settings.",
+      "body": [
+        "A playlist created in Music Assistant could fail from an automation or spoken request because Home Assistant uses a separate account. New playlists start shared with everyone except guests, covering created, imported, copied and rule-based smart playlists.",
+        "This reverses the private default for new smart playlists described on December 11. The creator remains the owner and can make a new list personal. Existing playlists keep their current sharing, so an already-private list still needs its access changed if Home Assistant must play it."
+      ],
+      "kind": "daily",
+      "placement": "feature",
+      "score": 81,
+      "contributors": [
+        "marcelveldt"
+      ],
+      "contributorProfiles": [
+        {
+          "login": "marcelveldt",
+          "name": "Marcel van der Veldt",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/6389780?v=4",
+          "profileUrl": "https://github.com/marcelveldt"
+        }
+      ],
+      "reviewers": [],
+      "approvers": [],
+      "reviewerProfiles": [],
+      "topics": [
+        "Music Assistant"
+      ],
+      "pullRequests": [
+        {
+          "id": "5792444996",
+          "title": "Share new Music Assistant playlists with all users by default",
+          "url": "https://github.com/music-assistant/server/pull/8928",
+          "repository": "music-assistant/server"
+        }
+      ],
+      "externalSources": [],
+      "media": []
+    },
+    {
+      "id": "unifi-blocked-switch-direction",
+      "title": "Check automations that block a device’s network access",
+      "dek": "UniFi’s Blocked switch reverses its previous meaning: on blocks the client and off restores access.",
+      "body": [
+        "A switch labelled Blocked previously appeared on while a UniFi client still had network access. Home Assistant corrects both its displayed state and its commands to match the name and UniFi Network’s own Block setting.",
+        "Swap on and off in automations, scripts and dashboard controls that operate a switch.<client>_blocked entity. Conditions and triggers that read its state need the same reversal."
+      ],
+      "kind": "daily",
+      "placement": "feature",
+      "score": 80,
+      "contributors": [
+        "giuliodali"
+      ],
+      "contributorProfiles": [
+        {
+          "login": "giuliodali",
+          "name": null,
+          "avatarUrl": "https://avatars.githubusercontent.com/u/37904645?v=4",
+          "profileUrl": "https://github.com/giuliodali"
+        }
+      ],
+      "reviewers": [
+        "Kane610"
+      ],
+      "approvers": [
+        "Kane610"
+      ],
+      "reviewerProfiles": [
+        {
+          "login": "Kane610",
+          "name": "Robert Svensson",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/24575746?v=4",
+          "profileUrl": "https://github.com/Kane610"
+        }
+      ],
+      "topics": [
+        "Home Assistant"
+      ],
+      "pullRequests": [
+        {
+          "id": "5782411749",
+          "title": "Fix inverted UniFi client Blocked switch",
+          "url": "https://github.com/home-assistant/core/pull/197923",
+          "repository": "home-assistant/core"
+        }
+      ],
+      "externalSources": [],
+      "media": []
+    },
+    {
+      "id": "home-assistant-username-link-guard",
+      "title": "A matching username cannot grant administrator access",
+      "dek": "Music Assistant refuses unsafe first-sign-in links and asks for an administrator’s help.",
+      "body": [
+        "Signing in through Home Assistant can connect a person to an existing Music Assistant account with the same username. The link is refused if that would give a non-administrator an administrator account, or if Home Assistant cannot confirm the person’s role.",
+        "Service accounts, the reserved Home Assistant system account and accounts already linked to another external identity are protected too. A refused link stops sign-in rather than creating a duplicate account. Ordinary password accounts still use the existing username-matching method."
+      ],
+      "kind": "daily",
+      "placement": "brief",
+      "score": 80,
+      "contributors": [
+        "apophisnow"
+      ],
+      "contributorProfiles": [
+        {
+          "login": "apophisnow",
+          "name": null,
+          "avatarUrl": "https://avatars.githubusercontent.com/u/1242182?v=4",
+          "profileUrl": "https://github.com/apophisnow"
+        }
+      ],
+      "reviewers": [
+        "marcelveldt"
+      ],
+      "approvers": [
+        "marcelveldt"
+      ],
+      "reviewerProfiles": [
+        {
+          "login": "marcelveldt",
+          "name": "Marcel van der Veldt",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/6389780?v=4",
+          "profileUrl": "https://github.com/marcelveldt"
+        }
+      ],
+      "topics": [
+        "Music Assistant"
+      ],
+      "pullRequests": [
+        {
+          "id": "5363681482",
+          "title": "Guard the Home Assistant username auto-link",
+          "url": "https://github.com/music-assistant/server/pull/7871",
+          "repository": "music-assistant/server"
+        }
+      ],
+      "externalSources": [],
+      "media": []
+    },
+    {
+      "id": "google-assistant-sdk-direct-voice",
+      "title": "A spoken request can go straight to Google Assistant",
+      "dek": "The existing connection returns spoken answers and handles follow-up questions.",
+      "body": [
+        "An Assist satellite no longer needs separate services to turn speech into text and an answer back into sound when using Home Assistant’s Google Assistant SDK connection. The integration sends the original spoken request to Google and streams its reply to the satellite.",
+        "Conversations keep their context, and listening reopens when Google requests a follow-up. The connection uses its configured regional language and retains text conversations and setups with separate speech services. This extends the direct-audio framework to the existing Google Assistant service, independently of the Gemini Live connection described on December 10."
+      ],
+      "kind": "daily",
+      "placement": "brief",
+      "score": 78,
+      "contributors": [
+        "tronikos"
+      ],
+      "contributorProfiles": [
+        {
+          "login": "tronikos",
+          "name": null,
+          "avatarUrl": "https://avatars.githubusercontent.com/u/9987465?v=4",
+          "profileUrl": "https://github.com/tronikos"
+        }
+      ],
+      "reviewers": [
+        "balloob"
+      ],
+      "approvers": [
+        "balloob"
+      ],
+      "reviewerProfiles": [
+        {
+          "login": "balloob",
+          "name": "Paulus Schoutsen",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/1444314?v=4",
+          "profileUrl": "https://github.com/balloob"
+        }
+      ],
+      "topics": [
+        "Home Assistant"
+      ],
+      "pullRequests": [
+        {
+          "id": "5786212367",
+          "title": "Add Live voice agent support to Google Assistant SDK",
+          "url": "https://github.com/home-assistant/core/pull/197949",
+          "repository": "home-assistant/core"
+        }
+      ],
+      "externalSources": [],
+      "media": []
+    },
+    {
+      "id": "zbt2-bootloader-firmware-recovery",
+      "title": "A silent ZBT-2 can enter its firmware updater",
+      "dek": "Affected adapters need their bridge firmware rewritten; normal Zigbee operation was unaffected.",
+      "body": [
+        "A ZBT-2 firmware update could stop at Failed to trigger bootloader even though the radio had entered its updater. An unconfigured signal line sometimes stayed high, telling the updater not to send its menu.",
+        "The bridge firmware holds that line low. An affected unit entered the updater in all twenty repeated checks, and a Zigbee firmware update through a previously failing USB serial proxy completed in Home Assistant, followed by a successful ZHA reload.",
+        "Existing adapters need the corrected bridge firmware installed to receive the change. ZWA-2 does not use the affected flow-control setting."
+      ],
+      "kind": "daily",
+      "placement": "brief",
+      "score": 78,
+      "contributors": [
+        "kbx81"
+      ],
+      "contributorProfiles": [
+        {
+          "login": "kbx81",
+          "name": "Keith Burzinski",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/21233191?v=4",
+          "profileUrl": "https://github.com/kbx81"
+        }
+      ],
+      "reviewers": [],
+      "approvers": [],
+      "reviewerProfiles": [],
+      "topics": [
+        "Home Assistant"
+      ],
+      "pullRequests": [
+        {
+          "id": "5800457611",
+          "title": "Hold the EFR32 bootloader's CTS input low on the ZBT-2",
+          "url": "https://github.com/NabuCasa/zwave-esp-bridge/pull/32",
+          "repository": "NabuCasa/zwave-esp-bridge"
+        }
+      ],
+      "externalSources": [],
+      "media": []
+    },
+    {
+      "id": "audioteka-purchased-books",
+      "title": "Play the audiobooks bought from Audioteka’s Czech store",
+      "dek": "The community beta provider supports downloadable purchases; Club and subscription titles are excluded.",
+      "body": [
+        "An audiobook with a Download button on your Czech Audioteka shelf can play through Music Assistant with chapters, seeking and resume. The new community provider fetches the official MP3 download into a size-limited local cache when playback begins.",
+        "Version 0.2.0 requires the Music Assistant 2.11 beta channel with the community catalog enabled. Setup uses two login values copied from the browser, and the playback cache defaults to 10 GB. Books available only through a subscription do not enter the library."
+      ],
+      "kind": "daily",
+      "placement": "brief",
+      "score": 77,
+      "contributors": [
+        "MartinNuc"
+      ],
+      "contributorProfiles": [
+        {
+          "login": "MartinNuc",
+          "name": "Martin Nuc",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/681176?v=4",
+          "profileUrl": "https://github.com/MartinNuc"
+        }
+      ],
+      "reviewers": [
+        "marcelveldt"
+      ],
+      "approvers": [
+        "marcelveldt"
+      ],
+      "reviewerProfiles": [
+        {
+          "login": "marcelveldt",
+          "name": "Marcel van der Veldt",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/6389780?v=4",
+          "profileUrl": "https://github.com/marcelveldt"
+        }
+      ],
+      "topics": [
+        "Music Assistant"
+      ],
+      "pullRequests": [
+        {
+          "id": "5789300104",
+          "title": "Admit audioteka",
+          "url": "https://github.com/music-assistant/community-catalog/pull/166",
+          "repository": "music-assistant/community-catalog"
+        }
+      ],
+      "externalSources": [],
+      "media": []
+    },
+    {
+      "id": "large-library-artist-pages",
+      "title": "Large artist lists stop taking seconds to turn a page",
+      "dek": "A stale view of a growing library could leave browsing slow after a crash or an interrupted shutdown.",
+      "body": [
+        "Turning on Album Artist could make every page take seconds or longer in a large Music Assistant library. The server makes that filter efficient and refreshes the database’s information about its contents at startup and after scans, helping other browsing requests too.",
+        "In tests with 5,500 artists, 2,800 albums and 44,000 tracks on a Mac, an artist count for a user limited to one source fell from 637 milliseconds to 1.7 milliseconds. Album Artist counts and deeper pages also fell to a few milliseconds. The figures describe that test library; the improvement is in the server’s browsing requests."
+      ],
+      "kind": "daily",
+      "placement": "brief",
+      "score": 76,
+      "contributors": [
+        "marcelveldt"
+      ],
+      "contributorProfiles": [
+        {
+          "login": "marcelveldt",
+          "name": "Marcel van der Veldt",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/6389780?v=4",
+          "profileUrl": "https://github.com/marcelveldt"
+        }
+      ],
+      "reviewers": [],
+      "approvers": [],
+      "reviewerProfiles": [],
+      "topics": [
+        "Music Assistant"
+      ],
+      "pullRequests": [
+        {
+          "id": "5795571906",
+          "title": "Keep library views fast after a big sync or an unclean shutdown",
+          "url": "https://github.com/music-assistant/server/pull/8939",
+          "repository": "music-assistant/server"
+        },
+        {
+          "id": "5795213028",
+          "title": "Fix slow artists list with the Album Artist filter",
+          "url": "https://github.com/music-assistant/server/pull/8937",
+          "repository": "music-assistant/server"
+        }
+      ],
+      "externalSources": [],
+      "media": []
+    },
+    {
+      "id": "smtp-yaml-import-ends",
+      "title": "Email notifications need a completed setup in Settings",
+      "dek": "Previously imported SMTP connections keep working; leftover YAML no longer creates one.",
+      "body": [
+        "An SMTP email-notification configuration left only in configuration.yaml is ignored when its automatic import is removed. Setup through YAML was deprecated in Home Assistant 2026.7.",
+        "If the connection already appears in Settings → Devices & services, remove the leftover SMTP entries from YAML. If no entry was imported—for example, because the import failed—add the SMTP integration in Settings before deleting the old configuration."
+      ],
+      "kind": "daily",
+      "placement": "brief",
+      "score": 73,
+      "contributors": [
+        "tr4nt0r"
+      ],
+      "contributorProfiles": [
+        {
+          "login": "tr4nt0r",
+          "name": "Manu",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/4445816?v=4",
+          "profileUrl": "https://github.com/tr4nt0r"
+        }
+      ],
+      "reviewers": [
+        "MartinHjelmare"
+      ],
+      "approvers": [
+        "MartinHjelmare"
+      ],
+      "reviewerProfiles": [
+        {
+          "login": "MartinHjelmare",
+          "name": "Martin Hjelmare",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/3181692?v=4",
+          "profileUrl": "https://github.com/MartinHjelmare"
+        }
+      ],
+      "topics": [
+        "Home Assistant"
+      ],
+      "pullRequests": [
+        {
+          "id": "5783895689",
+          "title": "Remove import flow from `smtp` integration",
+          "url": "https://github.com/home-assistant/core/pull/197932",
+          "repository": "home-assistant/core"
+        }
+      ],
+      "externalSources": [],
+      "media": []
+    },
+    {
+      "id": "endless-mix-rate-limited-start",
+      "title": "An Endless Mix starts without waiting minutes for Spotify",
+      "dek": "The first song can play while recommendations wait for a service’s request limit to clear.",
+      "body": [
+        "Starting a mix from one track could take three to five minutes while Spotify refused further recommendation requests. Music Assistant starts with the tracks already found, or just the chosen song, instead of waiting through repeated blocked lookups.",
+        "The service’s requested wait still applies to further requests. Later refills and a mix added to an existing queue keep their normal waiting behavior, allowing recommendations to follow when the service permits them."
+      ],
+      "kind": "daily",
+      "placement": "brief",
+      "score": 73,
+      "contributors": [
+        "marcelveldt"
+      ],
+      "contributorProfiles": [
+        {
+          "login": "marcelveldt",
+          "name": "Marcel van der Veldt",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/6389780?v=4",
+          "profileUrl": "https://github.com/marcelveldt"
+        }
+      ],
+      "reviewers": [],
+      "approvers": [],
+      "reviewerProfiles": [],
+      "topics": [
+        "Music Assistant"
+      ],
+      "pullRequests": [
+        {
+          "id": "5795564479",
+          "title": "Start an Endless Mix right away while a music service is rate limited",
+          "url": "https://github.com/music-assistant/server/pull/8938",
+          "repository": "music-assistant/server"
+        }
+      ],
+      "externalSources": [],
+      "media": []
+    },
+    {
+      "id": "sofar-silent-link-reconnect",
+      "title": "A silent solar inverter gets a fresh connection",
+      "dek": "Sofar stops waiting roughly fifteen minutes for an unresponsive network link to close.",
+      "body": [
+        "A Sofar inverter behind a network adapter can stop answering while its connection still appears open. Home Assistant could keep asking that dead connection for readings until the operating system finally closed it, leaving the inverter unavailable for about fifteen minutes.",
+        "After three consecutive polls receive no answer, the integration closes the link itself. The next poll reconnects instead of continuing to wait on the silent connection."
+      ],
+      "kind": "daily",
+      "placement": "brief",
+      "score": 72,
+      "contributors": [
+        "darkrain-nl"
+      ],
+      "contributorProfiles": [
+        {
+          "login": "darkrain-nl",
+          "name": "darkrain-nl",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/24763370?v=4",
+          "profileUrl": "https://github.com/darkrain-nl"
+        }
+      ],
+      "reviewers": [
+        "elupus"
+      ],
+      "approvers": [
+        "elupus"
+      ],
+      "reviewerProfiles": [
+        {
+          "login": "elupus",
+          "name": "Joakim Plate",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/482976?v=4",
+          "profileUrl": "https://github.com/elupus"
+        }
+      ],
+      "topics": [
+        "Home Assistant"
+      ],
+      "pullRequests": [
+        {
+          "id": "5792341205",
+          "title": "Reconnect a silent Sofar link",
+          "url": "https://github.com/home-assistant/core/pull/198000",
+          "repository": "home-assistant/core"
+        }
+      ],
+      "externalSources": [],
+      "media": []
+    },
+    {
+      "id": "sip-phone-intercom-groundwork",
+      "title": "An intercom takes shape for internet desk phones",
+      "dek": "Library support rings both ends and connects their audio; a Home Assistant control remains separate work.",
+      "body": [
+        "A program using Home Assistant’s internet-calling library can ring two compatible desk phones and connect them when both people answer. Declining or ending either call also ends the other.",
+        "The library uses SIP, a common internet-phone protocol, and requires compatible Opus audio. Related work corrects outgoing call setup and hang-up behavior with strict phone servers and adds optional desk-phone registration.",
+        "These are building blocks for applications using the library. They do not add a Home Assistant intercom control or its separate phone-registration interface."
+      ],
+      "kind": "daily",
+      "placement": "brief",
+      "score": 71,
+      "contributors": [
+        "JulienDeveaux",
+        "balloob",
+        "CuriousTimo"
+      ],
+      "contributorProfiles": [
+        {
+          "login": "JulienDeveaux",
+          "name": "Julien Deveaux",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/73243388?v=4",
+          "profileUrl": "https://github.com/JulienDeveaux"
+        },
+        {
+          "login": "balloob",
+          "name": "Paulus Schoutsen",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/1444314?v=4",
+          "profileUrl": "https://github.com/balloob"
+        },
+        {
+          "login": "CuriousTimo",
+          "name": "Curious T!mo",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/36850613?v=4",
+          "profileUrl": "https://github.com/CuriousTimo"
+        }
+      ],
+      "reviewers": [],
+      "approvers": [],
+      "reviewerProfiles": [],
+      "topics": [
+        "Home Assistant"
+      ],
+      "pullRequests": [
+        {
+          "id": "5794702591",
+          "title": "Bridge two outgoing SIP calls for an intercom",
+          "url": "https://github.com/home-assistant-libs/voip-utils/pull/79",
+          "repository": "home-assistant-libs/voip-utils"
+        },
+        {
+          "id": "5794549424",
+          "title": "Improve SIP phone interoperability and media handling",
+          "url": "https://github.com/home-assistant-libs/voip-utils/pull/77",
+          "repository": "home-assistant-libs/voip-utils"
+        }
+      ],
+      "externalSources": [],
+      "media": []
+    },
+    {
+      "id": "speaker-controls-server-identity",
+      "title": "Moving a Sonos group keeps its listening queue",
+      "dek": "Speaker-originated commands stop inheriting the player restrictions of whoever first connected them.",
+      "body": [
+        "Moving a Sonos group in its own app could fail to hand over the queue because Music Assistant still treated the speaker’s messages as commands from the person who first connected it. That person might not have permission to control the new lead speaker.",
+        "Music Assistant handles messages from the speakers and their background connections under the server’s own identity. The same correction covers AirPlay remotes and commands through Snapcast, Samsung WAM and MPD, keeping them independent of that person’s player restrictions and listening history."
+      ],
+      "kind": "daily",
+      "placement": "brief",
+      "score": 71,
+      "contributors": [
+        "marcelveldt"
+      ],
+      "contributorProfiles": [
+        {
+          "login": "marcelveldt",
+          "name": "Marcel van der Veldt",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/6389780?v=4",
+          "profileUrl": "https://github.com/marcelveldt"
+        }
+      ],
+      "reviewers": [],
+      "approvers": [],
+      "reviewerProfiles": [],
+      "topics": [
+        "Music Assistant"
+      ],
+      "pullRequests": [
+        {
+          "id": "5798539829",
+          "title": "Don't run commands from Snapcast, Sonos, Samsung WAM and MPD players as the user who connected them",
+          "url": "https://github.com/music-assistant/server/pull/8952",
+          "repository": "music-assistant/server"
+        },
+        {
+          "id": "5798538754",
+          "title": "Don't run background work as the user who triggered it",
+          "url": "https://github.com/music-assistant/server/pull/8951",
+          "repository": "music-assistant/server"
+        },
+        {
+          "id": "5796000409",
+          "title": "Don't run AirPlay remote control commands as the user who started playback",
+          "url": "https://github.com/music-assistant/server/pull/8941",
+          "repository": "music-assistant/server"
+        }
+      ],
+      "externalSources": [],
+      "media": []
+    },
+    {
+      "id": "webos-busy-tv-false-off",
+      "title": "Opening an app should not make the television look off",
+      "dek": "LG’s connection library gives busy TVs longer to answer, with a slower response to abrupt network loss.",
+      "body": [
+        "Starting playback or opening an app can delay an LG television’s connection check beyond two and a half seconds. The webOS connection library allows five seconds, avoiding a dropped connection and false Off status while the television is still working.",
+        "A recorded LG OLED65B65LA took up to 3.37 seconds to answer. Normal shutdown messages still identify an ordinary power-off promptly, but a power cut or lost network can take about fifteen seconds to detect. Applications need to adopt the library correction."
+      ],
+      "kind": "daily",
+      "placement": "brief",
+      "score": 70,
+      "contributors": [
+        "thecode"
+      ],
+      "contributorProfiles": [
+        {
+          "login": "thecode",
+          "name": "Shay Levy",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/1858925?v=4",
+          "profileUrl": "https://github.com/thecode"
+        }
+      ],
+      "reviewers": [],
+      "approvers": [],
+      "reviewerProfiles": [],
+      "topics": [
+        "Home Assistant"
+      ],
+      "pullRequests": [
+        {
+          "id": "5797614738",
+          "title": "Raise heartbeat to allow a longer PONG wait",
+          "url": "https://github.com/home-assistant-libs/aiowebostv/pull/834",
+          "repository": "home-assistant-libs/aiowebostv"
+        }
+      ],
+      "externalSources": [],
+      "media": []
+    },
+    {
+      "id": "hdmi-control-readable-debugging",
+      "title": "Read what the television’s control messages actually mean",
+      "dek": "An optional ESPHome decoder turns HDMI commands into words during setup.",
+      "body": [
+        "A line such as 05:44:43 can tell a maker very little about why a television or amplifier behaved unexpectedly. With decode_messages enabled, the debug log identifies it as a TV sending Mute to an audio system.",
+        "The decoder covers HDMI-CEC, the control channel shared by televisions and connected equipment, and shows readable descriptions beside the original bytes. It is off by default and works at the DEBUG log level. The option helps explain traffic; it adds no new device commands."
+      ],
+      "kind": "daily",
+      "placement": "brief",
+      "score": 70,
+      "contributors": [
+        "JosVanEijndhoven"
+      ],
+      "contributorProfiles": [
+        {
+          "login": "JosVanEijndhoven",
+          "name": "Jos van Eijndhoven",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/19227199?v=4",
+          "profileUrl": "https://github.com/JosVanEijndhoven"
+        }
+      ],
+      "reviewers": [
+        "bdraco"
+      ],
+      "approvers": [
+        "bdraco"
+      ],
+      "reviewerProfiles": [
+        {
+          "login": "bdraco",
+          "name": "J. Nick Koston",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/663432?v=4",
+          "profileUrl": "https://github.com/bdraco"
+        }
+      ],
+      "topics": [
+        "ESPHome"
+      ],
+      "pullRequests": [
+        {
+          "id": "5720694671",
+          "title": "[hdmi_cec] Add message decode feature",
+          "url": "https://github.com/esphome/esphome/pull/24033",
+          "repository": "esphome/esphome"
+        },
+        {
+          "id": "5720848719",
+          "title": "[hdmi_cec] Add new 'decode_messages' configuration option",
+          "url": "https://github.com/esphome/esphome.io/pull/8409",
+          "repository": "esphome/esphome.io"
+        }
+      ],
+      "externalSources": [],
+      "media": []
+    },
+    {
+      "id": "device-log-save-interval",
+      "title": "Device logs wait longer between saves by default",
+      "dek": "The interval changes from one second to ten, trading fewer flash erases for more potential loss during a power cut.",
+      "body": [
+        "Saving a log line could make an otherwise responsive component appear slow: on one nRF52840 board, the first write after a storage sync took 32 to 61 milliseconds. ESPHome collects lines in a buffer and writes them on the log file’s own interval.",
+        "The sync_interval setting lets makers restore the previous one-second interval with 1s or choose a longer wait. A full buffer is written immediately, and queued lines are also written before file changes, rotation and normal shutdown."
+      ],
+      "kind": "daily",
+      "placement": "brief",
+      "score": 69,
+      "contributors": [
+        "clydebarrow"
+      ],
+      "contributorProfiles": [
+        {
+          "login": "clydebarrow",
+          "name": "Clyde Stubbs",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/2366188?v=4",
+          "profileUrl": "https://github.com/clydebarrow"
+        }
+      ],
+      "reviewers": [
+        "bdraco"
+      ],
+      "approvers": [
+        "bdraco"
+      ],
+      "reviewerProfiles": [
+        {
+          "login": "bdraco",
+          "name": "J. Nick Koston",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/663432?v=4",
+          "profileUrl": "https://github.com/bdraco"
+        }
+      ],
+      "topics": [
+        "ESPHome"
+      ],
+      "pullRequests": [
+        {
+          "id": "5790734887",
+          "title": "[file] Write the log file from its own interval, with a sync_interval option",
+          "url": "https://github.com/esphome/esphome/pull/24216",
+          "repository": "esphome/esphome"
+        }
+      ],
+      "externalSources": [],
+      "media": []
+    },
+    {
+      "id": "korean-valve-open-close",
+      "title": "Open or close a named valve in Korean",
+      "dek": "Assist accepts requests that identify the device, its room or its floor.",
+      "body": [
+        "A Korean request to close the kitchen gas valve gains a matching Assist sentence. The language rules cover opening and closing named valves, including several ordinary Korean verbs for each action.",
+        "These are command patterns for valves already supported in Home Assistant, not a new device connection."
+      ],
+      "kind": "daily",
+      "placement": "brief",
+      "score": 67,
+      "contributors": [
+        "saya6k"
+      ],
+      "contributorProfiles": [
+        {
+          "login": "saya6k",
+          "name": null,
+          "avatarUrl": "https://avatars.githubusercontent.com/u/63517312?v=4",
+          "profileUrl": "https://github.com/saya6k"
+        }
+      ],
+      "reviewers": [],
+      "approvers": [],
+      "reviewerProfiles": [],
+      "topics": [
+        "Voice"
+      ],
+      "pullRequests": [
+        {
+          "id": "5800323460",
+          "title": "[ko] Add valve open/close to HassTurnOn and HassTurnOff",
+          "url": "https://github.com/OHF-Voice/intents/pull/4443",
+          "repository": "OHF-Voice/intents"
+        }
+      ],
+      "externalSources": [],
+      "media": []
+    }
+  ],
+  "roadmapUpdates": []
+}
