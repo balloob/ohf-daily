@@ -1,7 +1,7 @@
 ---
 import { projectLabel } from "../lib/project-label";
 import type { PullRequestStory } from "../lib/types";
-import { isBotLogin } from "../lib/contributors";
+import { creditedPullRequestAuthor, isBotLogin } from "../lib/contributors";
 import type { EditorialArticle, EditorialExternalSource, EditorialMedia, EditorialPullRequest } from "./article-types";
 import StoryImage from "./StoryImage.astro";
 
@@ -167,7 +167,7 @@ const externalSourceGroups = articleExternalSources.reduce<Map<string, Editorial
       <h2><a href={story.url} target="_blank" rel="noreferrer">{story.title}</a></h2>
       <footer>
         <span>{story.repository}</span>
-        <span>By {story.author}</span>
+        <span>By {creditedPullRequestAuthor(story.author)}</span>
         {typeof story.changedFiles === "number" && <span>{story.changedFiles} files</span>}
       </footer>
     </div>

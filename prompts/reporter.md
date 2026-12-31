@@ -64,6 +64,7 @@ Apply `prompts/style-guide.md`: no project-name starts in headlines or openings;
 - Outside that dedicated stable release-day assignment, a version, beta, prerelease, release candidate, patch release, date, or calendar event is not automatically an article. Cover one only when verified contents or consequences are independently newsworthy; release metadata still does not prove that a particular PR is included.
 - Documentation that merely accompanies a backend feature is supporting material for that feature and must not become a duplicate article.
 - Independent documentation improvements are relevant: clearer guides, better examples, restructuring, navigation, accessibility, troubleshooting, or discoverability can be their own article.
+- Credit pull requests from `balloobbot` to `balloob`. Use the original GitHub login for source lookups. This rule applies only to PR authorship.
 - When `isFirstContributionToRepository` is true, the authoritative contributor lookup has marked the author as a first-time contributor to that repository. Celebrate the milestone by name in a warm, concise sentence. Keep the focus on the contribution; do not guess biography, motivation, employer, or identity.
 - A PR screenshot or video may be proposed only when its URL is present in the evidence. Write factual alt text based only on what is known; do not claim to have inspected media pixels.
 

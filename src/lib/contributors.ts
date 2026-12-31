@@ -54,6 +54,10 @@ interface GitHubUserResponse {
   html_url: string;
 }
 
+export function creditedPullRequestAuthor(login: string): string {
+  return login.toLowerCase() === "balloobbot" ? "balloob" : login;
+}
+
 export function isBotLogin(login: string): boolean {
   return /(?:\[bot\]|bot$|^copilot$|^dependabot|^renovate|^github-actions|^pre-commit-ci)/i.test(login);
 }

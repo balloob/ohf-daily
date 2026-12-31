@@ -181,6 +181,30 @@ test("resolves only locally evidenced PRs and media, including review credit", (
   assert.deepEqual(articles[0].reviewerProfiles, [reviewerProfile]);
 });
 
+test("credits balloob once for balloobbot PRs and excludes self-review and other bots", () => {
+  const profile = {
+    login: "balloob", name: "Paulus Schoutsen",
+    avatarUrl: "https://avatars.githubusercontent.com/u/1444314?v=4",
+    profileUrl: "https://github.com/balloob",
+  };
+  const sources = ["BalloobBot", "balloobbot", "release-bot"].map((author, index) => ({
+    ...record, id: index + 1, author, authorProfile: undefined,
+    reviewers: index === 0 ? ["Balloob", "human-reviewer"] : [],
+    approvers: index === 0 ? ["balloob", "human-reviewer"] : [],
+  }));
+  const [article] = editorialInternals.resolveArticles([{
+    id: "voice", title: "Voice", dek: "Two microphones", body: ["Filter background sound."],
+    kind: "daily", placement: "feature", score: 80, contributors: [], topics: ["Voice"],
+    continuity: null, pullRequestIds: ["1", "2", "3"], contentSourceIds: [], media: [],
+  }], sources, [], [], [], [profile]);
+
+  assert.deepEqual(article.contributors, ["balloob"]);
+  assert.deepEqual(article.contributorProfiles, [profile]);
+  assert.deepEqual(article.reviewers, ["human-reviewer"]);
+  assert.deepEqual(article.approvers, ["human-reviewer"]);
+  assert.equal(sources[1].author, "balloobbot");
+});
+
 test("never resolves HACS default-index additions into articles", () => {
   const indexAddition: StoredPullRequest = {
     ...record,

@@ -1,7 +1,7 @@
 import { readdir, readFile, writeFile } from "node:fs/promises";
 import { dirname, resolve } from "node:path";
 import YAML from "yaml";
-import { isBotLogin, loadContributorCache, type ContributorProfile } from "./contributors";
+import { creditedPullRequestAuthor, isBotLogin, loadContributorCache, type ContributorProfile } from "./contributors";
 import { queryContent, readContentStore, type ContentQuery, type StoredContent } from "./content-store";
 import { publishedPostsForWindow } from "./published-posts";
 import { linkReleasePosts } from "./releases";
@@ -642,7 +642,7 @@ function resolveArticles(
       return record?.kind === "official_post" && record.authorProfile ? [record.authorProfile] : [];
     }).map((profile) => [profile.login.toLowerCase(), profile]));
     const contributors = uniqueLogins([
-      ...sourceRecords.map((record) => record.author),
+      ...sourceRecords.map((record) => creditedPullRequestAuthor(record.author)),
       ...[...contentAuthorProfiles.values()].map((profile) => profile.login),
       ...roadmapContributors,
     ].filter((login) => login.toLowerCase() !== "ghost" && !isBotLogin(login)));
@@ -655,8 +655,10 @@ function resolveArticles(
         profileUrl: profile.profileUrl,
       }] : [];
     });
-    const humanCredits = (field: "reviewers" | "approvers"): string[] => uniqueLogins(sourceRecords.flatMap((record) => record[field]
-      .filter((login) => !isBotLogin(login) && login.toLowerCase() !== record.author.toLowerCase())));
+    const humanCredits = (field: "reviewers" | "approvers"): string[] => uniqueLogins(sourceRecords.flatMap((record) => {
+      const author = creditedPullRequestAuthor(record.author).toLowerCase();
+      return record[field].filter((login) => !isBotLogin(login) && login.toLowerCase() !== author);
+    }));
     const reviewers = humanCredits("reviewers");
     const approvers = humanCredits("approvers");
     const reviewerProfiles = uniqueLogins([...reviewers, ...approvers]).flatMap((login) => {
