@@ -20,6 +20,8 @@ Every story appears under a project label. Readers already know the project befo
 - Add a fact absent from the headline: who is affected, a limitation, or something to watch for.
 - Do not restate the headline or reuse its key words merely to say the same thing again.
 
+For a story about a new release or beta, include the verified version number in the headline or subheading. Identify betas as betas in one of those lines.
+
 ### Opening sentences
 
 - Do not start with the project name.
